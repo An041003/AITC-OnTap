@@ -1,0 +1,2235 @@
+[
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt."
+      },
+      {
+        "key": "B",
+        "text": "Xóa mọi hàng lỗi mà không ghi lý do là đủ làm sạch dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Bỏ qua cổng Bronze nếu Silver nhìn có vẻ đúng."
+      },
+      {
+        "key": "D",
+        "text": "Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "multi_lab"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Batch lỗi có thể làm con trỏ Gold trỏ vào dữ liệu chưa đạt.\n\nChọn tất cả nhận định đúng về Quarantine & publish gate trong tình huống này.",
+    "id": "D20-Q001"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Owner, steward & RACI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi thành viên cùng accountable cho một quyết định là luôn rõ nhất."
+      },
+      {
+        "key": "B",
+        "text": "Steward tự có mọi quyền admin dù policy không cấp."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ người tạo bảng mới có thể chịu ảnh hưởng bởi schema change."
+      },
+      {
+        "key": "D",
+        "text": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Owner, steward & RACI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/templates/REPORT_TEMPLATE.md"
+      }
+    },
+    "tags": [
+      "Owner, steward & RACI",
+      "day20",
+      "case_scenario"
+    ],
+    "learning_unit": "D20-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Nhiều đội dùng orders nhưng không ai quyết định có thể công bố lại hay không.\n\nKhi xử lý tình huống này theo Owner, steward & RACI, hướng nào phù hợp nhất?",
+    "id": "D20-Q002"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Observability & lineage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Theo dõi freshness, volume, distribution và lineage tới consumer."
+      },
+      {
+        "key": "B",
+        "text": "Mọi bất thường phải tự động công bố vì chưa có exception."
+      },
+      {
+        "key": "C",
+        "text": "Lineage chỉ cần tên người viết SQL, không cần input/output."
+      },
+      {
+        "key": "D",
+        "text": "Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Observability & lineage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi freshness, volume, distribution và lineage tới consumer. Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Observability & lineage",
+      "day20",
+      "multi_lab"
+    ],
+    "learning_unit": "D20-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Số đơn giảm bất thường và nhóm chưa biết dashboard hay model nào bị ảnh hưởng.\n\nChọn tất cả nhận định đúng về Observability & lineage trong tình huống này.",
+    "id": "D20-Q003"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Quarantine & publish gate với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Cứ chuyển con trỏ Gold rồi chạy test sau để không chậm pipeline."
+      },
+      {
+        "key": "D",
+        "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Cứ chuyển con trỏ Gold rồi chạy test sau để không chậm pipeline.” sai. Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "critique"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Batch lỗi có thể làm con trỏ Gold trỏ vào dữ liệu chưa đạt.\n\nTrong bản review về Quarantine & publish gate, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D20-Q004"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Sáu chiều chất lượng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Sáu chiều chất lượng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.",
+    "model_answer": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness. Khi nối với Quarantine & publish gate: Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              8,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Sáu chiều chất lượng",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Từng dòng orders hợp kiểu nhưng bảng vẫn có duplicate và dữ liệu cũ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Sáu chiều chất lượng, đồng thời xét Quarantine & publish gate. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q005"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "OPA, PEP và audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có entry trong catalog là đủ quyền đọc toàn bộ dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền."
+      },
+      {
+        "key": "C",
+        "text": "Audit được ghi sau nhưng cho phép model tự bỏ qua quyết định deny."
+      },
+      {
+        "key": "D",
+        "text": "PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OPA, PEP và audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OPA, PEP và audit",
+      "day20",
+      "multi_compare"
+    ],
+    "learning_unit": "D20-U06",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent được đọc view cho phép nhưng không được đọc raw PII.\n\nChọn tất cả nhận định đúng về OPA, PEP và audit trong tình huống này.",
+    "id": "D20-Q006"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết. Khi nối với Contract evolution & CI: Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt.",
+          "weight": 0.35
+        },
+        {
+          "text": "Kiểm semantic version, compatibility và tác động consumer trước release.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              14,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Batch lỗi có thể làm con trỏ Gold trỏ vào dữ liệu chưa đạt.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Quarantine & publish gate, đồng thời xét Contract evolution & CI. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q007"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "explain"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Quarantine & publish gate bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Bỏ qua cổng Bronze nếu Silver nhìn có vẻ đúng.” là một hiểu lầm.",
+    "id": "D20-Q008"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Owner, steward & RACI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Steward tự có mọi quyền admin dù policy không cấp."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ người tạo bảng mới có thể chịu ảnh hưởng bởi schema change."
+      },
+      {
+        "key": "C",
+        "text": "Mọi thành viên cùng accountable cho một quyết định là luôn rõ nhất."
+      },
+      {
+        "key": "D",
+        "text": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Owner, steward & RACI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/templates/REPORT_TEMPLATE.md"
+      }
+    },
+    "tags": [
+      "Owner, steward & RACI",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ người tạo bảng mới có thể chịu ảnh hưởng bởi schema change.”\n\nVề Owner, steward & RACI, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q009"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Sáu chiều chất lượng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi."
+      },
+      {
+        "key": "B",
+        "text": "Validity cao nghĩa là mọi chiều chất lượng khác đều tốt."
+      },
+      {
+        "key": "C",
+        "text": "Tỷ lệ null toàn bảng luôn thay được mọi metric theo cột."
+      },
+      {
+        "key": "D",
+        "text": "Không cần định nghĩa mẫu số và thời điểm chốt khi đo consistency."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sáu chiều chất lượng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sáu chiều chất lượng",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần định nghĩa mẫu số và thời điểm chốt khi đo consistency.”\n\nVề Sáu chiều chất lượng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q010"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cứ chuyển con trỏ Gold rồi chạy test sau để không chậm pipeline."
+      },
+      {
+        "key": "B",
+        "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt."
+      },
+      {
+        "key": "C",
+        "text": "Xóa mọi hàng lỗi mà không ghi lý do là đủ làm sạch dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ qua cổng Bronze nếu Silver nhìn có vẻ đúng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "case_lab"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Batch lỗi có thể làm con trỏ Gold trỏ vào dữ liệu chưa đạt.\n\nKhi xử lý tình huống này theo Quarantine & publish gate, hướng nào phù hợp nhất?",
+    "id": "D20-Q011"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Owner, steward & RACI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Owner, steward & RACI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.",
+    "model_answer": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo.",
+          "weight": 0.45
+        },
+        {
+          "text": "Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/templates/REPORT_TEMPLATE.md"
+      }
+    },
+    "tags": [
+      "Owner, steward & RACI",
+      "day20",
+      "explain"
+    ],
+    "learning_unit": "D20-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Owner, steward & RACI bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Steward tự có mọi quyền admin dù policy không cấp.” là một hiểu lầm.",
+    "id": "D20-Q012"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Freshness age",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nLúc kiểm 10:00, dữ liệu mới nhất hợp lệ mang thời gian 09:53. Age là bao nhiêu và có qua ngưỡng tối đa 5 phút không?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "10:00−09:53=7 phút>5; kiểm cùng clock/timezone.",
+    "model_answer": "7 phút; không qua. 10:00−09:53=7 phút>5; kiểm cùng clock/timezone.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 7 phút; không qua",
+          "weight": 0.45
+        },
+        {
+          "text": "10:00−09:53=7 phút>5; kiểm cùng clock/timezone.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Freshness age",
+      "hypothetical"
+    ],
+    "learning_unit": "D20-C03",
+    "task": "calculate",
+    "id": "D20-Q013"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Point-in-time & AI data",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng mọi thông tin mới nhất cho cả lịch sử luôn đúng."
+      },
+      {
+        "key": "B",
+        "text": "Không cần biết source version nếu model output đúng trên một ví dụ."
+      },
+      {
+        "key": "C",
+        "text": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run."
+      },
+      {
+        "key": "D",
+        "text": "Version corpus tự cho phép mọi user đọc mọi chunk."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Point-in-time & AI data”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          29,
+          31
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Point-in-time & AI data",
+      "day20",
+      "case_lab"
+    ],
+    "learning_unit": "D20-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Feature huấn luyện dùng thông tin chỉ xuất hiện sau thời điểm dự đoán.\n\nKhi xử lý tình huống này theo Point-in-time & AI data, hướng nào phù hợp nhất?",
+    "id": "D20-Q014"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Completeness",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTrong 200 hàng, trường bắt buộc có 10 giá trị null. Completeness trường này là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "90%"
+      },
+      {
+        "key": "B",
+        "text": "5%"
+      },
+      {
+        "key": "C",
+        "text": "100%"
+      },
+      {
+        "key": "D",
+        "text": "95%"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(200−10)/200=95%.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Completeness",
+      "hypothetical"
+    ],
+    "learning_unit": "D20-C01",
+    "task": "calculate",
+    "id": "D20-Q015"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Observability & lineage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lineage chỉ cần tên người viết SQL, không cần input/output."
+      },
+      {
+        "key": "B",
+        "text": "Mọi bất thường phải tự động công bố vì chưa có exception."
+      },
+      {
+        "key": "C",
+        "text": "Test schema xanh nghĩa là volume không thể giảm."
+      },
+      {
+        "key": "D",
+        "text": "Theo dõi freshness, volume, distribution và lineage tới consumer."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Observability & lineage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi freshness, volume, distribution và lineage tới consumer. Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Observability & lineage",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi bất thường phải tự động công bố vì chưa có exception.”\n\nVề Observability & lineage, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q016"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Point-in-time & AI data",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần biết source version nếu model output đúng trên một ví dụ."
+      },
+      {
+        "key": "B",
+        "text": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run."
+      },
+      {
+        "key": "C",
+        "text": "Version corpus tự cho phép mọi user đọc mọi chunk."
+      },
+      {
+        "key": "D",
+        "text": "Dùng mọi thông tin mới nhất cho cả lịch sử luôn đúng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Point-in-time & AI data”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          29,
+          31
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Point-in-time & AI data",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần biết source version nếu model output đúng trên một ví dụ.”\n\nVề Point-in-time & AI data, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q017"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Uniqueness by key",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCó 100 hàng và 90 khóa nghiệp vụ phân biệt. Nếu metric được định nghĩa distinct keys / rows, nó bằng bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Theo định nghĩa đã cho: 90/100=90%; không tự đổi sang metric khác.",
+    "model_answer": "90%. Theo định nghĩa đã cho: 90/100=90%; không tự đổi sang metric khác.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 90%",
+          "weight": 0.45
+        },
+        {
+          "text": "Theo định nghĩa đã cho: 90/100=90%; không tự đổi sang metric khác.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Uniqueness by key",
+      "hypothetical"
+    ],
+    "learning_unit": "D20-C02",
+    "task": "calculate",
+    "id": "D20-Q018"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Contract evolution & CI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Contract evolution & CI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "model_answer": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm semantic version, compatibility và tác động consumer trước release.",
+          "weight": 0.45
+        },
+        {
+          "text": "Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract evolution & CI",
+      "day20",
+      "explain"
+    ],
+    "learning_unit": "D20-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Contract evolution & CI bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ chạy fixture mới là đủ bỏ qua diff contract.” là một hiểu lầm.",
+    "id": "D20-Q019"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Sáu chiều chất lượng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tỷ lệ null toàn bảng luôn thay được mọi metric theo cột."
+      },
+      {
+        "key": "B",
+        "text": "Không cần định nghĩa mẫu số và thời điểm chốt khi đo consistency."
+      },
+      {
+        "key": "C",
+        "text": "Validity cao nghĩa là mọi chiều chất lượng khác đều tốt."
+      },
+      {
+        "key": "D",
+        "text": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sáu chiều chất lượng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sáu chiều chất lượng",
+      "day20",
+      "case_scenario"
+    ],
+    "learning_unit": "D20-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Từng dòng orders hợp kiểu nhưng bảng vẫn có duplicate và dữ liệu cũ.\n\nKhi xử lý tình huống này theo Sáu chiều chất lượng, hướng nào phù hợp nhất?",
+    "id": "D20-Q020"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "OPA, PEP và audit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “OPA, PEP và audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.",
+    "model_answer": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền.",
+          "weight": 0.45
+        },
+        {
+          "text": "PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OPA, PEP và audit",
+      "day20",
+      "explain"
+    ],
+    "learning_unit": "D20-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc OPA, PEP và audit bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Có entry trong catalog là đủ quyền đọc toàn bộ dữ liệu.” là một hiểu lầm.",
+    "id": "D20-Q021"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Contract evolution & CI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Data contract chỉ là tài liệu, không thể tham gia CI."
+      },
+      {
+        "key": "B",
+        "text": "Kiểm semantic version, compatibility và tác động consumer trước release."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chạy fixture mới là đủ bỏ qua diff contract."
+      },
+      {
+        "key": "D",
+        "text": "Đổi tên cột luôn là thay đổi patch không ảnh hưởng consumer."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract evolution & CI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract evolution & CI",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Data contract chỉ là tài liệu, không thể tham gia CI.”\n\nVề Contract evolution & CI, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q022"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "OPA, PEP và audit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “OPA, PEP và audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.",
+    "model_answer": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật. Khi nối với Point-in-time & AI data: Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              29,
+              31
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "OPA, PEP và audit",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent được đọc view cho phép nhưng không được đọc raw PII.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo OPA, PEP và audit, đồng thời xét Point-in-time & AI data. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q023"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Observability & lineage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Observability & lineage với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng."
+      },
+      {
+        "key": "C",
+        "text": "Test schema xanh nghĩa là volume không thể giảm."
+      },
+      {
+        "key": "D",
+        "text": "Theo dõi freshness, volume, distribution và lineage tới consumer."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Observability & lineage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Test schema xanh nghĩa là volume không thể giảm.” sai. Theo dõi freshness, volume, distribution và lineage tới consumer. Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Observability & lineage",
+      "day20",
+      "critique"
+    ],
+    "learning_unit": "D20-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Số đơn giảm bất thường và nhóm chưa biết dashboard hay model nào bị ảnh hưởng.\n\nTrong bản review về Observability & lineage, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D20-Q024"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Compound publish gate",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBa cổng Bronze, Silver, Gold phải cùng PASS. Trạng thái lần lượt PASS, FAIL, PASS. Bao nhiêu trong một batch này được phép publish?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 batch"
+      },
+      {
+        "key": "B",
+        "text": "1 batch"
+      },
+      {
+        "key": "C",
+        "text": "0 batch"
+      },
+      {
+        "key": "D",
+        "text": "3 batch"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Điều kiện công bố là AND; có một FAIL nên giữ con trỏ bản tốt.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Compound publish gate",
+      "hypothetical"
+    ],
+    "learning_unit": "D20-C04",
+    "task": "calculate",
+    "id": "D20-Q025"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Contract evolution & CI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Contract evolution & CI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "model_answer": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích. Khi nối với Observability & lineage: Theo dõi freshness, volume, distribution và lineage tới consumer. Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm semantic version, compatibility và tác động consumer trước release.",
+          "weight": 0.35
+        },
+        {
+          "text": "Theo dõi freshness, volume, distribution và lineage tới consumer.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              16,
+              18
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Contract evolution & CI",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Producer đổi tên status trong khi dashboard và model còn phụ thuộc cột cũ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Contract evolution & CI, đồng thời xét Observability & lineage. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q026"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Observability & lineage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi bất thường phải tự động công bố vì chưa có exception."
+      },
+      {
+        "key": "B",
+        "text": "Theo dõi freshness, volume, distribution và lineage tới consumer."
+      },
+      {
+        "key": "C",
+        "text": "Test schema xanh nghĩa là volume không thể giảm."
+      },
+      {
+        "key": "D",
+        "text": "Lineage chỉ cần tên người viết SQL, không cần input/output."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Observability & lineage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi freshness, volume, distribution và lineage tới consumer. Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Monitoring phát hiện thay đổi theo thời gian; lineage giúp khoanh phạm vi ảnh hưởng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Observability & lineage",
+      "day20",
+      "case_scenario"
+    ],
+    "learning_unit": "D20-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Số đơn giảm bất thường và nhóm chưa biết dashboard hay model nào bị ảnh hưởng.\n\nKhi xử lý tình huống này theo Observability & lineage, hướng nào phù hợp nhất?",
+    "id": "D20-Q027"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết. Đối chiếu `README.md` của lab Day20 và trang PDF 8, 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "method"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Batch lỗi có thể làm con trỏ Gold trỏ vào dữ liệu chưa đạt.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Quarantine & publish gate: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D20-Q028"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "OPA, PEP và audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Audit được ghi sau nhưng cho phép model tự bỏ qua quyết định deny."
+      },
+      {
+        "key": "B",
+        "text": "Một lời nhắc không đọc PII trong prompt thay thế PEP."
+      },
+      {
+        "key": "C",
+        "text": "Có entry trong catalog là đủ quyền đọc toàn bộ dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OPA, PEP và audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OPA, PEP và audit",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Audit được ghi sau nhưng cho phép model tự bỏ qua quyết định deny.”\n\nVề OPA, PEP và audit, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q029"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Point-in-time & AI data",
+    "options": [
+      {
+        "key": "A",
+        "text": "Version corpus tự cho phép mọi user đọc mọi chunk."
+      },
+      {
+        "key": "B",
+        "text": "Không cần biết source version nếu model output đúng trên một ví dụ."
+      },
+      {
+        "key": "C",
+        "text": "Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference."
+      },
+      {
+        "key": "D",
+        "text": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Point-in-time & AI data”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          29,
+          31
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Point-in-time & AI data",
+      "day20",
+      "multi_compare"
+    ],
+    "learning_unit": "D20-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Feature huấn luyện dùng thông tin chỉ xuất hiện sau thời điểm dự đoán.\n\nChọn tất cả nhận định đúng về Point-in-time & AI data trong tình huống này.",
+    "id": "D20-Q030"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Contract evolution & CI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm semantic version, compatibility và tác động consumer trước release."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ chạy fixture mới là đủ bỏ qua diff contract."
+      },
+      {
+        "key": "C",
+        "text": "Đổi tên cột luôn là thay đổi patch không ảnh hưởng consumer."
+      },
+      {
+        "key": "D",
+        "text": "Data contract chỉ là tài liệu, không thể tham gia CI."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract evolution & CI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract evolution & CI",
+      "day20",
+      "case_scenario"
+    ],
+    "learning_unit": "D20-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Producer đổi tên status trong khi dashboard và model còn phụ thuộc cột cũ.\n\nKhi xử lý tình huống này theo Contract evolution & CI, hướng nào phù hợp nhất?",
+    "id": "D20-Q031"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Quarantine & publish gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt."
+      },
+      {
+        "key": "B",
+        "text": "Xóa mọi hàng lỗi mà không ghi lý do là đủ làm sạch dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Cứ chuyển con trỏ Gold rồi chạy test sau để không chậm pipeline."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ qua cổng Bronze nếu Silver nhìn có vẻ đúng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quarantine & publish gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ bản tốt đã công bố, cách ly lỗi và chỉ promote khi các gate đạt. Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quarantine bảo toàn evidence cho sửa/replay; không phải xóa dấu vết.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          8,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quarantine & publish gate",
+      "day20",
+      "define"
+    ],
+    "learning_unit": "D20-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Xóa mọi hàng lỗi mà không ghi lý do là đủ làm sạch dữ liệu.”\n\nVề Quarantine & publish gate, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D20-Q032"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "OPA, PEP và audit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “OPA, PEP và audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật.",
+    "model_answer": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật. Đối chiếu `README.md` của lab Day20 và trang PDF 23, 25. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OPA, PEP và audit",
+      "day20",
+      "method"
+    ],
+    "learning_unit": "D20-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent được đọc view cho phép nhưng không được đọc raw PII.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề OPA, PEP và audit: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D20-Q033"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Owner, steward & RACI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Owner, steward & RACI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.",
+    "model_answer": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ. Đối chiếu `docs/templates/REPORT_TEMPLATE.md` của lab Day20 và trang PDF 21, 22. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/templates/REPORT_TEMPLATE.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/templates/REPORT_TEMPLATE.md"
+      }
+    },
+    "tags": [
+      "Owner, steward & RACI",
+      "day20",
+      "method"
+    ],
+    "learning_unit": "D20-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhiều đội dùng orders nhưng không ai quyết định có thể công bố lại hay không.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Owner, steward & RACI: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D20-Q034"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Contract evolution & CI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm semantic version, compatibility và tác động consumer trước release."
+      },
+      {
+        "key": "B",
+        "text": "Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích."
+      },
+      {
+        "key": "C",
+        "text": "Data contract chỉ là tài liệu, không thể tham gia CI."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ chạy fixture mới là đủ bỏ qua diff contract."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract evolution & CI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm semantic version, compatibility và tác động consumer trước release. Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Bảng vẫn có dữ liệu hợp lệ không có nghĩa hợp đồng đọc vẫn tương thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract evolution & CI",
+      "day20",
+      "multi_compare"
+    ],
+    "learning_unit": "D20-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Producer đổi tên status trong khi dashboard và model còn phụ thuộc cột cũ.\n\nChọn tất cả nhận định đúng về Contract evolution & CI trong tình huống này.",
+    "id": "D20-Q035"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Sáu chiều chất lượng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi."
+      },
+      {
+        "key": "B",
+        "text": "Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Sáu chiều chất lượng với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Validity cao nghĩa là mọi chiều chất lượng khác đều tốt."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sáu chiều chất lượng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Validity cao nghĩa là mọi chiều chất lượng khác đều tốt.” sai. Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sáu chiều chất lượng",
+      "day20",
+      "critique"
+    ],
+    "learning_unit": "D20-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Từng dòng orders hợp kiểu nhưng bảng vẫn có duplicate và dữ liệu cũ.\n\nTrong bản review về Sáu chiều chất lượng, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D20-Q036"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Owner, steward & RACI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Owner, steward & RACI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ.",
+    "model_answer": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo. Governance cần quyền quyết định cụ thể, không chỉ một danh sách liên hệ. Khi nối với OPA, PEP và audit: Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền. PDP quyết định; PEP bắt buộc thực thi ở đường truy cập thật. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi rõ người quyết định, người thực hiện và người được tham vấn/thông báo.",
+          "weight": 0.35
+        },
+        {
+          "text": "Thực thi policy ở PEP với scope và audit; mặc định từ chối khi không đủ quyền.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          21,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "docs/templates/REPORT_TEMPLATE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              23,
+              25
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Owner, steward & RACI",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhiều đội dùng orders nhưng không ai quyết định có thể công bố lại hay không.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Owner, steward & RACI, đồng thời xét OPA, PEP và audit. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q037"
+  },
+  {
+    "day": 20,
+    "phase": "GD2-T2",
+    "topic": "Point-in-time & AI data",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Point-in-time & AI data”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference.",
+    "model_answer": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run. Future leakage tạo điểm offline đẹp nhưng không khả dụng lúc inference. Khi nối với Sáu chiều chất lượng: Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi. Kiểu dữ liệu hợp lệ không chứng minh đúng nghiệp vụ hoặc đủ freshness. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chốt dữ liệu theo thời điểm hợp lệ và truy vết dataset/model/run.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đo completeness, validity, accuracy, consistency, uniqueness và timeliness đúng phạm vi.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day20.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day20.pdf",
+        "pages": [
+          29,
+          31
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day20.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day20.pdf",
+            "pages": [
+              4,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY20-NguyenBinhAn-2A202603606-Quality-Governance-Student",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Point-in-time & AI data",
+      "day20",
+      "design"
+    ],
+    "learning_unit": "D20-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Feature huấn luyện dùng thông tin chỉ xuất hiện sau thời điểm dự đoán.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Point-in-time & AI data, đồng thời xét Sáu chiều chất lượng. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D20-Q038"
+  }
+]

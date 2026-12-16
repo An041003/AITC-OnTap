@@ -1,0 +1,2357 @@
+[
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ ghi latest là đủ tái lập mọi câu trả lời cũ."
+      },
+      {
+        "key": "B",
+        "text": "Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu CDC tới Gold version với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Giữ ingestion semantics, version Gold và lineage tới output của request."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ ghi latest là đủ tái lập mọi câu trả lời cũ.” sai. Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      }
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "critique"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Câu trả lời cần chỉ ra phiên bản dữ liệu mà query đã đọc.\n\nTrong bản review về CDC tới Gold version, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D28-Q001"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline. Đối chiếu `pseudocode/01-pipeline.md` của lab Day28 và trang PDF 11, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ ingestion semantics, version Gold và lineage tới output của request.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab pseudocode/01-pipeline.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      }
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "method"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Câu trả lời cần chỉ ra phiên bản dữ liệu mà query đã đọc.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề CDC tới Gold version: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D28-Q002"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.",
+    "model_answer": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state. Đối chiếu `docs/API-SPEC.md` của lab Day28 và trang PDF 9, 20. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/API-SPEC.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "method"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai tenant có cùng user_id nhưng không được chia sẻ hội thoại.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Thread & user memory: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D28-Q003"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Platform end-to-end",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Platform end-to-end”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.",
+    "model_answer": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome.",
+          "weight": 0.45
+        },
+        {
+          "text": "Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          2,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/PLATFORM-INTEGRATION.md"
+      }
+    },
+    "tags": [
+      "Platform end-to-end",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Platform end-to-end bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ cần kiểm model endpoint để nghiệm thu toàn hệ thống.” là một hiểu lầm.",
+    "id": "D28-Q004"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "model_answer": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng.",
+          "weight": 0.45
+        },
+        {
+          "text": "HTTP success, task quality và latency là các chiều phải đo riêng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc SRE & observability tích hợp bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một dashboard CPU thay được trace tool và data lineage.” là một hiểu lầm.",
+    "id": "D28-Q005"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Platform end-to-end",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có đủ container Running nghĩa là tất cả case nghiệp vụ pass."
+      },
+      {
+        "key": "B",
+        "text": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần kiểm model endpoint để nghiệm thu toàn hệ thống."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi service được tự đổi contract mà không báo consumer."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Platform end-to-end”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          2,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/PLATFORM-INTEGRATION.md"
+      }
+    },
+    "tags": [
+      "Platform end-to-end",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mỗi service được tự đổi contract mà không báo consumer.”\n\nVề Platform end-to-end, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q006"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thread key tự là credential nên không cần authorization."
+      },
+      {
+        "key": "B",
+        "text": "Lưu state trong RAM một process đủ cho durable restart."
+      },
+      {
+        "key": "C",
+        "text": "Trùng user_id nghĩa là được dùng chung memory giữa mọi tenant."
+      },
+      {
+        "key": "D",
+        "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Lưu state trong RAM một process đủ cho durable restart.”\n\nVề Thread & user memory, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q007"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline. Khi nối với Thread & user memory: Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ ingestion semantics, version Gold và lineage tới output của request.",
+          "weight": 0.35
+        },
+        {
+          "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              9,
+              20
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "docs/API-SPEC.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Câu trả lời cần chỉ ra phiên bản dữ liệu mà query đã đọc.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo CDC tới Gold version, đồng thời xét Thread & user memory. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q008"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "model_answer": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng. Đối chiếu `PLATFORM_README.md` của lab Day28 và trang PDF 13, 17. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab PLATFORM_README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "method"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một câu trả lời chậm có thể do LLM, retrieval hoặc queue.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề SRE & observability tích hợp: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D28-Q009"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.",
+    "model_answer": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state. Khi nối với Approval & idempotency: Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gắn approval với action và dùng ledger idempotency cho commit.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "docs/API-SPEC.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai tenant có cùng user_id nhưng không được chia sẻ hội thoại.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Thread & user memory, đồng thời xét Approval & idempotency. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q010"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ ghi latest là đủ tái lập mọi câu trả lời cũ."
+      },
+      {
+        "key": "B",
+        "text": "Giữ ingestion semantics, version Gold và lineage tới output của request."
+      },
+      {
+        "key": "C",
+        "text": "Có snapshot nghĩa là không cần quality gate trước publish."
+      },
+      {
+        "key": "D",
+        "text": "Mọi vector cũ tự cập nhật khi Gold đổi version."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      }
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi vector cũ tự cập nhật khi Gold đổi version.”\n\nVề CDC tới Gold version, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q011"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Evidence & reproducible capstone",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo."
+      },
+      {
+        "key": "B",
+        "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được."
+      },
+      {
+        "key": "C",
+        "text": "Có Git push nghĩa là mọi bước demo và nộp bài đã được xác nhận."
+      },
+      {
+        "key": "D",
+        "text": "Thay output measurement bằng số reference để dễ so báo cáo."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & reproducible capstone”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & reproducible capstone",
+      "day28",
+      "multi_compare"
+    ],
+    "learning_unit": "D28-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Profile giảm RAM chạy được nhưng không đạt một số SLO tham chiếu.\n\nChọn tất cả nhận định đúng về Evidence & reproducible capstone trong tình huống này.",
+    "id": "D28-Q012"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "model_answer": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng. Khi nối với Evidence & reproducible capstone: Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              21,
+              23
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một câu trả lời chậm có thể do LLM, retrieval hoặc queue.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo SRE & observability tích hợp, đồng thời xét Evidence & reproducible capstone. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q013"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Control plane & enforcement",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Control plane & enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.",
+    "model_answer": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action.",
+          "weight": 0.45
+        },
+        {
+          "text": "Mô tả tool và prompt không phải nơi cấp quyền thực thi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control plane & enforcement",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Control plane & enforcement bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Agent tự khai role admin sẽ được phép ghi dữ liệu.” là một hiểu lầm.",
+    "id": "D28-Q014"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Bottleneck capacity",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBa service nối tiếp có capacity ổn định 100, 30, 80 req/s; không queue vô hạn. Trần throughput thô của chuỗi là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "min(100,30,80)=30; chưa khẳng định SLO tại trần này.",
+    "model_answer": "30 req/s. min(100,30,80)=30; chưa khẳng định SLO tại trần này.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 30 req/s",
+          "weight": 0.45
+        },
+        {
+          "text": "min(100,30,80)=30; chưa khẳng định SLO tại trần này.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Bottleneck capacity",
+      "hypothetical"
+    ],
+    "learning_unit": "D28-C03",
+    "task": "calculate",
+    "id": "D28-Q015"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "E2E critical path",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nRequest tuần tự qua gateway 20 ms, retrieve 80 ms, LLM 900 ms, commit 50 ms. Bỏ overhead khác, tổng là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.050 ms"
+      },
+      {
+        "key": "B",
+        "text": "1.000 ms"
+      },
+      {
+        "key": "C",
+        "text": "900 ms"
+      },
+      {
+        "key": "D",
+        "text": "980 ms"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "20+80+900+50=1.050 ms; đây là giả định tuần tự.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "E2E critical path",
+      "hypothetical"
+    ],
+    "learning_unit": "D28-C01",
+    "task": "calculate",
+    "id": "D28-Q016"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi timeout đều do model yếu nên chỉ cần tăng model size."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu SRE & observability tích hợp với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng."
+      },
+      {
+        "key": "D",
+        "text": "HTTP success, task quality và latency là các chiều phải đo riêng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi timeout đều do model yếu nên chỉ cần tăng model size.” sai. Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "critique"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một câu trả lời chậm có thể do LLM, retrieval hoặc queue.\n\nTrong bản review về SRE & observability tích hợp, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D28-Q017"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Control plane & enforcement",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Control plane & enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.",
+    "model_answer": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi. Khi nối với CDC tới Gold version: Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ ingestion semantics, version Gold và lineage tới output của request.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "pseudocode/01-pipeline.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Control plane & enforcement",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent có thể chọn tool nhưng không được tự cấp quyền gọi mọi backend.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Control plane & enforcement, đồng thời xét CDC tới Gold version. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q018"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Platform end-to-end",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Platform end-to-end”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng.",
+    "model_answer": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng. Khi nối với Control plane & enforcement: Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          2,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/PLATFORM-INTEGRATION.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Platform end-to-end",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Capstone chạy nhiều container nhưng request vẫn thất bại ở điểm nối.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Platform end-to-end, đồng thời xét Control plane & enforcement. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q019"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một dashboard CPU thay được trace tool và data lineage."
+      },
+      {
+        "key": "B",
+        "text": "Mọi timeout đều do model yếu nên chỉ cần tăng model size."
+      },
+      {
+        "key": "C",
+        "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng."
+      },
+      {
+        "key": "D",
+        "text": "Benchmark demo của đề luôn bằng kết quả máy đang chạy."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Benchmark demo của đề luôn bằng kết quả máy đang chạy.”\n\nVề SRE & observability tích hợp, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q020"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Control plane & enforcement",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Control plane & enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.",
+    "model_answer": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi. Đối chiếu `README.md` của lab Day28 và trang PDF 5, 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control plane & enforcement",
+      "day28",
+      "method"
+    ],
+    "learning_unit": "D28-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent có thể chọn tool nhưng không được tự cấp quyền gọi mọi backend.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Control plane & enforcement: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D28-Q021"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lưu state trong RAM một process đủ cho durable restart."
+      },
+      {
+        "key": "B",
+        "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập."
+      },
+      {
+        "key": "C",
+        "text": "Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state."
+      },
+      {
+        "key": "D",
+        "text": "Thread key tự là credential nên không cần authorization."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "multi_lab"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai tenant có cùng user_id nhưng không được chia sẻ hội thoại.\n\nChọn tất cả nhận định đúng về Thread & user memory trong tình huống này.",
+    "id": "D28-Q022"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Approval & idempotency",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Approval & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+    "model_answer": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect. Khi nối với SRE & observability tích hợp: Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn approval với action và dùng ledger idempotency cho commit.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              13,
+              17
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "PLATFORM_README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Approval & idempotency",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Task duyệt hạn mức được resume sau restart và có nguy cơ ghi hai lần.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Approval & idempotency, đồng thời xét SRE & observability tích hợp. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q023"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Evidence & reproducible capstone",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Evidence & reproducible capstone với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Sửa SLO sau chạy để báo mọi tiêu chí đều đạt."
+      },
+      {
+        "key": "C",
+        "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được."
+      },
+      {
+        "key": "D",
+        "text": "Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & reproducible capstone”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Sửa SLO sau chạy để báo mọi tiêu chí đều đạt.” sai. Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & reproducible capstone",
+      "day28",
+      "critique"
+    ],
+    "learning_unit": "D28-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Profile giảm RAM chạy được nhưng không đạt một số SLO tham chiếu.\n\nTrong bản review về Evidence & reproducible capstone, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D28-Q024"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi timeout đều do model yếu nên chỉ cần tăng model size."
+      },
+      {
+        "key": "B",
+        "text": "Benchmark demo của đề luôn bằng kết quả máy đang chạy."
+      },
+      {
+        "key": "C",
+        "text": "Một dashboard CPU thay được trace tool và data lineage."
+      },
+      {
+        "key": "D",
+        "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "case_lab"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một câu trả lời chậm có thể do LLM, retrieval hoặc queue.\n\nKhi xử lý tình huống này theo SRE & observability tích hợp, hướng nào phù hợp nhất?",
+    "id": "D28-Q025"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Compound task reliability",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBa bước độc lập có xác suất đúng 0,9; task cần cả ba đúng. Xác suất thành công là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "27%"
+      },
+      {
+        "key": "B",
+        "text": "90%"
+      },
+      {
+        "key": "C",
+        "text": "72,9%"
+      },
+      {
+        "key": "D",
+        "text": "99,9%"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "0,9^3=0,729; giả định độc lập là điều kiện của bài tập.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/05-sandbox-a2a.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Compound task reliability",
+      "hypothetical"
+    ],
+    "learning_unit": "D28-C02",
+    "task": "calculate",
+    "id": "D28-Q026"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Approval & idempotency",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn approval với action và dùng ledger idempotency cho commit."
+      },
+      {
+        "key": "B",
+        "text": "Resume nghĩa là tự cấp lại mọi quyền đã từng thấy."
+      },
+      {
+        "key": "C",
+        "text": "Dùng key ngẫu nhiên mới mỗi lần retry vẫn chống trùng cùng task."
+      },
+      {
+        "key": "D",
+        "text": "Checkpoint bảo đảm ngân hàng ngoài không thể ghi trùng mà không cần key."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Approval & idempotency",
+      "day28",
+      "case_scenario"
+    ],
+    "learning_unit": "D28-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Task duyệt hạn mức được resume sau restart và có nguy cơ ghi hai lần.\n\nKhi xử lý tình huống này theo Approval & idempotency, hướng nào phù hợp nhất?",
+    "id": "D28-Q027"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trùng user_id nghĩa là được dùng chung memory giữa mọi tenant."
+      },
+      {
+        "key": "B",
+        "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập."
+      },
+      {
+        "key": "C",
+        "text": "Lưu state trong RAM một process đủ cho durable restart."
+      },
+      {
+        "key": "D",
+        "text": "Thread key tự là credential nên không cần authorization."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "case_scenario"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hai tenant có cùng user_id nhưng không được chia sẻ hội thoại.\n\nKhi xử lý tình huống này theo Thread & user memory, hướng nào phù hợp nhất?",
+    "id": "D28-Q028"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Evidence & reproducible capstone",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được."
+      },
+      {
+        "key": "B",
+        "text": "Thay output measurement bằng số reference để dễ so báo cáo."
+      },
+      {
+        "key": "C",
+        "text": "Sửa SLO sau chạy để báo mọi tiêu chí đều đạt."
+      },
+      {
+        "key": "D",
+        "text": "Có Git push nghĩa là mọi bước demo và nộp bài đã được xác nhận."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & reproducible capstone”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & reproducible capstone",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có Git push nghĩa là mọi bước demo và nộp bài đã được xác nhận.”\n\nVề Evidence & reproducible capstone, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q029"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Control plane & enforcement",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một lần auth thành công cho phép bỏ policy của mọi tool sau."
+      },
+      {
+        "key": "B",
+        "text": "Có tên tool trong prompt là đủ authorization."
+      },
+      {
+        "key": "C",
+        "text": "Agent tự khai role admin sẽ được phép ghi dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Control plane & enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control plane & enforcement",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một lần auth thành công cho phép bỏ policy của mọi tool sau.”\n\nVề Control plane & enforcement, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q030"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Approval & idempotency",
+    "options": [
+      {
+        "key": "A",
+        "text": "Checkpoint bảo đảm ngân hàng ngoài không thể ghi trùng mà không cần key."
+      },
+      {
+        "key": "B",
+        "text": "Resume nghĩa là tự cấp lại mọi quyền đã từng thấy."
+      },
+      {
+        "key": "C",
+        "text": "Gắn approval với action và dùng ledger idempotency cho commit."
+      },
+      {
+        "key": "D",
+        "text": "Dùng key ngẫu nhiên mới mỗi lần retry vẫn chống trùng cùng task."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Approval & idempotency",
+      "day28",
+      "define"
+    ],
+    "learning_unit": "D28-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dùng key ngẫu nhiên mới mỗi lần retry vẫn chống trùng cùng task.”\n\nVề Approval & idempotency, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D28-Q031"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Evidence & reproducible capstone",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Evidence & reproducible capstone”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "model_answer": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo. Khi nối với Platform end-to-end: Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome. Các thành phần chạy riêng không chứng minh hợp đồng tích hợp đã đúng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được.",
+          "weight": 0.35
+        },
+        {
+          "text": "Theo dõi đường request qua agent, gateway, tools và dữ liệu đến outcome.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day28.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day28.pdf",
+            "pages": [
+              2,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+            "file": "docs/PLATFORM-INTEGRATION.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Evidence & reproducible capstone",
+      "day28",
+      "design"
+    ],
+    "learning_unit": "D28-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Profile giảm RAM chạy được nhưng không đạt một số SLO tham chiếu.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Evidence & reproducible capstone, đồng thời xét Platform end-to-end. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D28-Q032"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Thread & user memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập."
+      },
+      {
+        "key": "B",
+        "text": "Trùng user_id nghĩa là được dùng chung memory giữa mọi tenant."
+      },
+      {
+        "key": "C",
+        "text": "Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Thread & user memory với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thread & user memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Trùng user_id nghĩa là được dùng chung memory giữa mọi tenant.” sai. Namespace state theo đúng tenant/user/thread và kiểm quyền khi truy cập. Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Checkpointer lưu tiến trình; store dài hạn có phạm vi khác session state.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          9,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Thread & user memory",
+      "day28",
+      "critique"
+    ],
+    "learning_unit": "D28-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hai tenant có cùng user_id nhưng không được chia sẻ hội thoại.\n\nTrong bản review về Thread & user memory, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D28-Q033"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Control plane & enforcement",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agent tự khai role admin sẽ được phép ghi dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Gateway/PEP kiểm tool scope và identity trước mỗi action."
+      },
+      {
+        "key": "C",
+        "text": "Một lần auth thành công cho phép bỏ policy của mọi tool sau."
+      },
+      {
+        "key": "D",
+        "text": "Mô tả tool và prompt không phải nơi cấp quyền thực thi."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Control plane & enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gateway/PEP kiểm tool scope và identity trước mỗi action. Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Mô tả tool và prompt không phải nơi cấp quyền thực thi.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control plane & enforcement",
+      "day28",
+      "multi_compare"
+    ],
+    "learning_unit": "D28-U02",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent có thể chọn tool nhưng không được tự cấp quyền gọi mọi backend.\n\nChọn tất cả nhận định đúng về Control plane & enforcement trong tình huống này.",
+    "id": "D28-Q034"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ ingestion semantics, version Gold và lineage tới output của request.",
+          "weight": 0.45
+        },
+        {
+          "text": "Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      }
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc CDC tới Gold version bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Có snapshot nghĩa là không cần quality gate trước publish.” là một hiểu lầm.",
+    "id": "D28-Q035"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "CDC tới Gold version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ ghi latest là đủ tái lập mọi câu trả lời cũ."
+      },
+      {
+        "key": "B",
+        "text": "Có snapshot nghĩa là không cần quality gate trước publish."
+      },
+      {
+        "key": "C",
+        "text": "Giữ ingestion semantics, version Gold và lineage tới output của request."
+      },
+      {
+        "key": "D",
+        "text": "Mọi vector cũ tự cập nhật khi Gold đổi version."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “CDC tới Gold version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ ingestion semantics, version Gold và lineage tới output của request. Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Version dữ liệu giúp tái tạo và phân tích sự cố xuyên pipeline.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "pseudocode/01-pipeline.md"
+      }
+    },
+    "tags": [
+      "CDC tới Gold version",
+      "day28",
+      "case_scenario"
+    ],
+    "learning_unit": "D28-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Câu trả lời cần chỉ ra phiên bản dữ liệu mà query đã đọc.\n\nKhi xử lý tình huống này theo CDC tới Gold version, hướng nào phù hợp nhất?",
+    "id": "D28-Q036"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Evidence & reproducible capstone",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Evidence & reproducible capstone”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "model_answer": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được. Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi rõ profile, môi trường, lệnh, kết quả và giới hạn quan sát được.",
+          "weight": 0.45
+        },
+        {
+          "text": "Điều chỉnh kiến trúc phải được công bố; không biến giả định thành số đo.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & reproducible capstone",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Evidence & reproducible capstone bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Thay output measurement bằng số reference để dễ so báo cáo.” là một hiểu lầm.",
+    "id": "D28-Q037"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Quality-qualified demo",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n10 case tích hợp đều trả HTTP 200; 8 đúng rubric và 7 trong số 8 đạt SLO. Bao nhiêu case đạt cả ba điều kiện?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 case"
+      },
+      {
+        "key": "B",
+        "text": "8 case"
+      },
+      {
+        "key": "C",
+        "text": "9 case"
+      },
+      {
+        "key": "D",
+        "text": "7 case"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Lấy giao các điều kiện; HTTP success một mình không phải task/SLO success.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/NGUOI-1-DATA.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Quality-qualified demo",
+      "hypothetical"
+    ],
+    "learning_unit": "D28-C04",
+    "task": "calculate",
+    "id": "D28-Q038"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "Approval & idempotency",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Approval & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+    "model_answer": "Gắn approval với action và dùng ledger idempotency cho commit. Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn approval với action và dùng ledger idempotency cho commit.",
+          "weight": 0.45
+        },
+        {
+          "text": "Durable task phải giữ được tiến độ mà không nhân đôi side effect.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "docs/API-SPEC.md"
+      }
+    },
+    "tags": [
+      "Approval & idempotency",
+      "day28",
+      "explain"
+    ],
+    "learning_unit": "D28-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Approval & idempotency bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Checkpoint bảo đảm ngân hàng ngoài không thể ghi trùng mà không cần key.” là một hiểu lầm.",
+    "id": "D28-Q039"
+  },
+  {
+    "day": 28,
+    "phase": "GD2-T2",
+    "topic": "SRE & observability tích hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Benchmark demo của đề luôn bằng kết quả máy đang chạy."
+      },
+      {
+        "key": "B",
+        "text": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng."
+      },
+      {
+        "key": "C",
+        "text": "Một dashboard CPU thay được trace tool và data lineage."
+      },
+      {
+        "key": "D",
+        "text": "HTTP success, task quality và latency là các chiều phải đo riêng."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SRE & observability tích hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nối trace, metric, version và SLO để khoanh bottleneck đúng tầng. HTTP success, task quality và latency là các chiều phải đo riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: HTTP success, task quality và latency là các chiều phải đo riêng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day28.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day28.pdf",
+        "pages": [
+          13,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY28-WAWC-Capstone-Lab",
+        "file": "PLATFORM_README.md"
+      }
+    },
+    "tags": [
+      "SRE & observability tích hợp",
+      "day28",
+      "multi_lab"
+    ],
+    "learning_unit": "D28-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một câu trả lời chậm có thể do LLM, retrieval hoặc queue.\n\nChọn tất cả nhận định đúng về SRE & observability tích hợp trong tình huống này.",
+    "id": "D28-Q040"
+  }
+]

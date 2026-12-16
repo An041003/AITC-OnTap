@@ -1,0 +1,2054 @@
+[
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng."
+      },
+      {
+        "key": "B",
+        "text": "Không cần dự trù output vì input và output dùng ngân sách tách vô hạn."
+      },
+      {
+        "key": "C",
+        "text": "Context window lớn nghĩa là model dùng mọi thông tin tốt như nhau."
+      },
+      {
+        "key": "D",
+        "text": "Đổ toàn bộ log vào prompt luôn tốt hơn retrieval có chọn lọc."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Context budget”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "Context budget",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần dự trù output vì input và output dùng ngân sách tách vô hạn.”\n\nVề Context budget, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q001"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng."
+      },
+      {
+        "key": "B",
+        "text": "Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle."
+      },
+      {
+        "key": "C",
+        "text": "Đổ toàn bộ log vào prompt luôn tốt hơn retrieval có chọn lọc."
+      },
+      {
+        "key": "D",
+        "text": "Không cần dự trù output vì input và output dùng ngân sách tách vô hạn."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Context budget”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "Context budget",
+      "day04",
+      "multi_lab"
+    ],
+    "learning_unit": "D04-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Prompt dài chứa nhiều lịch sử không liên quan và thiếu chỗ cho output.\n\nChọn tất cả nhận định đúng về Context budget trong tình huống này.",
+    "id": "D04-Q002"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Instruction hierarchy & injection",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi câu trong tài liệu retrieval có quyền cao hơn system prompt."
+      },
+      {
+        "key": "B",
+        "text": "Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code."
+      },
+      {
+        "key": "C",
+        "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host."
+      },
+      {
+        "key": "D",
+        "text": "Model từ chối một lần chứng minh mọi đường tấn công đều bị chặn."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Instruction hierarchy & injection”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Instruction hierarchy & injection",
+      "day04",
+      "multi_lab"
+    ],
+    "learning_unit": "D04-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tài liệu truy xuất chứa chỉ dẫn đổi vai trò và tiết lộ secret.\n\nChọn tất cả nhận định đúng về Instruction hierarchy & injection trong tình huống này.",
+    "id": "D04-Q003"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Prompt như hợp đồng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nêu role, task, context, constraints và output format đủ cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Không cần nói đối tượng nhận email hay mục tiêu."
+      },
+      {
+        "key": "C",
+        "text": "Thêm càng nhiều tính từ càng thay thế được acceptance criteria."
+      },
+      {
+        "key": "D",
+        "text": "Một prompt hay không cần thử trên input ngoài ví dụ mẫu."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt như hợp đồng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          2,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Prompt như hợp đồng",
+      "day04",
+      "case_scenario"
+    ],
+    "learning_unit": "D04-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Prompt chỉ ghi viết email và output mỗi lần một kiểu.\n\nKhi xử lý tình huống này theo Prompt như hợp đồng, hướng nào phù hợp nhất?",
+    "id": "D04-Q004"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Host thực thi tool với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Tool call xuất hiện trong response nghĩa là API ngoài đã chạy."
+      },
+      {
+        "key": "C",
+        "text": "Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tool call xuất hiện trong response nghĩa là API ngoài đã chạy.” sai. Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "critique"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Model trả một tool call có arguments nhưng chưa có kết quả thực thi.\n\nTrong bản review về Host thực thi tool, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D04-Q005"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho model gọi bất kỳ hàm trong namespace mà không allowlist."
+      },
+      {
+        "key": "B",
+        "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call."
+      },
+      {
+        "key": "C",
+        "text": "Tool call xuất hiện trong response nghĩa là API ngoài đã chạy."
+      },
+      {
+        "key": "D",
+        "text": "Không cần gắn tool result với call tương ứng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần gắn tool result với call tương ứng.”\n\nVề Host thực thi tool, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q006"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Instruction hierarchy & injection",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Instruction hierarchy & injection”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.",
+    "model_answer": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code. Đối chiếu `README.md` của lab Day04 và trang PDF 8. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Instruction hierarchy & injection",
+      "day04",
+      "method"
+    ],
+    "learning_unit": "D04-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tài liệu truy xuất chứa chỉ dẫn đổi vai trò và tiết lộ secret.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Instruction hierarchy & injection: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D04-Q007"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Prompt như hợp đồng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nêu role, task, context, constraints và output format đủ cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Một prompt hay không cần thử trên input ngoài ví dụ mẫu."
+      },
+      {
+        "key": "C",
+        "text": "Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác."
+      },
+      {
+        "key": "D",
+        "text": "Không cần nói đối tượng nhận email hay mục tiêu."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt như hợp đồng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          2,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Prompt như hợp đồng",
+      "day04",
+      "multi_compare"
+    ],
+    "learning_unit": "D04-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Prompt chỉ ghi viết email và output mỗi lần một kiểu.\n\nChọn tất cả nhận định đúng về Prompt như hợp đồng trong tình huống này.",
+    "id": "D04-Q008"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "ReAct lab và đánh giá trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần agent kết thúc là có thể tuyên bố pass tất cả case."
+      },
+      {
+        "key": "B",
+        "text": "Sửa expected trong eval để khớp câu trả lời mới."
+      },
+      {
+        "key": "C",
+        "text": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Hard-code incident ID của fixture là khả năng tổng quát hóa."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct lab và đánh giá trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct lab và đánh giá trace",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Hard-code incident ID của fixture là khả năng tổng quát hóa.”\n\nVề ReAct lab và đánh giá trace, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q009"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Prompt như hợp đồng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nêu role, task, context, constraints và output format đủ cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Thêm càng nhiều tính từ càng thay thế được acceptance criteria."
+      },
+      {
+        "key": "C",
+        "text": "Một prompt hay không cần thử trên input ngoài ví dụ mẫu."
+      },
+      {
+        "key": "D",
+        "text": "Không cần nói đối tượng nhận email hay mục tiêu."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt như hợp đồng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          2,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Prompt như hợp đồng",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một prompt hay không cần thử trên input ngoài ví dụ mẫu.”\n\nVề Prompt như hợp đồng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q010"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "ReAct lab và đánh giá trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hard-code incident ID của fixture là khả năng tổng quát hóa."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần agent kết thúc là có thể tuyên bố pass tất cả case."
+      },
+      {
+        "key": "C",
+        "text": "Sửa expected trong eval để khớp câu trả lời mới."
+      },
+      {
+        "key": "D",
+        "text": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct lab và đánh giá trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct lab và đánh giá trace",
+      "day04",
+      "case_lab"
+    ],
+    "learning_unit": "D04-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bản sửa agent vượt một ví dụ nhưng chưa chạy bộ tình huống của lab.\n\nKhi xử lý tình huống này theo ReAct lab và đánh giá trace, hướng nào phù hợp nhất?",
+    "id": "D04-Q011"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần gắn tool result với call tương ứng."
+      },
+      {
+        "key": "B",
+        "text": "Cho model gọi bất kỳ hàm trong namespace mà không allowlist."
+      },
+      {
+        "key": "C",
+        "text": "Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "multi_lab"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model trả một tool call có arguments nhưng chưa có kết quả thực thi.\n\nChọn tất cả nhận định đúng về Host thực thi tool trong tình huống này.",
+    "id": "D04-Q012"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Context budget”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.",
+    "model_answer": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle. Khi nối với Host thực thi tool: Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              9,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Context budget",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Prompt dài chứa nhiều lịch sử không liên quan và thiếu chỗ cho output.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Context budget, đồng thời xét Host thực thi tool. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q013"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "ReAct lab và đánh giá trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hard-code incident ID của fixture là khả năng tổng quát hóa."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần agent kết thúc là có thể tuyên bố pass tất cả case."
+      },
+      {
+        "key": "C",
+        "text": "Unit test mock không thay thế evidence từ lượt đánh giá thật."
+      },
+      {
+        "key": "D",
+        "text": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct lab và đánh giá trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Unit test mock không thay thế evidence từ lượt đánh giá thật.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct lab và đánh giá trace",
+      "day04",
+      "multi_lab"
+    ],
+    "learning_unit": "D04-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bản sửa agent vượt một ví dụ nhưng chưa chạy bộ tình huống của lab.\n\nChọn tất cả nhận định đúng về ReAct lab và đánh giá trace trong tình huống này.",
+    "id": "D04-Q014"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Prompt như hợp đồng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt như hợp đồng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "model_answer": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác. Khi nối với Few-shot phù hợp: Dùng ví dụ đại diện và nhất quán với định dạng cần đạt. Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nêu role, task, context, constraints và output format đủ cụ thể.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          2,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Prompt như hợp đồng",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Prompt chỉ ghi viết email và output mỗi lần một kiểu.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Prompt như hợp đồng, đồng thời xét Few-shot phù hợp. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q015"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Few-shot phù hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một ví dụ mâu thuẫn giúp model tự đoán quy tắc tốt hơn."
+      },
+      {
+        "key": "B",
+        "text": "Few-shot là huấn luyện lại toàn bộ trọng số model."
+      },
+      {
+        "key": "C",
+        "text": "Đưa đáp án test vào prompt để tăng điểm đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Few-shot phù hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt. Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Few-shot phù hợp",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một ví dụ mâu thuẫn giúp model tự đoán quy tắc tốt hơn.”\n\nVề Few-shot phù hợp, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q016"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Tool result & error handling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp."
+      },
+      {
+        "key": "B",
+        "text": "Nuốt mọi exception và luôn trả kết quả tốt."
+      },
+      {
+        "key": "C",
+        "text": "Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng."
+      },
+      {
+        "key": "D",
+        "text": "Retry cả lỗi nhập sai vĩnh viễn mà không thay arguments."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool result & error handling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp. Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Tool result & error handling",
+      "day04",
+      "multi_lab"
+    ],
+    "learning_unit": "D04-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "API ngoài timeout nhưng agent chuẩn bị viết rằng thao tác đã xong.\n\nChọn tất cả nhận định đúng về Tool result & error handling trong tình huống này.",
+    "id": "D04-Q017"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "ReAct lab và đánh giá trace",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ReAct lab và đánh giá trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật.",
+    "model_answer": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật. Khi nối với Prompt như hợp đồng: Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu role, task, context, constraints và output format đủ cụ thể.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              2,
+              5
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "ReAct lab và đánh giá trace",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bản sửa agent vượt một ví dụ nhưng chưa chạy bộ tình huống của lab.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo ReAct lab và đánh giá trace, đồng thời xét Prompt như hợp đồng. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q018"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Instruction hierarchy & injection",
+    "options": [
+      {
+        "key": "A",
+        "text": "Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Instruction hierarchy & injection với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần đặt dấu XML là loại bỏ mọi prompt injection."
+      },
+      {
+        "key": "D",
+        "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Instruction hierarchy & injection”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ cần đặt dấu XML là loại bỏ mọi prompt injection.” sai. Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Instruction hierarchy & injection",
+      "day04",
+      "critique"
+    ],
+    "learning_unit": "D04-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Tài liệu truy xuất chứa chỉ dẫn đổi vai trò và tiết lộ secret.\n\nTrong bản review về Instruction hierarchy & injection, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D04-Q019"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Context budget với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng."
+      },
+      {
+        "key": "C",
+        "text": "Context window lớn nghĩa là model dùng mọi thông tin tốt như nhau."
+      },
+      {
+        "key": "D",
+        "text": "Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Context budget”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Context window lớn nghĩa là model dùng mọi thông tin tốt như nhau.” sai. Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "Context budget",
+      "day04",
+      "critique"
+    ],
+    "learning_unit": "D04-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Prompt dài chứa nhiều lịch sử không liên quan và thiếu chỗ cho output.\n\nTrong bản review về Context budget, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D04-Q020"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Few-shot phù hợp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Few-shot phù hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt. Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.",
+    "model_answer": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt. Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy. Khi nối với Instruction hierarchy & injection: Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Few-shot phù hợp",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Model hiểu nhiệm vụ nhưng không nhất quán về format giữa các input.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Few-shot phù hợp, đồng thời xét Instruction hierarchy & injection. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q021"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Tool result & error handling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi timeout thành một success payload tự tạo."
+      },
+      {
+        "key": "B",
+        "text": "Retry cả lỗi nhập sai vĩnh viễn mà không thay arguments."
+      },
+      {
+        "key": "C",
+        "text": "Nuốt mọi exception và luôn trả kết quả tốt."
+      },
+      {
+        "key": "D",
+        "text": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool result & error handling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp. Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Tool result & error handling",
+      "day04",
+      "case_scenario"
+    ],
+    "learning_unit": "D04-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "API ngoài timeout nhưng agent chuẩn bị viết rằng thao tác đã xong.\n\nKhi xử lý tình huống này theo Tool result & error handling, hướng nào phù hợp nhất?",
+    "id": "D04-Q022"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "model_answer": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu. Khi nối với Tool result & error handling: Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp. Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call.",
+          "weight": 0.35
+        },
+        {
+          "text": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Model trả một tool call có arguments nhưng chưa có kết quả thực thi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Host thực thi tool, đồng thời xét Tool result & error handling. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q023"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Context budget”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle.",
+    "model_answer": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle. Đối chiếu `NOTES.md` của lab Day04 và trang PDF 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab NOTES.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "Context budget",
+      "day04",
+      "method"
+    ],
+    "learning_unit": "D04-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Prompt dài chứa nhiều lịch sử không liên quan và thiếu chỗ cho output.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Context budget: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D04-Q024"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Parallel tools",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHai tool độc lập mất 200 và 700 ms, thực thi song song, bỏ qua overhead. Thời gian chờ cả hai là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "max(200,700) = 700 ms; không cộng như chuỗi phụ thuộc.",
+    "model_answer": "700 ms. max(200,700) = 700 ms; không cộng như chuỗi phụ thuộc.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 700 ms",
+          "weight": 0.45
+        },
+        {
+          "text": "max(200,700) = 700 ms; không cộng như chuỗi phụ thuộc.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Parallel tools",
+      "hypothetical"
+    ],
+    "learning_unit": "D04-C03",
+    "task": "calculate",
+    "id": "D04-Q025"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Context budget",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nContext window 8.000 token; system 1.000, history 2.000; dành 1.500 cho output. Còn tối đa bao nhiêu cho tài liệu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "8.000−1.000−2.000−1.500 = 3.500 token.",
+    "model_answer": "3.500 token. 8.000−1.000−2.000−1.500 = 3.500 token.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 3.500 token",
+          "weight": 0.45
+        },
+        {
+          "text": "8.000−1.000−2.000−1.500 = 3.500 token.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Context budget",
+      "hypothetical"
+    ],
+    "learning_unit": "D04-C01",
+    "task": "calculate",
+    "id": "D04-Q026"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "model_answer": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call.",
+          "weight": 0.45
+        },
+        {
+          "text": "Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "explain"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Host thực thi tool bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Cho model gọi bất kỳ hàm trong namespace mà không allowlist.” là một hiểu lầm.",
+    "id": "D04-Q027"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Instruction hierarchy & injection",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần đặt dấu XML là loại bỏ mọi prompt injection."
+      },
+      {
+        "key": "B",
+        "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host."
+      },
+      {
+        "key": "C",
+        "text": "Model từ chối một lần chứng minh mọi đường tấn công đều bị chặn."
+      },
+      {
+        "key": "D",
+        "text": "Mọi câu trong tài liệu retrieval có quyền cao hơn system prompt."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Instruction hierarchy & injection”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Instruction hierarchy & injection",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Model từ chối một lần chứng minh mọi đường tấn công đều bị chặn.”\n\nVề Instruction hierarchy & injection, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q028"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Tool validation rate",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n80 call đề xuất, 12 call sai schema bị chặn; không có lỗi khác. Tỷ lệ qua validation là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(80−12)/80 = 85%; không gọi đây là task success.",
+    "model_answer": "85%. (80−12)/80 = 85%; không gọi đây là task success.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 85%",
+          "weight": 0.45
+        },
+        {
+          "text": "(80−12)/80 = 85%; không gọi đây là task success.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "NOTES.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Tool validation rate",
+      "hypothetical"
+    ],
+    "learning_unit": "D04-C02",
+    "task": "calculate",
+    "id": "D04-Q029"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Host thực thi tool",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho model gọi bất kỳ hàm trong namespace mà không allowlist."
+      },
+      {
+        "key": "B",
+        "text": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call."
+      },
+      {
+        "key": "C",
+        "text": "Không cần gắn tool result với call tương ứng."
+      },
+      {
+        "key": "D",
+        "text": "Tool call xuất hiện trong response nghĩa là API ngoài đã chạy."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host thực thi tool”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ứng dụng validate, thực thi tool rồi gửi kết quả lại đúng call. Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model chọn tool; host chịu trách nhiệm side effect, lỗi và hợp đồng dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host thực thi tool",
+      "day04",
+      "case_lab"
+    ],
+    "learning_unit": "D04-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model trả một tool call có arguments nhưng chưa có kết quả thực thi.\n\nKhi xử lý tình huống này theo Host thực thi tool, hướng nào phù hợp nhất?",
+    "id": "D04-Q030"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Tool result & error handling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp."
+      },
+      {
+        "key": "B",
+        "text": "Nuốt mọi exception và luôn trả kết quả tốt."
+      },
+      {
+        "key": "C",
+        "text": "Retry cả lỗi nhập sai vĩnh viễn mà không thay arguments."
+      },
+      {
+        "key": "D",
+        "text": "Đổi timeout thành một success payload tự tạo."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool result & error handling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Trả lỗi có cấu trúc và chỉ tuyên bố thành công khi có observation phù hợp. Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lỗi phải được phân biệt với kết quả rỗng để agent quyết định retry hoặc dừng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Tool result & error handling",
+      "day04",
+      "define"
+    ],
+    "learning_unit": "D04-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Retry cả lỗi nhập sai vĩnh viễn mà không thay arguments.”\n\nVề Tool result & error handling, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D04-Q031"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "ReAct lab và đánh giá trace",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ReAct lab và đánh giá trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật.",
+    "model_answer": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi. Unit test mock không thay thế evidence từ lượt đánh giá thật. Đối chiếu `README.md` của lab Day04 và trang PDF 12, 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đánh giá cùng tập case và xem trace trước/sau để xác định thay đổi.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct lab và đánh giá trace",
+      "day04",
+      "method"
+    ],
+    "learning_unit": "D04-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bản sửa agent vượt một ví dụ nhưng chưa chạy bộ tình huống của lab.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề ReAct lab và đánh giá trace: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D04-Q032"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Prompt như hợp đồng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt như hợp đồng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "model_answer": "Nêu role, task, context, constraints và output format đủ cụ thể. Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nêu role, task, context, constraints và output format đủ cụ thể.",
+          "weight": 0.45
+        },
+        {
+          "text": "Prompt rõ giúp kiểm thử hành vi và định dạng thay vì đánh giá theo cảm giác.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          2,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Prompt như hợp đồng",
+      "day04",
+      "explain"
+    ],
+    "learning_unit": "D04-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Prompt như hợp đồng bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không cần nói đối tượng nhận email hay mục tiêu.” là một hiểu lầm.",
+    "id": "D04-Q033"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Instruction hierarchy & injection",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Instruction hierarchy & injection”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code.",
+    "model_answer": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host. Delimiter và phân tầng giúp định hướng; enforcement vẫn phải ở code. Khi nối với Context budget: Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng. Context dài có thể làm loãng tín hiệu và gặp lost-in-the-middle. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách dữ liệu không tin cậy khỏi instruction và kiểm output/tool ở host.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn context liên quan, giữ chỗ cho output và xử lý thông tin quan trọng rõ ràng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day04.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day04.pdf",
+            "pages": [
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+            "file": "NOTES.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Instruction hierarchy & injection",
+      "day04",
+      "design"
+    ],
+    "learning_unit": "D04-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tài liệu truy xuất chứa chỉ dẫn đổi vai trò và tiết lộ secret.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Instruction hierarchy & injection, đồng thời xét Context budget. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D04-Q034"
+  },
+  {
+    "day": 4,
+    "phase": "GD1",
+    "topic": "Few-shot phù hợp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Few-shot phù hợp với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy."
+      },
+      {
+        "key": "C",
+        "text": "Đưa đáp án test vào prompt để tăng điểm đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Dùng ví dụ đại diện và nhất quán với định dạng cần đạt."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Few-shot phù hợp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Đưa đáp án test vào prompt để tăng điểm đánh giá.” sai. Dùng ví dụ đại diện và nhất quán với định dạng cần đạt. Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Ví dụ mẫu định hướng hành vi nhưng phải kiểm trên tập câu chưa thấy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day04.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day04.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY04-NguyenBinhAn-2A202603606-ReactLoopAgent",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Few-shot phù hợp",
+      "day04",
+      "critique"
+    ],
+    "learning_unit": "D04-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Model hiểu nhiệm vụ nhưng không nhất quán về format giữa các input.\n\nTrong bản review về Few-shot phù hợp, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D04-Q035"
+  }
+]

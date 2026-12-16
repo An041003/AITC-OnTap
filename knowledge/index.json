@@ -1,0 +1,482 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "title": "AI & LLM Foundation",
+      "phase": "GD1",
+      "pages": 14,
+      "question_count": 35,
+      "keywords": [
+        "Next-token prediction",
+        "Positional encoding",
+        "Scaled dot-product attention",
+        "Causal mask",
+        "Token economy",
+        "Precision, recall và leakage",
+        "BoW, MLP, encoder và LLM"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 2,
+      "title": "Discovery & Problem Framing",
+      "phase": "GD1",
+      "pages": 30,
+      "question_count": 35,
+      "keywords": [
+        "Problem first & Double Diamond",
+        "Automate hay augment",
+        "Kiểm chứng hành vi",
+        "Success metric & baseline",
+        "Chi phí FP và FN",
+        "Feasibility & stakeholder",
+        "Gate 0 & acceptance tests"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 3,
+      "title": "Agent, ReAct & Tool Design",
+      "phase": "GD1",
+      "pages": 14,
+      "question_count": 36,
+      "keywords": [
+        "Agentic fit",
+        "ReAct loop",
+        "Tool schema & validation",
+        "Dependency trong trace",
+        "ReAct và Function Calling",
+        "Budget & termination",
+        "Untrusted tool output"
+      ],
+      "source_note": "Slide Day03 nói về Agent/ReAct; lab Day03 tập trung Prompt/Function Calling/Tool Design. Hai nguồn được nối theo khái niệm, không coi là cùng một giáo án."
+    },
+    {
+      "day": 4,
+      "title": "Prompt Engineering & ReAct Lab",
+      "phase": "GD1",
+      "pages": 14,
+      "question_count": 35,
+      "keywords": [
+        "Prompt như hợp đồng",
+        "Few-shot phù hợp",
+        "Instruction hierarchy & injection",
+        "Context budget",
+        "Host thực thi tool",
+        "Tool result & error handling",
+        "ReAct lab và đánh giá trace"
+      ],
+      "source_note": "Slide Day04 nói về Prompt/Tool Calling; lab Day04 là ReAct Loop Agent. Giữ nguyên tên PDF và làm rõ nguồn của mỗi phần."
+    },
+    {
+      "day": 5,
+      "title": "Quản trị sản phẩm AI",
+      "phase": "GD1",
+      "pages": 27,
+      "question_count": 35,
+      "keywords": [
+        "AI product & uncertainty",
+        "PoC, prototype, MVP, pilot",
+        "Trust calibration",
+        "Recovery & disambiguation",
+        "Agency theo rủi ro",
+        "Feedback & application eval",
+        "Rubric đo được"
+      ],
+      "source_note": "Slide là Quản trị sản phẩm AI; lab T1 áp dụng UX và mức tự chủ trong prototype mô phỏng."
+    },
+    {
+      "day": 6,
+      "title": "Data Engineering & Ingestion",
+      "phase": "GD1",
+      "pages": 31,
+      "question_count": 36,
+      "keywords": [
+        "Identity & supersession",
+        "Idempotent ingestion",
+        "Extraction & fact ledger",
+        "Contract & quality gate",
+        "Chunk lineage & embedding version",
+        "Dev/test cho ingestion",
+        "Gold set & kappa"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 7,
+      "title": "Retrieval & Context Engineering",
+      "phase": "GD1",
+      "pages": 18,
+      "question_count": 38,
+      "keywords": [
+        "In-context, RAG, fine-tuning",
+        "Chunking theo ngữ nghĩa",
+        "Cosine & embedding space",
+        "Metadata filter & freshness",
+        "Hybrid & reranking",
+        "Grounding & abstention",
+        "Retrieval và memory"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 8,
+      "title": "From Workflows to Agents",
+      "phase": "GD1",
+      "pages": 24,
+      "question_count": 36,
+      "keywords": [
+        "Control flow & mức tự chủ",
+        "Workflow patterns",
+        "Host boundary & money",
+        "Durable execution & idempotency",
+        "Handoff allowlist",
+        "Pass@k và pass^k",
+        "So sánh kiến trúc bằng evidence"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 9,
+      "title": "Multi-Agent & Evaluation",
+      "phase": "GD1",
+      "pages": 18,
+      "question_count": 36,
+      "keywords": [
+        "Supervisor-worker & shared state",
+        "MCP và A2A",
+        "Failure taxonomy",
+        "Judge-the-judge",
+        "Trajectory assertions",
+        "Paired bootstrap & CI gate",
+        "Integrity & slice regression"
+      ],
+      "source_note": "Slide thiên về Multi-Agent/MCP/A2A; lab đi sâu Evaluation & Failure Analysis. Cả hai mạch được giữ trong tài liệu."
+    },
+    {
+      "day": 10,
+      "title": "From PoC to Pilot · Gate 1",
+      "phase": "GD1",
+      "pages": 23,
+      "question_count": 35,
+      "keywords": [
+        "PoC tới pilot",
+        "Acceptance criteria trước đo",
+        "Pre-mortem & HAZOP",
+        "Preventive gate & runtime monitor",
+        "Operating gates & rollback",
+        "Evidence & nguồn số liệu",
+        "Gate decision memo"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 11,
+      "title": "Guardrails, HITL & Responsible AI",
+      "phase": "GD1",
+      "pages": 26,
+      "question_count": 36,
+      "keywords": [
+        "Guardrail nhiều lớp",
+        "Prompt injection gián tiếp",
+        "HITL trước side effect",
+        "PII & redaction",
+        "Policy enforcement",
+        "Đo guardrail đúng",
+        "Responsible AI theo context"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 12,
+      "title": "Deployment & AI SDLC",
+      "phase": "GD1",
+      "pages": 15,
+      "question_count": 34,
+      "keywords": [
+        "Deploy khác localhost",
+        "Environment & secrets",
+        "Health & readiness",
+        "Container reproducibility",
+        "AI SDLC & contract",
+        "Benchmark & deterministic replay",
+        "Release artifact & kiểm chứng"
+      ],
+      "source_note": "Slide là Deployment — Đưa Agent Lên Cloud; lab AI SDLC là game Đảo Đèn Lồng. Phần thực hành phản ánh đúng repo game, không đổi thành lab cloud."
+    },
+    {
+      "day": 13,
+      "title": "Launch Economics",
+      "phase": "GD1",
+      "pages": 21,
+      "question_count": 35,
+      "keywords": [
+        "Cost per successful task",
+        "Retry & resolution",
+        "Sensitivity analysis",
+        "Baseline & alternatives",
+        "Ba tầng thành công",
+        "Pilot có đối chứng",
+        "Failure response & owner"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 14,
+      "title": "Deployment, Benchmark & Observability",
+      "phase": "GD1",
+      "pages": 37,
+      "question_count": 38,
+      "keywords": [
+        "Container & stateless service",
+        "Probe & shutdown",
+        "Metrics, logs, traces, eval",
+        "Correlation & privacy",
+        "Latency percentiles & histogram",
+        "SLI, SLO & alert",
+        "Benchmark công bằng"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 15,
+      "title": "Retrospective & Tổng kết giai đoạn 1",
+      "phase": "GD1",
+      "pages": 9,
+      "question_count": 30,
+      "keywords": [
+        "Retrospective có evidence",
+        "Giữ tay nghề khi dùng AI",
+        "Chọn track có chủ đích",
+        "Constraints trong planner",
+        "Missing input & infeasibility",
+        "Benchmark & hand grading",
+        "Cost per feasible plan"
+      ],
+      "source_note": "Slide là retrospective và chọn track; lab là ứng dụng lập lịch gia đình với dữ liệu mô phỏng."
+    },
+    {
+      "day": 16,
+      "title": "Cloud AI Infrastructure",
+      "phase": "GD2-T2",
+      "pages": 20,
+      "question_count": 35,
+      "keywords": [
+        "Cloud account & least privilege",
+        "Network segmentation",
+        "Quota & capacity",
+        "Secrets Manager",
+        "Kubernetes desired state",
+        "GPU memory & scheduling",
+        "Terraform state & cleanup"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 17,
+      "title": "GPU Platform",
+      "phase": "GD2-T2",
+      "pages": 24,
+      "question_count": 36,
+      "keywords": [
+        "GPU pipeline bottleneck",
+        "GIL, process và IO",
+        "Weights & KV cache",
+        "MIG và time-slicing",
+        "Readiness & cold start",
+        "Queue, placement, replicas",
+        "Thiết kế scale có số đo"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 18,
+      "title": "Data Pipelines",
+      "phase": "GD2-T2",
+      "pages": 10,
+      "question_count": 35,
+      "keywords": [
+        "Batch, stream và CDC",
+        "WAL & replication position",
+        "Kafka key & partitions",
+        "At-least-once & dedup",
+        "Schema compatibility",
+        "Replication slot hygiene",
+        "Crash replay proof"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 19,
+      "title": "Lakehouse & AI Data",
+      "phase": "GD2-T2",
+      "pages": 9,
+      "question_count": 35,
+      "keywords": [
+        "Lakehouse & medallion",
+        "Snapshots & time travel",
+        "ACID & catalog",
+        "Logical và physical delete",
+        "Hash-based re-embedding",
+        "Embedding model migration",
+        "Manifest tái lập"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 20,
+      "title": "Data Quality & Governance",
+      "phase": "GD2-T2",
+      "pages": 34,
+      "question_count": 38,
+      "keywords": [
+        "Sáu chiều chất lượng",
+        "Quarantine & publish gate",
+        "Contract evolution & CI",
+        "Observability & lineage",
+        "Owner, steward & RACI",
+        "OPA, PEP và audit",
+        "Point-in-time & AI data"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 21,
+      "title": "Vector, Feature & Memory",
+      "phase": "GD2-T2",
+      "pages": 10,
+      "question_count": 35,
+      "keywords": [
+        "Exact search & ANN",
+        "IVF & nprobe",
+        "Product quantization",
+        "HNSW & DiskANN",
+        "Tenant isolation & RLS",
+        "Freshness, delete & ghost",
+        "Memory history & feature serving"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 22,
+      "title": "Model Serving & Inference",
+      "phase": "GD2-T2",
+      "pages": 21,
+      "question_count": 37,
+      "keywords": [
+        "Goodput dưới SLO",
+        "Prefill, decode, TTFT, TPOT",
+        "Quantization & quality gate",
+        "KV cache sizing",
+        "Prefix caching",
+        "Concurrency & knee",
+        "Engine & architecture support"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 23,
+      "title": "AI Gateway, MCP & A2A",
+      "phase": "GD2-T2",
+      "pages": 20,
+      "question_count": 37,
+      "keywords": [
+        "Function Calling vs MCP",
+        "Discovery & registry",
+        "OAuth audience & token scope",
+        "AI gateway governance",
+        "A2A task lifecycle",
+        "Durable runtime & approval",
+        "Multi-tenant boundaries"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 24,
+      "title": "Agent Sandboxing & Safe Execution",
+      "phase": "GD2-T2",
+      "pages": 16,
+      "question_count": 35,
+      "keywords": [
+        "Isolation spectrum",
+        "Confinement & resource limits",
+        "Default-deny egress",
+        "Secrets broker & canary",
+        "PDP, PEP & fail-closed",
+        "Allow/deny policy tests",
+        "ASR cùng benign success"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 25,
+      "title": "SRE cho dịch vụ AI",
+      "phase": "GD2-T2",
+      "pages": 14,
+      "question_count": 36,
+      "keywords": [
+        "SLI, SLO và SLA",
+        "Error budget & burn rate",
+        "Retry, backoff, jitter",
+        "Circuit breaker & fallback",
+        "Token bucket & load shedding",
+        "Open-loop load & Little's law",
+        "Runbook & postmortem"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 26,
+      "title": "LLMOps, AgentOps & Release",
+      "phase": "GD2-T2",
+      "pages": 21,
+      "question_count": 37,
+      "keywords": [
+        "Immutable bundle & digest",
+        "PASS, FAIL, INCONCLUSIVE",
+        "Shadow, canary, full rollout",
+        "Approval & override audit",
+        "OTel trace context",
+        "Drift & online eval",
+        "Rollback & reproducibility"
+      ],
+      "source_note": "Dùng repo K5-Track2-DAY26 đang có nội dung; không dùng thư mục K5-L3L4-Track2-DAY26 rỗng."
+    },
+    {
+      "day": 27,
+      "title": "FinOps & Unit Economics",
+      "phase": "GD2-T2",
+      "pages": 13,
+      "question_count": 34,
+      "keywords": [
+        "Unit economics cho agent",
+        "Visibility & attribution",
+        "Prompt và semantic cache",
+        "Model cascade & Pareto",
+        "Sampling & cost observability",
+        "Capacity economics",
+        "Budget & validated cost cuts"
+      ],
+      "source_note": ""
+    },
+    {
+      "day": 28,
+      "title": "Capstone · Tổng kết Track 2",
+      "phase": "GD2-T2",
+      "pages": 24,
+      "question_count": 40,
+      "keywords": [
+        "Platform end-to-end",
+        "Control plane & enforcement",
+        "CDC tới Gold version",
+        "Thread & user memory",
+        "Approval & idempotency",
+        "SRE & observability tích hợp",
+        "Evidence & reproducible capstone"
+      ],
+      "source_note": ""
+    }
+  ],
+  "total_questions": 1000,
+  "total_pdf_pages": 557
+}

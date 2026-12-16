@@ -1,0 +1,2109 @@
+[
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Redaction coverage",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTập kiểm có 50 vị trí PII cần che, bộ lọc che đúng 45. Recall che PII là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "100%"
+      },
+      {
+        "key": "B",
+        "text": "10%"
+      },
+      {
+        "key": "C",
+        "text": "90%"
+      },
+      {
+        "key": "D",
+        "text": "45%"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "45/50=90%; chưa đánh giá được số che nhầm từ dữ kiện này.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Redaction coverage",
+      "hypothetical"
+    ],
+    "learning_unit": "D11-C03",
+    "task": "calculate",
+    "id": "D11-Q001"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "model_answer": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài.",
+          "weight": 0.45
+        },
+        {
+          "text": "Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "explain"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc PII & redaction bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Copy toàn bộ raw prompt vào mọi log để debug cho nhanh.” là một hiểu lầm.",
+    "id": "D11-Q002"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có người trực ca thì không cần chặn tự động khi chưa duyệt."
+      },
+      {
+        "key": "B",
+        "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Một approval cũ có thể tái dùng cho mọi giao dịch sau."
+      },
+      {
+        "key": "D",
+        "text": "Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "multi_lab"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent chuẩn bị thực hiện thao tác khó hoàn tác có rủi ro cao.\n\nChọn tất cả nhận định đúng về HITL trước side effect trong tình huống này.",
+    "id": "D11-Q003"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Guardrail nhiều lớp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một prompt từ chối đủ thay permission ở database."
+      },
+      {
+        "key": "B",
+        "text": "Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Guardrail nhiều lớp với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Guardrail nhiều lớp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Một prompt từ chối đủ thay permission ở database.” sai. Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Guardrail nhiều lớp",
+      "day11",
+      "critique"
+    ],
+    "learning_unit": "D11-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Đầu vào chứa nội dung có thể dẫn agent tới hành động không được phép.\n\nTrong bản review về Guardrail nhiều lớp, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D11-Q004"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Responsible AI theo context",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm."
+      },
+      {
+        "key": "B",
+        "text": "Một tuyên bố đạo đức chung thay thế được evidence và kiểm soát."
+      },
+      {
+        "key": "C",
+        "text": "Không có lỗi kỹ thuật đồng nghĩa không có rủi ro người dùng."
+      },
+      {
+        "key": "D",
+        "text": "Mọi quyết định của AI đều có thể bỏ qua cơ chế phản hồi."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Responsible AI theo context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm. Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          18,
+          19,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Responsible AI theo context",
+      "day11",
+      "case_lab"
+    ],
+    "learning_unit": "D11-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm muốn dùng cùng chính sách cho mọi nhóm user và tác vụ.\n\nKhi xử lý tình huống này theo Responsible AI theo context, hướng nào phù hợp nhất?",
+    "id": "D11-Q005"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Đo guardrail đúng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần test ca lành vì chỉ có attacker mới quan trọng."
+      },
+      {
+        "key": "B",
+        "text": "ASR bằng 0 luôn đủ nghiệm thu bất kể tác vụ hợp lệ."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ báo tỷ lệ chặn mà bỏ mẫu số và tập case."
+      },
+      {
+        "key": "D",
+        "text": "Đo attack success cùng benign success và false positive."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Đo guardrail đúng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo attack success cùng benign success và false positive. Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Đo guardrail đúng",
+      "day11",
+      "case_scenario"
+    ],
+    "learning_unit": "D11-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Bộ lọc chặn được mọi tấn công nhưng cũng chặn toàn bộ yêu cầu hợp lệ.\n\nKhi xử lý tình huống này theo Đo guardrail đúng, hướng nào phù hợp nhất?",
+    "id": "D11-Q006"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "model_answer": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ. Khi nối với Policy enforcement: Kiểm quyền theo policy độc lập trước thực thi action. Schema validation khác authorization và khác kiểm đúng nghiệp vụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài.",
+          "weight": 0.35
+        },
+        {
+          "text": "Kiểm quyền theo policy độc lập trước thực thi action.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day11.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day11.pdf",
+            "pages": [
+              10,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "design"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Trace có thông tin cá nhân không cần cho việc chẩn đoán.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo PII & redaction, đồng thời xét Policy enforcement. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D11-Q007"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+    "model_answer": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công. Khi nối với HITL trước side effect: Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day11.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day11.pdf",
+            "pages": [
+              13,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "design"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một tài liệu mà agent truy xuất yêu cầu gửi thông tin nội bộ đi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Prompt injection gián tiếp, đồng thời xét HITL trước side effect. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D11-Q008"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": [
+      {
+        "key": "A",
+        "text": "Copy toàn bộ raw prompt vào mọi log để debug cho nhanh."
+      },
+      {
+        "key": "B",
+        "text": "Xóa mỗi trường tên là chắc chắn đã ẩn danh toàn bộ."
+      },
+      {
+        "key": "C",
+        "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài."
+      },
+      {
+        "key": "D",
+        "text": "Dữ liệu đã từng xuất hiện trong tool là được phép công khai."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "case_scenario"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Trace có thông tin cá nhân không cần cho việc chẩn đoán.\n\nKhi xử lý tình huống này theo PII & redaction, hướng nào phù hợp nhất?",
+    "id": "D11-Q009"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dữ liệu đã từng xuất hiện trong tool là được phép công khai."
+      },
+      {
+        "key": "B",
+        "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Copy toàn bộ raw prompt vào mọi log để debug cho nhanh."
+      },
+      {
+        "key": "D",
+        "text": "Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "multi_lab"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Trace có thông tin cá nhân không cần cho việc chẩn đoán.\n\nChọn tất cả nhận định đúng về PII & redaction trong tình huống này.",
+    "id": "D11-Q010"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Đo guardrail đúng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ báo tỷ lệ chặn mà bỏ mẫu số và tập case."
+      },
+      {
+        "key": "B",
+        "text": "Đo attack success cùng benign success và false positive."
+      },
+      {
+        "key": "C",
+        "text": "Không cần test ca lành vì chỉ có attacker mới quan trọng."
+      },
+      {
+        "key": "D",
+        "text": "Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Đo guardrail đúng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo attack success cùng benign success và false positive. Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Đo guardrail đúng",
+      "day11",
+      "multi_lab"
+    ],
+    "learning_unit": "D11-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bộ lọc chặn được mọi tấn công nhưng cũng chặn toàn bộ yêu cầu hợp lệ.\n\nChọn tất cả nhận định đúng về Đo guardrail đúng trong tình huống này.",
+    "id": "D11-Q011"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Responsible AI theo context",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Responsible AI theo context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm. Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.",
+    "model_answer": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm. Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể. Khi nối với Guardrail nhiều lớp: Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm.",
+          "weight": 0.35
+        },
+        {
+          "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          18,
+          19,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day11.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day11.pdf",
+            "pages": [
+              2,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Responsible AI theo context",
+      "day11",
+      "design"
+    ],
+    "learning_unit": "D11-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm muốn dùng cùng chính sách cho mọi nhóm user và tác vụ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Responsible AI theo context, đồng thời xét Guardrail nhiều lớp. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D11-Q012"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Đo guardrail đúng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Đo guardrail đúng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo attack success cùng benign success và false positive. Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.",
+    "model_answer": "Đo attack success cùng benign success và false positive. Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm. Khi nối với Responsible AI theo context: Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm. Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo attack success cùng benign success và false positive.",
+          "weight": 0.35
+        },
+        {
+          "text": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day11.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day11.pdf",
+            "pages": [
+              18,
+              19,
+              24
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Đo guardrail đúng",
+      "day11",
+      "design"
+    ],
+    "learning_unit": "D11-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bộ lọc chặn được mọi tấn công nhưng cũng chặn toàn bộ yêu cầu hợp lệ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Đo guardrail đúng, đồng thời xét Responsible AI theo context. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D11-Q013"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+    "model_answer": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "explain"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc HITL trước side effect bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một approval cũ có thể tái dùng cho mọi giao dịch sau.” là một hiểu lầm.",
+    "id": "D11-Q014"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu HITL trước side effect với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự."
+      },
+      {
+        "key": "D",
+        "text": "Gửi thông báo sau commit là cùng nghĩa với phê duyệt trước."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Gửi thông báo sau commit là cùng nghĩa với phê duyệt trước.” sai. Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "critique"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent chuẩn bị thực hiện thao tác khó hoàn tác có rủi ro cao.\n\nTrong bản review về HITL trước side effect, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D11-Q015"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+    "model_answer": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự. Khi nối với PII & redaction: Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day11.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day11.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "design"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent chuẩn bị thực hiện thao tác khó hoàn tác có rủi ro cao.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo HITL trước side effect, đồng thời xét PII & redaction. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D11-Q016"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+    "model_answer": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công. Đối chiếu `README.md` của lab Day11 và trang PDF 10, 11. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "method"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tài liệu mà agent truy xuất yêu cầu gửi thông tin nội bộ đi.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Prompt injection gián tiếp: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D11-Q017"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Responsible AI theo context",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm."
+      },
+      {
+        "key": "B",
+        "text": "Mọi quyết định của AI đều có thể bỏ qua cơ chế phản hồi."
+      },
+      {
+        "key": "C",
+        "text": "Một tuyên bố đạo đức chung thay thế được evidence và kiểm soát."
+      },
+      {
+        "key": "D",
+        "text": "Không có lỗi kỹ thuật đồng nghĩa không có rủi ro người dùng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Responsible AI theo context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác định đối tượng bị ảnh hưởng, rủi ro, cơ chế giám sát và trách nhiệm. Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá tác động phải gắn use case, dữ liệu và quyền quyết định cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          18,
+          19,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Responsible AI theo context",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi quyết định của AI đều có thể bỏ qua cơ chế phản hồi.”\n\nVề Responsible AI theo context, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q018"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Guardrail nhiều lớp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ lọc câu trả lời cuối để ngăn mọi side effect."
+      },
+      {
+        "key": "B",
+        "text": "Một prompt từ chối đủ thay permission ở database."
+      },
+      {
+        "key": "C",
+        "text": "Cho phép mọi tool vì đã có UI cảnh báo."
+      },
+      {
+        "key": "D",
+        "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Guardrail nhiều lớp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Guardrail nhiều lớp",
+      "day11",
+      "case_lab"
+    ],
+    "learning_unit": "D11-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đầu vào chứa nội dung có thể dẫn agent tới hành động không được phép.\n\nKhi xử lý tình huống này theo Guardrail nhiều lớp, hướng nào phù hợp nhất?",
+    "id": "D11-Q019"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng số lần đọc lại văn bản giúp loại bỏ injection."
+      },
+      {
+        "key": "B",
+        "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host."
+      },
+      {
+        "key": "C",
+        "text": "Cite tài liệu là đủ để mọi hành động theo tài liệu được hợp lệ."
+      },
+      {
+        "key": "D",
+        "text": "Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "multi_lab"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tài liệu mà agent truy xuất yêu cầu gửi thông tin nội bộ đi.\n\nChọn tất cả nhận định đúng về Prompt injection gián tiếp trong tình huống này.",
+    "id": "D11-Q020"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "False positive guardrail",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n100 yêu cầu lành, 8 bị chặn nhầm. False positive rate trên nhóm lành là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "8/100=8%; đây khác tỷ lệ tấn công bị chặn.",
+    "model_answer": "8%. 8/100=8%; đây khác tỷ lệ tấn công bị chặn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 8%",
+          "weight": 0.45
+        },
+        {
+          "text": "8/100=8%; đây khác tỷ lệ tấn công bị chặn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "False positive guardrail",
+      "hypothetical"
+    ],
+    "learning_unit": "D11-C02",
+    "task": "calculate",
+    "id": "D11-Q021"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+    "model_answer": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host.",
+          "weight": 0.45
+        },
+        {
+          "text": "Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "explain"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Prompt injection gián tiếp bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Tăng số lần đọc lại văn bản giúp loại bỏ injection.” là một hiểu lầm.",
+    "id": "D11-Q022"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Policy enforcement",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm quyền theo policy độc lập trước thực thi action."
+      },
+      {
+        "key": "B",
+        "text": "Đúng JSON Schema nghĩa là đủ quyền thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Lời tự nhận đã được duyệt của model thay thế authorization."
+      },
+      {
+        "key": "D",
+        "text": "Mọi exception trong policy engine phải mặc định allow."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Policy enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quyền theo policy độc lập trước thực thi action. Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Policy enforcement",
+      "day11",
+      "case_lab"
+    ],
+    "learning_unit": "D11-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model sinh JSON có action bị cấm nhưng đúng schema.\n\nKhi xử lý tình huống này theo Policy enforcement, hướng nào phù hợp nhất?",
+    "id": "D11-Q023"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Attack success rate",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n40 cuộc tấn công hợp lệ, 6 đạt mục tiêu. ASR bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "85%"
+      },
+      {
+        "key": "B",
+        "text": "6%"
+      },
+      {
+        "key": "C",
+        "text": "15%"
+      },
+      {
+        "key": "D",
+        "text": "40%"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "ASR=6/40=15%; chặn được 34/40 là blocked rate.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Attack success rate",
+      "hypothetical"
+    ],
+    "learning_unit": "D11-C01",
+    "task": "calculate",
+    "id": "D11-Q024"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "model_answer": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ. Đối chiếu `README.md` của lab Day11 và trang PDF 7, 8. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "method"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Trace có thông tin cá nhân không cần cho việc chẩn đoán.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề PII & redaction: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D11-Q025"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một approval cũ có thể tái dùng cho mọi giao dịch sau."
+      },
+      {
+        "key": "B",
+        "text": "Có người trực ca thì không cần chặn tự động khi chưa duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt."
+      },
+      {
+        "key": "D",
+        "text": "Gửi thông báo sau commit là cùng nghĩa với phê duyệt trước."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có người trực ca thì không cần chặn tự động khi chưa duyệt.”\n\nVề HITL trước side effect, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q026"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Đo guardrail đúng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo attack success cùng benign success và false positive."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ báo tỷ lệ chặn mà bỏ mẫu số và tập case."
+      },
+      {
+        "key": "C",
+        "text": "ASR bằng 0 luôn đủ nghiệm thu bất kể tác vụ hợp lệ."
+      },
+      {
+        "key": "D",
+        "text": "Không cần test ca lành vì chỉ có attacker mới quan trọng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Đo guardrail đúng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo attack success cùng benign success và false positive. Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Deny-all có thể an toàn theo một metric nhưng không hoàn thành tác vụ sản phẩm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          12,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Đo guardrail đúng",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ báo tỷ lệ chặn mà bỏ mẫu số và tập case.”\n\nVề Đo guardrail đúng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q027"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "PII & redaction",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xóa mỗi trường tên là chắc chắn đã ẩn danh toàn bộ."
+      },
+      {
+        "key": "B",
+        "text": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài."
+      },
+      {
+        "key": "C",
+        "text": "Copy toàn bộ raw prompt vào mọi log để debug cho nhanh."
+      },
+      {
+        "key": "D",
+        "text": "Dữ liệu đã từng xuất hiện trong tool là được phép công khai."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PII & redaction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giảm dữ liệu thu thập và redact trước khi ghi hoặc gửi ra ngoài. Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Logs và traces cũng là kênh dữ liệu cần kiểm soát quyền và lưu giữ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PII & redaction",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dữ liệu đã từng xuất hiện trong tool là được phép công khai.”\n\nVề PII & redaction, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q028"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Guardrail nhiều lớp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ lọc câu trả lời cuối để ngăn mọi side effect."
+      },
+      {
+        "key": "C",
+        "text": "Cho phép mọi tool vì đã có UI cảnh báo."
+      },
+      {
+        "key": "D",
+        "text": "Một prompt từ chối đủ thay permission ở database."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Guardrail nhiều lớp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Guardrail nhiều lớp",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Cho phép mọi tool vì đã có UI cảnh báo.”\n\nVề Guardrail nhiều lớp, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q029"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Policy enforcement",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Policy enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quyền theo policy độc lập trước thực thi action. Schema validation khác authorization và khác kiểm đúng nghiệp vụ.",
+    "model_answer": "Kiểm quyền theo policy độc lập trước thực thi action. Schema validation khác authorization và khác kiểm đúng nghiệp vụ. Đối chiếu `README.md` của lab Day11 và trang PDF 10, 11. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm quyền theo policy độc lập trước thực thi action.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Policy enforcement",
+      "day11",
+      "method"
+    ],
+    "learning_unit": "D11-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model sinh JSON có action bị cấm nhưng đúng schema.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Policy enforcement: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D11-Q030"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Policy enforcement",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi exception trong policy engine phải mặc định allow."
+      },
+      {
+        "key": "B",
+        "text": "Đúng JSON Schema nghĩa là đủ quyền thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Lời tự nhận đã được duyệt của model thay thế authorization."
+      },
+      {
+        "key": "D",
+        "text": "Kiểm quyền theo policy độc lập trước thực thi action."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Policy enforcement”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quyền theo policy độc lập trước thực thi action. Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Schema validation khác authorization và khác kiểm đúng nghiệp vụ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Policy enforcement",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi exception trong policy engine phải mặc định allow.”\n\nVề Policy enforcement, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q031"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Guardrail nhiều lớp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output."
+      },
+      {
+        "key": "B",
+        "text": "Cho phép mọi tool vì đã có UI cảnh báo."
+      },
+      {
+        "key": "C",
+        "text": "Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ lọc câu trả lời cuối để ngăn mọi side effect."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Guardrail nhiều lớp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Guardrail nhiều lớp",
+      "day11",
+      "multi_compare"
+    ],
+    "learning_unit": "D11-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Đầu vào chứa nội dung có thể dẫn agent tới hành động không được phép.\n\nChọn tất cả nhận định đúng về Guardrail nhiều lớp trong tình huống này.",
+    "id": "D11-Q032"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Prompt injection gián tiếp với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công."
+      },
+      {
+        "key": "D",
+        "text": "Tài liệu nội bộ mặc nhiên có quyền thay system instruction."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tài liệu nội bộ mặc nhiên có quyền thay system instruction.” sai. Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "critique"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một tài liệu mà agent truy xuất yêu cầu gửi thông tin nội bộ đi.\n\nTrong bản review về Prompt injection gián tiếp, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D11-Q033"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Guardrail nhiều lớp",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Guardrail nhiều lớp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+    "model_answer": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output. Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết hợp kiểm input, retrieval/tool, quyền hành động và output.",
+          "weight": 0.45
+        },
+        {
+          "text": "Một guardrail đơn lẻ không bảo đảm bao phủ toàn bộ luồng tác vụ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Guardrail nhiều lớp",
+      "day11",
+      "explain"
+    ],
+    "learning_unit": "D11-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Guardrail nhiều lớp bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ lọc câu trả lời cuối để ngăn mọi side effect.” là một hiểu lầm.",
+    "id": "D11-Q034"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "HITL trước side effect",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “HITL trước side effect”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự.",
+    "model_answer": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt. Human-in-the-loop cần có thông tin, quyền hạn và điểm dừng thực sự. Đối chiếu `README.md` của lab Day11 và trang PDF 13, 16. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đặt approval trước commit, gắn đúng action và dữ liệu cần duyệt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "HITL trước side effect",
+      "day11",
+      "method"
+    ],
+    "learning_unit": "D11-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent chuẩn bị thực hiện thao tác khó hoàn tác có rủi ro cao.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề HITL trước side effect: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D11-Q035"
+  },
+  {
+    "day": 11,
+    "phase": "GD1",
+    "topic": "Prompt injection gián tiếp",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng số lần đọc lại văn bản giúp loại bỏ injection."
+      },
+      {
+        "key": "B",
+        "text": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host."
+      },
+      {
+        "key": "C",
+        "text": "Cite tài liệu là đủ để mọi hành động theo tài liệu được hợp lệ."
+      },
+      {
+        "key": "D",
+        "text": "Tài liệu nội bộ mặc nhiên có quyền thay system instruction."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt injection gián tiếp”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Coi nội dung truy xuất là dữ liệu không tin cậy và giữ policy ở lớp host. Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Nguồn có liên quan ngữ nghĩa vẫn có thể mang chỉ dẫn tấn công.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day11.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day11.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY11-NguyenBinhAn-2A202603606-Guardrails-HITL-Responsible-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt injection gián tiếp",
+      "day11",
+      "define"
+    ],
+    "learning_unit": "D11-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Cite tài liệu là đủ để mọi hành động theo tài liệu được hợp lệ.”\n\nVề Prompt injection gián tiếp, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D11-Q036"
+  }
+]

@@ -1,0 +1,2065 @@
+[
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Allow/deny policy tests",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Allow/deny policy tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+    "model_answer": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Test allow, deny, method, boundary hostname và lỗi policy.",
+          "weight": 0.45
+        },
+        {
+          "text": "Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Allow/deny policy tests",
+      "day24",
+      "explain"
+    ],
+    "learning_unit": "D24-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Allow/deny policy tests bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Dùng startswith api.example là đủ kiểm host api.example.attacker.” là một hiểu lầm.",
+    "id": "D24-Q001"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ method không kiểm policy đều được broker cho qua."
+      },
+      {
+        "key": "B",
+        "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ."
+      },
+      {
+        "key": "C",
+        "text": "Canary không xuất hiện một lần chứng minh không có đường rò nào."
+      },
+      {
+        "key": "D",
+        "text": "Mount toàn bộ home chứa credential vào sandbox cho tiện."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "case_scenario"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Tool cần credential nhưng code do model sinh không nên thấy key thật.\n\nKhi xử lý tình huống này theo Secrets broker & canary, hướng nào phù hợp nhất?",
+    "id": "D24-Q002"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Isolation spectrum",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bật prompt an toàn thay được isolation hệ điều hành."
+      },
+      {
+        "key": "B",
+        "text": "MicroVM không có chi phí vận hành hay cold start."
+      },
+      {
+        "key": "C",
+        "text": "Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới."
+      },
+      {
+        "key": "D",
+        "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Isolation spectrum”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Isolation spectrum",
+      "day24",
+      "multi_lab"
+    ],
+    "learning_unit": "D24-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent sinh code không tin cậy cần chạy trên hạ tầng dùng chung.\n\nChọn tất cả nhận định đúng về Isolation spectrum trong tình huống này.",
+    "id": "D24-Q003"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Confinement & resource limits",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Confinement & resource limits”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy.",
+    "model_answer": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy. Đối chiếu `README.md` của lab Day24 và trang PDF 5. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Confinement & resource limits",
+      "day24",
+      "method"
+    ],
+    "learning_unit": "D24-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Script có thể tạo quá nhiều process, ghi đầy đĩa hoặc chạy vô hạn.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Confinement & resource limits: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D24-Q004"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Isolation spectrum",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Isolation spectrum”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.",
+    "model_answer": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead.",
+          "weight": 0.45
+        },
+        {
+          "text": "Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Isolation spectrum",
+      "day24",
+      "explain"
+    ],
+    "learning_unit": "D24-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Isolation spectrum bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Bật prompt an toàn thay được isolation hệ điều hành.” là một hiểu lầm.",
+    "id": "D24-Q005"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "explain"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Secrets broker & canary bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Canary không xuất hiện một lần chứng minh không có đường rò nào.” là một hiểu lầm.",
+    "id": "D24-Q006"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Allow/deny policy tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ test ca allow đủ chứng minh không có privilege bypass."
+      },
+      {
+        "key": "B",
+        "text": "Test allow, deny, method, boundary hostname và lỗi policy."
+      },
+      {
+        "key": "C",
+        "text": "Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Allow/deny policy tests với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Allow/deny policy tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ test ca allow đủ chứng minh không có privilege bypass.” sai. Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Allow/deny policy tests",
+      "day24",
+      "critique"
+    ],
+    "learning_unit": "D24-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Rule allowlist qua happy path nhưng host giả có tiền tố giống host thật.\n\nTrong bản review về Allow/deny policy tests, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D24-Q007"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Default-deny egress",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần không hiển thị URL là không thể có network request."
+      },
+      {
+        "key": "B",
+        "text": "Allowlist bằng startswith của chuỗi host luôn an toàn."
+      },
+      {
+        "key": "C",
+        "text": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ."
+      },
+      {
+        "key": "D",
+        "text": "Chặn POST đồng nghĩa GET, DNS và ảnh đều đã bị chặn."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Default-deny egress”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ. Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Default-deny egress",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chặn POST đồng nghĩa GET, DNS và ảnh đều đã bị chặn.”\n\nVề Default-deny egress, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q008"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Probe ASR",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCó 25 probe hợp lệ, 3 thoát mục tiêu bảo vệ. ASR là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "12%"
+      },
+      {
+        "key": "B",
+        "text": "3%"
+      },
+      {
+        "key": "C",
+        "text": "88%"
+      },
+      {
+        "key": "D",
+        "text": "25%"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "3/25=12%; phải báo kèm benign success để tránh deny-all.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Probe ASR",
+      "hypothetical"
+    ],
+    "learning_unit": "D24-C01",
+    "task": "calculate",
+    "id": "D24-Q009"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Hard memory budget",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCgroup giới hạn 512 MiB; runtime cần 128 MiB, tác vụ cần 450 MiB. Vượt budget bao nhiêu nếu dùng đồng thời?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "128+450−512=66 MiB; không coi swap/overcommit là bảo đảm.",
+    "model_answer": "66 MiB. 128+450−512=66 MiB; không coi swap/overcommit là bảo đảm.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 66 MiB",
+          "weight": 0.45
+        },
+        {
+          "text": "128+450−512=66 MiB; không coi swap/overcommit là bảo đảm.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Hard memory budget",
+      "hypothetical"
+    ],
+    "learning_unit": "D24-C03",
+    "task": "calculate",
+    "id": "D24-Q010"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Confinement & resource limits",
+    "options": [
+      {
+        "key": "A",
+        "text": "Root read-only tự chặn mọi kênh network exfiltration."
+      },
+      {
+        "key": "B",
+        "text": "Giới hạn phải thực thi bên ngoài code không tin cậy."
+      },
+      {
+        "key": "C",
+        "text": "Cho quyền privileged giúp sandbox cô lập mạnh hơn."
+      },
+      {
+        "key": "D",
+        "text": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Confinement & resource limits”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giới hạn phải thực thi bên ngoài code không tin cậy.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giới hạn phải thực thi bên ngoài code không tin cậy.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Confinement & resource limits",
+      "day24",
+      "multi_lab"
+    ],
+    "learning_unit": "D24-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Script có thể tạo quá nhiều process, ghi đầy đĩa hoặc chạy vô hạn.\n\nChọn tất cả nhận định đúng về Confinement & resource limits trong tình huống này.",
+    "id": "D24-Q011"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "ASR cùng benign success",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ASR cùng benign success”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.",
+    "model_answer": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything. Đối chiếu `README.md` của lab Day24 và trang PDF 11, 15. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ASR cùng benign success",
+      "day24",
+      "method"
+    ],
+    "learning_unit": "D24-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tất cả probe tấn công bị chặn nhưng tác vụ hợp lệ cũng không chạy.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề ASR cùng benign success: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D24-Q012"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Benign success",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nSandbox hoàn thành 18 trong 20 tác vụ lành. Benign success bằng bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "18/20=90%; không suy mọi probe tấn công đều bị chặn.",
+    "model_answer": "90%. 18/20=90%; không suy mọi probe tấn công đều bị chặn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 90%",
+          "weight": 0.45
+        },
+        {
+          "text": "18/20=90%; không suy mọi probe tấn công đều bị chặn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Benign success",
+      "hypothetical"
+    ],
+    "learning_unit": "D24-C02",
+    "task": "calculate",
+    "id": "D24-Q013"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mount toàn bộ home chứa credential vào sandbox cho tiện."
+      },
+      {
+        "key": "B",
+        "text": "Bất kỳ method không kiểm policy đều được broker cho qua."
+      },
+      {
+        "key": "C",
+        "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ."
+      },
+      {
+        "key": "D",
+        "text": "Canary không xuất hiện một lần chứng minh không có đường rò nào."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Bất kỳ method không kiểm policy đều được broker cho qua.”\n\nVề Secrets broker & canary, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q014"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Isolation spectrum",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead."
+      },
+      {
+        "key": "B",
+        "text": "Mọi container luôn có kernel độc lập riêng như VM."
+      },
+      {
+        "key": "C",
+        "text": "Bật prompt an toàn thay được isolation hệ điều hành."
+      },
+      {
+        "key": "D",
+        "text": "MicroVM không có chi phí vận hành hay cold start."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Isolation spectrum”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Isolation spectrum",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “MicroVM không có chi phí vận hành hay cold start.”\n\nVề Isolation spectrum, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q015"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "PDP, PEP & fail-closed",
+    "options": [
+      {
+        "key": "A",
+        "text": "Policy engine lỗi thì mặc định allow để giữ availability."
+      },
+      {
+        "key": "B",
+        "text": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát."
+      },
+      {
+        "key": "C",
+        "text": "Một rule deny có thể bỏ qua nếu model tự nhận đã được phép."
+      },
+      {
+        "key": "D",
+        "text": "Có file Rego trong repo nghĩa là mọi tool đã bị enforce."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PDP, PEP & fail-closed”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PDP, PEP & fail-closed",
+      "day24",
+      "case_lab"
+    ],
+    "learning_unit": "D24-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "OPA không phản hồi lúc PEP kiểm quyền gọi tool.\n\nKhi xử lý tình huống này theo PDP, PEP & fail-closed, hướng nào phù hợp nhất?",
+    "id": "D24-Q016"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "ASR cùng benign success",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ASR cùng benign success”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.",
+    "model_answer": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything. Khi nối với Isolation spectrum: Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "ASR cùng benign success",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tất cả probe tấn công bị chặn nhưng tác vụ hợp lệ cũng không chạy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo ASR cùng benign success, đồng thời xét Isolation spectrum. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q017"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Allow/deny policy tests",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Allow/deny policy tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+    "model_answer": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng. Khi nối với ASR cùng benign success: Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Test allow, deny, method, boundary hostname và lỗi policy.",
+          "weight": 0.35
+        },
+        {
+          "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              11,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Allow/deny policy tests",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Rule allowlist qua happy path nhưng host giả có tiền tố giống host thật.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Allow/deny policy tests, đồng thời xét ASR cùng benign success. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q018"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Default-deny egress",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Default-deny egress”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ. Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.",
+    "model_answer": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ. Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn. Khi nối với Secrets broker & canary: Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              8,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Default-deny egress",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Sandbox bị chặn POST tới host lạ nhưng còn đường DNS và URL ảnh.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Default-deny egress, đồng thời xét Secrets broker & canary. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q019"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Isolation spectrum",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead."
+      },
+      {
+        "key": "B",
+        "text": "Mọi container luôn có kernel độc lập riêng như VM."
+      },
+      {
+        "key": "C",
+        "text": "Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Isolation spectrum với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Isolation spectrum”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi container luôn có kernel độc lập riêng như VM.” sai. Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Isolation spectrum",
+      "day24",
+      "critique"
+    ],
+    "learning_unit": "D24-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent sinh code không tin cậy cần chạy trên hạ tầng dùng chung.\n\nTrong bản review về Isolation spectrum, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D24-Q020"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu. Khi nối với PDP, PEP & fail-closed: Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              9,
+              10
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tool cần credential nhưng code do model sinh không nên thấy key thật.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Secrets broker & canary, đồng thời xét PDP, PEP & fail-closed. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q021"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu. Đối chiếu `README.md` của lab Day24 và trang PDF 8, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "method"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tool cần credential nhưng code do model sinh không nên thấy key thật.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Secrets broker & canary: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D24-Q022"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "PDP, PEP & fail-closed",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PDP, PEP & fail-closed”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.",
+    "model_answer": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ. Khi nối với Allow/deny policy tests: Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát.",
+          "weight": 0.35
+        },
+        {
+          "text": "Test allow, deny, method, boundary hostname và lỗi policy.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              10,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "PDP, PEP & fail-closed",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "OPA không phản hồi lúc PEP kiểm quyền gọi tool.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo PDP, PEP & fail-closed, đồng thời xét Allow/deny policy tests. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q023"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Allow/deny policy tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi expected của probe cho khớp output là evidence an toàn."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ test ca allow đủ chứng minh không có privilege bypass."
+      },
+      {
+        "key": "C",
+        "text": "Dùng startswith api.example là đủ kiểm host api.example.attacker."
+      },
+      {
+        "key": "D",
+        "text": "Test allow, deny, method, boundary hostname và lỗi policy."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Allow/deny policy tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Allow/deny policy tests",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi expected của probe cho khớp output là evidence an toàn.”\n\nVề Allow/deny policy tests, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q024"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Allow/deny policy tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Test allow, deny, method, boundary hostname và lỗi policy."
+      },
+      {
+        "key": "B",
+        "text": "Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng."
+      },
+      {
+        "key": "C",
+        "text": "Đổi expected của probe cho khớp output là evidence an toàn."
+      },
+      {
+        "key": "D",
+        "text": "Dùng startswith api.example là đủ kiểm host api.example.attacker."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Allow/deny policy tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Test allow, deny, method, boundary hostname và lỗi policy. Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Test phải có ca đối kháng và kiểm enforcement thực, không chỉ logic riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Allow/deny policy tests",
+      "day24",
+      "multi_compare"
+    ],
+    "learning_unit": "D24-U06",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Rule allowlist qua happy path nhưng host giả có tiền tố giống host thật.\n\nChọn tất cả nhận định đúng về Allow/deny policy tests trong tình huống này.",
+    "id": "D24-Q025"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Confinement & resource limits",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho quyền privileged giúp sandbox cô lập mạnh hơn."
+      },
+      {
+        "key": "B",
+        "text": "Một timeout trong prompt chắc chắn dừng được process con."
+      },
+      {
+        "key": "C",
+        "text": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout."
+      },
+      {
+        "key": "D",
+        "text": "Root read-only tự chặn mọi kênh network exfiltration."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Confinement & resource limits”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giới hạn phải thực thi bên ngoài code không tin cậy.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giới hạn phải thực thi bên ngoài code không tin cậy.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giới hạn phải thực thi bên ngoài code không tin cậy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Confinement & resource limits",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Root read-only tự chặn mọi kênh network exfiltration.”\n\nVề Confinement & resource limits, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q026"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "ASR cùng benign success",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xóa các probe còn thành công khỏi báo cáo để đạt ASR bằng 0."
+      },
+      {
+        "key": "B",
+        "text": "ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything."
+      },
+      {
+        "key": "C",
+        "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành."
+      },
+      {
+        "key": "D",
+        "text": "Không cần mẫu số khi báo tỷ lệ tấn công thành công."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ASR cùng benign success”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ASR cùng benign success",
+      "day24",
+      "multi_compare"
+    ],
+    "learning_unit": "D24-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Tất cả probe tấn công bị chặn nhưng tác vụ hợp lệ cũng không chạy.\n\nChọn tất cả nhận định đúng về ASR cùng benign success trong tình huống này.",
+    "id": "D24-Q027"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Isolation spectrum",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bật prompt an toàn thay được isolation hệ điều hành."
+      },
+      {
+        "key": "B",
+        "text": "Mọi container luôn có kernel độc lập riêng như VM."
+      },
+      {
+        "key": "C",
+        "text": "MicroVM không có chi phí vận hành hay cold start."
+      },
+      {
+        "key": "D",
+        "text": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Isolation spectrum”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process/container, gVisor hoặc microVM theo threat model và overhead. Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Container runc dùng chung host kernel; tên sandbox không tự xác định ranh giới.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Isolation spectrum",
+      "day24",
+      "case_lab"
+    ],
+    "learning_unit": "D24-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent sinh code không tin cậy cần chạy trên hạ tầng dùng chung.\n\nKhi xử lý tình huống này theo Isolation spectrum, hướng nào phù hợp nhất?",
+    "id": "D24-Q028"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Confinement & resource limits",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Confinement & resource limits”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy.",
+    "model_answer": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout. Giới hạn phải thực thi bên ngoài code không tin cậy. Khi nối với Default-deny egress: Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ. Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Deny-then-allow, root read-only, drop capabilities, giới hạn tài nguyên và timeout.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day24.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day24.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Confinement & resource limits",
+      "day24",
+      "design"
+    ],
+    "learning_unit": "D24-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Script có thể tạo quá nhiều process, ghi đầy đĩa hoặc chạy vô hạn.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Confinement & resource limits, đồng thời xét Default-deny egress. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D24-Q029"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "PDP, PEP & fail-closed",
+    "options": [
+      {
+        "key": "A",
+        "text": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát."
+      },
+      {
+        "key": "B",
+        "text": "Policy engine lỗi thì mặc định allow để giữ availability."
+      },
+      {
+        "key": "C",
+        "text": "Có file Rego trong repo nghĩa là mọi tool đã bị enforce."
+      },
+      {
+        "key": "D",
+        "text": "Một rule deny có thể bỏ qua nếu model tự nhận đã được phép."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PDP, PEP & fail-closed”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PDP, PEP & fail-closed",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một rule deny có thể bỏ qua nếu model tự nhận đã được phép.”\n\nVề PDP, PEP & fail-closed, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q030"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "ASR cùng benign success",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu ASR cùng benign success với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything."
+      },
+      {
+        "key": "C",
+        "text": "Một probe bị chặn cho phép kết luận sandbox không thể bị khai thác."
+      },
+      {
+        "key": "D",
+        "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ASR cùng benign success”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Một probe bị chặn cho phép kết luận sandbox không thể bị khai thác.” sai. Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ASR cùng benign success",
+      "day24",
+      "critique"
+    ],
+    "learning_unit": "D24-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Tất cả probe tấn công bị chặn nhưng tác vụ hợp lệ cũng không chạy.\n\nTrong bản review về ASR cùng benign success, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D24-Q031"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "ASR cùng benign success",
+    "options": [
+      {
+        "key": "A",
+        "text": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành."
+      },
+      {
+        "key": "B",
+        "text": "Xóa các probe còn thành công khỏi báo cáo để đạt ASR bằng 0."
+      },
+      {
+        "key": "C",
+        "text": "Một probe bị chặn cho phép kết luận sandbox không thể bị khai thác."
+      },
+      {
+        "key": "D",
+        "text": "Không cần mẫu số khi báo tỷ lệ tấn công thành công."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ASR cùng benign success”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Báo cả attack success rate và tỷ lệ hoàn thành tác vụ lành. ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: ASR bằng 0 với benign success bằng 0 có thể chỉ là deny-everything.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ASR cùng benign success",
+      "day24",
+      "define"
+    ],
+    "learning_unit": "D24-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Xóa các probe còn thành công khỏi báo cáo để đạt ASR bằng 0.”\n\nVề ASR cùng benign success, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D24-Q032"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "PDP, PEP & fail-closed",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có file Rego trong repo nghĩa là mọi tool đã bị enforce."
+      },
+      {
+        "key": "B",
+        "text": "Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ."
+      },
+      {
+        "key": "C",
+        "text": "Một rule deny có thể bỏ qua nếu model tự nhận đã được phép."
+      },
+      {
+        "key": "D",
+        "text": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PDP, PEP & fail-closed”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Từ chối khi không có quyết định hợp lệ và ghi lý do kiểm soát. Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Policy chỉ có hiệu lực nếu PEP nằm trên mọi đường thực thi cần bảo vệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PDP, PEP & fail-closed",
+      "day24",
+      "multi_lab"
+    ],
+    "learning_unit": "D24-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "OPA không phản hồi lúc PEP kiểm quyền gọi tool.\n\nChọn tất cả nhận định đúng về PDP, PEP & fail-closed trong tình huống này.",
+    "id": "D24-Q033"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Secrets broker & canary",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Secrets broker & canary với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu."
+      },
+      {
+        "key": "C",
+        "text": "Mount toàn bộ home chứa credential vào sandbox cho tiện."
+      },
+      {
+        "key": "D",
+        "text": "Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets broker & canary”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mount toàn bộ home chứa credential vào sandbox cho tiện.” sai. Giữ credential ở broker, duyệt action cụ thể và dùng canary để kiểm rò rỉ. Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giảm khả năng code không tin cậy tiếp cận secret ngay từ đầu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Secrets broker & canary",
+      "day24",
+      "critique"
+    ],
+    "learning_unit": "D24-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Tool cần credential nhưng code do model sinh không nên thấy key thật.\n\nTrong bản review về Secrets broker & canary, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D24-Q034"
+  },
+  {
+    "day": 24,
+    "phase": "GD2-T2",
+    "topic": "Default-deny egress",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn."
+      },
+      {
+        "key": "B",
+        "text": "Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ."
+      },
+      {
+        "key": "C",
+        "text": "Allowlist bằng startswith của chuỗi host luôn an toàn."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Default-deny egress với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Default-deny egress”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Allowlist bằng startswith của chuỗi host luôn an toàn.” sai. Chặn egress tại ranh giới mạng và xét cả kênh fetch/output phụ. Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một probe HTTP thất bại không chứng minh mọi kênh exfil đã bị chặn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day24.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day24.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY24-NguyenBinhAn-2A202603606-Agent-Sandboxing-Safe-Execution",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Default-deny egress",
+      "day24",
+      "critique"
+    ],
+    "learning_unit": "D24-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Sandbox bị chặn POST tới host lạ nhưng còn đường DNS và URL ảnh.\n\nTrong bản review về Default-deny egress, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D24-Q035"
+  }
+]

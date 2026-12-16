@@ -1,0 +1,2141 @@
+[
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Function Calling vs MCP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Function Calling vs MCP với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối."
+      },
+      {
+        "key": "C",
+        "text": "Function Calling là khả năng model; MCP là giao thức nối công cụ."
+      },
+      {
+        "key": "D",
+        "text": "MCP bắt model tự chạy trực tiếp mọi hàm Python."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Function Calling vs MCP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “MCP bắt model tự chạy trực tiếp mọi hàm Python.” sai. Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối. Function Calling là khả năng model; MCP là giao thức nối công cụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Function Calling vs MCP",
+      "day23",
+      "critique"
+    ],
+    "learning_unit": "D23-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Model đề xuất get_weather và ứng dụng cần lấy dữ liệu ngoài.\n\nTrong bản review về Function Calling vs MCP, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D23-Q001"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "OAuth audience & token scope",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “OAuth audience & token scope”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+    "model_answer": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện.",
+          "weight": 0.45
+        },
+        {
+          "text": "Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "OAuth audience & token scope",
+      "day23",
+      "explain"
+    ],
+    "learning_unit": "D23-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc OAuth audience & token scope bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Audience là chuỗi trang trí không cần kiểm.” là một hiểu lầm.",
+    "id": "D23-Q002"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "OAuth audience & token scope",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này."
+      },
+      {
+        "key": "B",
+        "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện."
+      },
+      {
+        "key": "C",
+        "text": "Audience là chuỗi trang trí không cần kiểm."
+      },
+      {
+        "key": "D",
+        "text": "Đưa token người dùng vào mọi log để dễ debug auth."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OAuth audience & token scope”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "OAuth audience & token scope",
+      "day23",
+      "multi_compare"
+    ],
+    "learning_unit": "D23-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Một token được cấp cho dịch vụ khác bị chuyển tiếp tới MCP server.\n\nChọn tất cả nhận định đúng về OAuth audience & token scope trong tình huống này.",
+    "id": "D23-Q003"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Multi-tenant boundaries",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Multi-tenant boundaries”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng.",
+    "model_answer": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng. Đối chiếu `04-platform/README.md` của lab Day23 và trang PDF 17. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab 04-platform/README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "Multi-tenant boundaries",
+      "day23",
+      "method"
+    ],
+    "learning_unit": "D23-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai team dùng chung runtime và một team tạo tải lớn.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Multi-tenant boundaries: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D23-Q004"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Durable runtime & approval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Approval chỉ cần một biến boolean dùng chung mọi tenant."
+      },
+      {
+        "key": "B",
+        "text": "Gọi side effect trước điểm interrupt luôn không có rủi ro replay."
+      },
+      {
+        "key": "C",
+        "text": "Có checkpoint đồng nghĩa mọi side effect đều tự exactly-once."
+      },
+      {
+        "key": "D",
+        "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Durable runtime & approval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "assignments/README.md"
+      }
+    },
+    "tags": [
+      "Durable runtime & approval",
+      "day23",
+      "case_scenario"
+    ],
+    "learning_unit": "D23-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Một agent nhận approval rồi process restart ngay trước hành động.\n\nKhi xử lý tình huống này theo Durable runtime & approval, hướng nào phù hợp nhất?",
+    "id": "D23-Q005"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "A2A task lifecycle",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agent Card chính là toàn bộ lịch sử của mọi task."
+      },
+      {
+        "key": "B",
+        "text": "Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text."
+      },
+      {
+        "key": "C",
+        "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu A2A task lifecycle với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “A2A task lifecycle”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Agent Card chính là toàn bộ lịch sử của mọi task.” sai. Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "A2A task lifecycle",
+      "day23",
+      "critique"
+    ],
+    "learning_unit": "D23-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent cần thêm dữ liệu từ user trước khi tiếp tục một task dài.\n\nTrong bản review về A2A task lifecycle, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D23-Q006"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "A2A task lifecycle",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “A2A task lifecycle”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+    "model_answer": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text. Khi nối với Durable runtime & approval: Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day23.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day23.pdf",
+            "pages": [
+              16,
+              18
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+            "file": "assignments/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "A2A task lifecycle",
+      "day23",
+      "design"
+    ],
+    "learning_unit": "D23-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent cần thêm dữ liệu từ user trước khi tiếp tục một task dài.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo A2A task lifecycle, đồng thời xét Durable runtime & approval. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D23-Q007"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "A2A task lifecycle",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “A2A task lifecycle”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+    "model_answer": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "A2A task lifecycle",
+      "day23",
+      "explain"
+    ],
+    "learning_unit": "D23-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc A2A task lifecycle bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “INPUT_REQUIRED đồng nghĩa task đã thành công.” là một hiểu lầm.",
+    "id": "D23-Q008"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Durable runtime & approval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Durable runtime & approval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.",
+    "model_answer": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác. Khi nối với Multi-tenant boundaries: Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động.",
+          "weight": 0.35
+        },
+        {
+          "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "assignments/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day23.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day23.pdf",
+            "pages": [
+              17
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+            "file": "04-platform/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Durable runtime & approval",
+      "day23",
+      "design"
+    ],
+    "learning_unit": "D23-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một agent nhận approval rồi process restart ngay trước hành động.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Durable runtime & approval, đồng thời xét Multi-tenant boundaries. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D23-Q009"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "model_answer": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin. Đối chiếu `README.md` của lab Day23 và trang PDF 10, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng registry/discovery có schema, version, health và chính sách admission.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "method"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần tìm tool theo capability thay vì hard-code từng endpoint.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Discovery & registry: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D23-Q010"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Multi-tenant boundaries",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một namespace trong tên tool đủ thay mọi kiểm soát quyền."
+      },
+      {
+        "key": "B",
+        "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant."
+      },
+      {
+        "key": "C",
+        "text": "Quota tổng toàn hệ thống tự bảo đảm công bằng từng tenant."
+      },
+      {
+        "key": "D",
+        "text": "Chia sẻ memory mọi tenant giúp loại bỏ rủi ro rò rỉ."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Multi-tenant boundaries”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "Multi-tenant boundaries",
+      "day23",
+      "case_scenario"
+    ],
+    "learning_unit": "D23-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hai team dùng chung runtime và một team tạo tải lớn.\n\nKhi xử lý tình huống này theo Multi-tenant boundaries, hướng nào phù hợp nhất?",
+    "id": "D23-Q011"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tool tự đăng ký là được phép chạy mọi quyền ngay."
+      },
+      {
+        "key": "B",
+        "text": "Dùng registry/discovery có schema, version, health và chính sách admission."
+      },
+      {
+        "key": "C",
+        "text": "Registry là kho credential công khai để mọi agent lấy key."
+      },
+      {
+        "key": "D",
+        "text": "Discovery tự bảo đảm schema không thay đổi theo phiên bản."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "case_lab"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần tìm tool theo capability thay vì hard-code từng endpoint.\n\nKhi xử lý tình huống này theo Discovery & registry, hướng nào phù hợp nhất?",
+    "id": "D23-Q012"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "OAuth audience & token scope",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu OAuth audience & token scope với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Bất kỳ JWT có chữ ký hợp lệ đều dùng được ở mọi server."
+      },
+      {
+        "key": "D",
+        "text": "Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OAuth audience & token scope”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Bất kỳ JWT có chữ ký hợp lệ đều dùng được ở mọi server.” sai. Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "OAuth audience & token scope",
+      "day23",
+      "critique"
+    ],
+    "learning_unit": "D23-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một token được cấp cho dịch vụ khác bị chuyển tiếp tới MCP server.\n\nTrong bản review về OAuth audience & token scope, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D23-Q013"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Durable runtime & approval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có checkpoint đồng nghĩa mọi side effect đều tự exactly-once."
+      },
+      {
+        "key": "B",
+        "text": "Approval chỉ cần một biến boolean dùng chung mọi tenant."
+      },
+      {
+        "key": "C",
+        "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động."
+      },
+      {
+        "key": "D",
+        "text": "Gọi side effect trước điểm interrupt luôn không có rủi ro replay."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Durable runtime & approval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Resume/replay không được biến approval cũ thành quyền cho action khác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "assignments/README.md"
+      }
+    },
+    "tags": [
+      "Durable runtime & approval",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Approval chỉ cần một biến boolean dùng chung mọi tenant.”\n\nVề Durable runtime & approval, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q014"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "model_answer": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin. Khi nối với OAuth audience & token scope: Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng registry/discovery có schema, version, health và chính sách admission.",
+          "weight": 0.35
+        },
+        {
+          "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day23.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day23.pdf",
+            "pages": [
+              11,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+            "file": "04-platform/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "design"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent cần tìm tool theo capability thay vì hard-code từng endpoint.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Discovery & registry, đồng thời xét OAuth audience & token scope. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D23-Q015"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "OAuth audience & token scope",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ JWT có chữ ký hợp lệ đều dùng được ở mọi server."
+      },
+      {
+        "key": "B",
+        "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện."
+      },
+      {
+        "key": "C",
+        "text": "Audience là chuỗi trang trí không cần kiểm."
+      },
+      {
+        "key": "D",
+        "text": "Đưa token người dùng vào mọi log để dễ debug auth."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OAuth audience & token scope”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "OAuth audience & token scope",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đưa token người dùng vào mọi log để dễ debug auth.”\n\nVề OAuth audience & token scope, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q016"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Function Calling vs MCP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối."
+      },
+      {
+        "key": "B",
+        "text": "Function Calling là khả năng model; MCP là giao thức nối công cụ."
+      },
+      {
+        "key": "C",
+        "text": "Có MCP nghĩa là không còn HTTP/API ở phía dịch vụ."
+      },
+      {
+        "key": "D",
+        "text": "Function Calling loại bỏ nhu cầu validate arguments."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Function Calling vs MCP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối. Function Calling là khả năng model; MCP là giao thức nối công cụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Function Calling vs MCP",
+      "day23",
+      "multi_compare"
+    ],
+    "learning_unit": "D23-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Model đề xuất get_weather và ứng dụng cần lấy dữ liệu ngoài.\n\nChọn tất cả nhận định đúng về Function Calling vs MCP trong tình huống này.",
+    "id": "D23-Q017"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "model_answer": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng registry/discovery có schema, version, health và chính sách admission.",
+          "weight": 0.45
+        },
+        {
+          "text": "Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "explain"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Discovery & registry bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Tool tự đăng ký là được phép chạy mọi quyền ngay.” là một hiểu lầm.",
+    "id": "D23-Q018"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "AI gateway governance",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi client được tự chọn tenant bằng một field không xác thực."
+      },
+      {
+        "key": "B",
+        "text": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp."
+      },
+      {
+        "key": "C",
+        "text": "Fallback không bao giờ thay đổi latency hay quality."
+      },
+      {
+        "key": "D",
+        "text": "Virtual key tự động cho phép bỏ qua budget tenant."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI gateway governance”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI gateway governance",
+      "day23",
+      "case_lab"
+    ],
+    "learning_unit": "D23-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhiều team gọi nhiều model và khó theo dõi ngân sách/quota.\n\nKhi xử lý tình huống này theo AI gateway governance, hướng nào phù hợp nhất?",
+    "id": "D23-Q019"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "A2A task lifecycle",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retry sau restart phải tạo task mới và side effect mới mọi lần."
+      },
+      {
+        "key": "B",
+        "text": "Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text."
+      },
+      {
+        "key": "C",
+        "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ."
+      },
+      {
+        "key": "D",
+        "text": "INPUT_REQUIRED đồng nghĩa task đã thành công."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “A2A task lifecycle”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "A2A task lifecycle",
+      "day23",
+      "multi_compare"
+    ],
+    "learning_unit": "D23-U05",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent cần thêm dữ liệu từ user trước khi tiếp tục một task dài.\n\nChọn tất cả nhận định đúng về A2A task lifecycle trong tình huống này.",
+    "id": "D23-Q020"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": [
+      {
+        "key": "A",
+        "text": "Registry là kho credential công khai để mọi agent lấy key."
+      },
+      {
+        "key": "B",
+        "text": "Discovery tự bảo đảm schema không thay đổi theo phiên bản."
+      },
+      {
+        "key": "C",
+        "text": "Dùng registry/discovery có schema, version, health và chính sách admission."
+      },
+      {
+        "key": "D",
+        "text": "Tool tự đăng ký là được phép chạy mọi quyền ngay."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Discovery tự bảo đảm schema không thay đổi theo phiên bản.”\n\nVề Discovery & registry, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q021"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Budgeted calls",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nVirtual key còn budget 0,3 USD; mỗi call tối đa 0,02 USD, không chi phí khác. Tối đa cho phép thêm bao nhiêu call?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "floor(0,3/0,02)=15, cần enforce trên đường call.",
+    "model_answer": "15 call. floor(0,3/0,02)=15, cần enforce trên đường call.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 15 call",
+          "weight": 0.45
+        },
+        {
+          "text": "floor(0,3/0,02)=15, cần enforce trên đường call.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "01-function-calling/README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Budgeted calls",
+      "hypothetical"
+    ],
+    "learning_unit": "D23-C01",
+    "task": "calculate",
+    "id": "D23-Q022"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "OAuth audience & token scope",
+    "options": [
+      {
+        "key": "A",
+        "text": "Audience là chuỗi trang trí không cần kiểm."
+      },
+      {
+        "key": "B",
+        "text": "Đưa token người dùng vào mọi log để dễ debug auth."
+      },
+      {
+        "key": "C",
+        "text": "Bất kỳ JWT có chữ ký hợp lệ đều dùng được ở mọi server."
+      },
+      {
+        "key": "D",
+        "text": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OAuth audience & token scope”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm issuer, audience, scope và không dùng pass-through token tùy tiện. Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Xác thực đúng chữ ký chưa đủ nếu token không được cấp cho resource này.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          11,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "OAuth audience & token scope",
+      "day23",
+      "case_lab"
+    ],
+    "learning_unit": "D23-U03",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một token được cấp cho dịch vụ khác bị chuyển tiếp tới MCP server.\n\nKhi xử lý tình huống này theo OAuth audience & token scope, hướng nào phù hợp nhất?",
+    "id": "D23-Q023"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "AI gateway governance",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI gateway governance”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "model_answer": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI gateway governance",
+      "day23",
+      "explain"
+    ],
+    "learning_unit": "D23-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc AI gateway governance bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Fallback không bao giờ thay đổi latency hay quality.” là một hiểu lầm.",
+    "id": "D23-Q024"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Function Calling vs MCP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có MCP nghĩa là không còn HTTP/API ở phía dịch vụ."
+      },
+      {
+        "key": "B",
+        "text": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối."
+      },
+      {
+        "key": "C",
+        "text": "Function Calling loại bỏ nhu cầu validate arguments."
+      },
+      {
+        "key": "D",
+        "text": "MCP bắt model tự chạy trực tiếp mọi hàm Python."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Function Calling vs MCP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối. Function Calling là khả năng model; MCP là giao thức nối công cụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Function Calling là khả năng model; MCP là giao thức nối công cụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Function Calling vs MCP",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có MCP nghĩa là không còn HTTP/API ở phía dịch vụ.”\n\nVề Function Calling vs MCP, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q025"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Multi-tenant boundaries",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quota tổng toàn hệ thống tự bảo đảm công bằng từng tenant."
+      },
+      {
+        "key": "B",
+        "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant."
+      },
+      {
+        "key": "C",
+        "text": "Một namespace trong tên tool đủ thay mọi kiểm soát quyền."
+      },
+      {
+        "key": "D",
+        "text": "Chia sẻ memory mọi tenant giúp loại bỏ rủi ro rò rỉ."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Multi-tenant boundaries”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "Multi-tenant boundaries",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chia sẻ memory mọi tenant giúp loại bỏ rủi ro rò rỉ.”\n\nVề Multi-tenant boundaries, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q026"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Multi-tenant boundaries",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quota tổng toàn hệ thống tự bảo đảm công bằng từng tenant."
+      },
+      {
+        "key": "B",
+        "text": "Chia sẻ memory mọi tenant giúp loại bỏ rủi ro rò rỉ."
+      },
+      {
+        "key": "C",
+        "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant."
+      },
+      {
+        "key": "D",
+        "text": "Handle định danh không thay authorization; noisy neighbour cần admission riêng."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Multi-tenant boundaries”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Handle định danh không thay authorization; noisy neighbour cần admission riêng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "Multi-tenant boundaries",
+      "day23",
+      "multi_lab"
+    ],
+    "learning_unit": "D23-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai team dùng chung runtime và một team tạo tải lớn.\n\nChọn tất cả nhận định đúng về Multi-tenant boundaries trong tình huống này.",
+    "id": "D23-Q027"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Multi-tenant boundaries",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Multi-tenant boundaries”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng.",
+    "model_answer": "Cô lập key, data/memory, tool scope, quota và observability theo tenant. Handle định danh không thay authorization; noisy neighbour cần admission riêng. Khi nối với Function Calling vs MCP: Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối. Function Calling là khả năng model; MCP là giao thức nối công cụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cô lập key, data/memory, tool scope, quota và observability theo tenant.",
+          "weight": 0.35
+        },
+        {
+          "text": "Model sinh lời gọi; client/host và MCP server thực thi theo lớp kết nối.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day23.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day23.pdf",
+            "pages": [
+              3,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Multi-tenant boundaries",
+      "day23",
+      "design"
+    ],
+    "learning_unit": "D23-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai team dùng chung runtime và một team tạo tải lớn.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Multi-tenant boundaries, đồng thời xét Function Calling vs MCP. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D23-Q028"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Discovery & registry",
+    "options": [
+      {
+        "key": "A",
+        "text": "Discovery tự bảo đảm schema không thay đổi theo phiên bản."
+      },
+      {
+        "key": "B",
+        "text": "Có mô tả tool trong registry chưa chứng minh tool đáng tin."
+      },
+      {
+        "key": "C",
+        "text": "Tool tự đăng ký là được phép chạy mọi quyền ngay."
+      },
+      {
+        "key": "D",
+        "text": "Dùng registry/discovery có schema, version, health và chính sách admission."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Discovery & registry”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng registry/discovery có schema, version, health và chính sách admission. Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Có mô tả tool trong registry chưa chứng minh tool đáng tin.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Discovery & registry",
+      "day23",
+      "multi_lab"
+    ],
+    "learning_unit": "D23-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần tìm tool theo capability thay vì hard-code từng endpoint.\n\nChọn tất cả nhận định đúng về Discovery & registry trong tình huống này.",
+    "id": "D23-Q029"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Durable runtime & approval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Durable runtime & approval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.",
+    "model_answer": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác. Đối chiếu `assignments/README.md` của lab Day23 và trang PDF 16, 18. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab assignments/README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "assignments/README.md"
+      }
+    },
+    "tags": [
+      "Durable runtime & approval",
+      "day23",
+      "method"
+    ],
+    "learning_unit": "D23-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một agent nhận approval rồi process restart ngay trước hành động.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Durable runtime & approval: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D23-Q030"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Tenant token quota",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTenant có 10.000 input token/phút; đã dùng 8.200. Request mới cần 2.000, không có refill trong lúc xét. Thiếu bao nhiêu token?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Còn 1.800; 2.000−1.800=200, nên chưa admit.",
+    "model_answer": "200 token. Còn 1.800; 2.000−1.800=200, nên chưa admit.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 200 token",
+          "weight": 0.45
+        },
+        {
+          "text": "Còn 1.800; 2.000−1.800=200, nên chưa admit.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Tenant token quota",
+      "hypothetical"
+    ],
+    "learning_unit": "D23-C03",
+    "task": "calculate",
+    "id": "D23-Q031"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "AI gateway governance",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fallback không bao giờ thay đổi latency hay quality."
+      },
+      {
+        "key": "B",
+        "text": "Virtual key tự động cho phép bỏ qua budget tenant."
+      },
+      {
+        "key": "C",
+        "text": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp."
+      },
+      {
+        "key": "D",
+        "text": "Mọi client được tự chọn tenant bằng một field không xác thực."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI gateway governance”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI gateway governance",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi client được tự chọn tenant bằng một field không xác thực.”\n\nVề AI gateway governance, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q032"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "A2A task lifecycle",
+    "options": [
+      {
+        "key": "A",
+        "text": "INPUT_REQUIRED đồng nghĩa task đã thành công."
+      },
+      {
+        "key": "B",
+        "text": "Retry sau restart phải tạo task mới và side effect mới mọi lần."
+      },
+      {
+        "key": "C",
+        "text": "Agent Card chính là toàn bộ lịch sử của mọi task."
+      },
+      {
+        "key": "D",
+        "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “A2A task lifecycle”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "A2A task lifecycle",
+      "day23",
+      "define"
+    ],
+    "learning_unit": "D23-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Retry sau restart phải tạo task mới và side effect mới mọi lần.”\n\nVề A2A task lifecycle, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D23-Q033"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Admission allowlist",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nRegistry có 12 tool; team được phép 5, trong 5 có 1 bị revoke. Team còn được gọi bao nhiêu tool?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 tool"
+      },
+      {
+        "key": "B",
+        "text": "12 tool"
+      },
+      {
+        "key": "C",
+        "text": "11 tool"
+      },
+      {
+        "key": "D",
+        "text": "5 tool"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "5−1=4; hiện diện trong registry không tự cấp quyền.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "04-platform/README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Admission allowlist",
+      "hypothetical"
+    ],
+    "learning_unit": "D23-C02",
+    "task": "calculate",
+    "id": "D23-Q034"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "AI gateway governance",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp."
+      },
+      {
+        "key": "B",
+        "text": "Virtual key tự động cho phép bỏ qua budget tenant."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu AI gateway governance với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI gateway governance”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Virtual key tự động cho phép bỏ qua budget tenant.” sai. Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI gateway governance",
+      "day23",
+      "critique"
+    ],
+    "learning_unit": "D23-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Nhiều team gọi nhiều model và khó theo dõi ngân sách/quota.\n\nTrong bản review về AI gateway governance, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D23-Q035"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "AI gateway governance",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI gateway governance”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output.",
+    "model_answer": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp. Gateway tập trung kiểm soát nhưng không tự bảo đảm chất lượng mọi output. Khi nối với A2A task lifecycle: Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ. Giao việc giữa agent cần trạng thái, định danh và output, không chỉ chat text. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa auth, virtual keys, budget, routing và telemetry vào cổng kiểm soát phù hợp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Lưu task state và chuyển trạng thái INPUT_REQUIRED với contract rõ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day23.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day23.pdf",
+            "pages": [
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "AI gateway governance",
+      "day23",
+      "design"
+    ],
+    "learning_unit": "D23-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhiều team gọi nhiều model và khó theo dõi ngân sách/quota.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo AI gateway governance, đồng thời xét A2A task lifecycle. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D23-Q036"
+  },
+  {
+    "day": 23,
+    "phase": "GD2-T2",
+    "topic": "Durable runtime & approval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Durable runtime & approval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.",
+    "model_answer": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động. Resume/replay không được biến approval cũ thành quyền cho action khác.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng checkpoint bền và khóa idempotency gắn đúng hành động.",
+          "weight": 0.45
+        },
+        {
+          "text": "Resume/replay không được biến approval cũ thành quyền cho action khác.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day23.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day23.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY23-NguyenBinhAn-2A202603606-AI-Gateway-MCP-A2A",
+        "file": "assignments/README.md"
+      }
+    },
+    "tags": [
+      "Durable runtime & approval",
+      "day23",
+      "explain"
+    ],
+    "learning_unit": "D23-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Durable runtime & approval bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Gọi side effect trước điểm interrupt luôn không có rủi ro replay.” là một hiểu lầm.",
+    "id": "D23-Q037"
+  }
+]

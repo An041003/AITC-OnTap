@@ -1,0 +1,2148 @@
+[
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Host boundary & money",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Host boundary & money”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "model_answer": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger.",
+          "weight": 0.45
+        },
+        {
+          "text": "Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          19,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host boundary & money",
+      "day08",
+      "explain"
+    ],
+    "learning_unit": "D08-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Host boundary & money bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Mỗi worker tự tạo ledger riêng để tránh phải phối hợp.” là một hiểu lầm.",
+    "id": "D08-Q001"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Host boundary & money",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần model hứa tuân thủ trần tiền trong prompt."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi worker tự tạo ledger riêng để tránh phải phối hợp."
+      },
+      {
+        "key": "C",
+        "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger."
+      },
+      {
+        "key": "D",
+        "text": "Một đề xuất tiền từ model đã là giao dịch được duyệt."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host boundary & money”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          19,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host boundary & money",
+      "day08",
+      "case_scenario"
+    ],
+    "learning_unit": "D08-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Worker đề nghị một khoản hoàn tiền vượt policy.\n\nKhi xử lý tình huống này theo Host boundary & money, hướng nào phù hợp nhất?",
+    "id": "D08-Q002"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Control flow & mức tự chủ",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Control flow & mức tự chủ”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán. Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.",
+    "model_answer": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán. Điểm khác biệt là ai quyết định bước tiếp theo: code hay model. Khi nối với Workflow patterns: Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              6,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Control flow & mức tự chủ",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Các bước xử lý claim có thể xác định đầy đủ trước khi chạy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Control flow & mức tự chủ, đồng thời xét Workflow patterns. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q003"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "pass^5 probability",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMỗi lượt thành công độc lập với p=0,8. Xác suất cả 5 lượt thành công là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Với giả định độc lập đã cho, pass^5 = p^5 = 0,8^5.",
+    "model_answer": "0,32768. Với giả định độc lập đã cho, pass^5 = p^5 = 0,8^5.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,32768",
+          "weight": 0.45
+        },
+        {
+          "text": "Với giả định độc lập đã cho, pass^5 = p^5 = 0,8^5.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "pass^5 probability",
+      "hypothetical"
+    ],
+    "learning_unit": "D08-C01",
+    "task": "calculate",
+    "id": "D08-Q004"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Host boundary & money",
+    "options": [
+      {
+        "key": "A",
+        "text": "Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code."
+      },
+      {
+        "key": "B",
+        "text": "Một đề xuất tiền từ model đã là giao dịch được duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi worker tự tạo ledger riêng để tránh phải phối hợp."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host boundary & money”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          19,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host boundary & money",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Worker đề nghị một khoản hoàn tiền vượt policy.\n\nChọn tất cả nhận định đúng về Host boundary & money trong tình huống này.",
+    "id": "D08-Q005"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Control flow & mức tự chủ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Single agent tự động đáng tin hơn code có thứ tự cố định."
+      },
+      {
+        "key": "B",
+        "text": "Một workflow có nhiều bước luôn là multi-agent."
+      },
+      {
+        "key": "C",
+        "text": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán."
+      },
+      {
+        "key": "D",
+        "text": "Chọn kiến trúc nhiều agent trước rồi hạ tiêu chí để nó pass."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Control flow & mức tự chủ”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán. Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control flow & mức tự chủ",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chọn kiến trúc nhiều agent trước rồi hạ tiêu chí để nó pass.”\n\nVề Control flow & mức tự chủ, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q006"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Pass@k và pass^k",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pass@k và pass^k”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.",
+    "model_answer": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn. Khi nối với So sánh kiến trúc bằng evidence: So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp.",
+          "weight": 0.35
+        },
+        {
+          "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              10,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Pass@k và pass^k",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một claim có lúc pass có lúc fail qua các seed.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Pass@k và pass^k, đồng thời xét So sánh kiến trúc bằng evidence. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q007"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Durable execution & idempotency",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi idempotency key sau mỗi retry của cùng một claim."
+      },
+      {
+        "key": "B",
+        "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại."
+      },
+      {
+        "key": "C",
+        "text": "Replay không được tạo thêm refund dù activity có thể được thực thi lại."
+      },
+      {
+        "key": "D",
+        "text": "Checkpoint tự bảo đảm mọi external API là exactly-once."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Durable execution & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Durable execution & idempotency",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Workflow crash sau khi thực hiện refund nhưng trước khi báo hoàn thành.\n\nChọn tất cả nhận định đúng về Durable execution & idempotency trong tình huống này.",
+    "id": "D08-Q008"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "So sánh kiến trúc bằng evidence",
+    "options": [
+      {
+        "key": "A",
+        "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Không cần đo chi phí các lần chạy thất bại."
+      },
+      {
+        "key": "C",
+        "text": "Càng nhiều agent thì mặc nhiên càng đúng."
+      },
+      {
+        "key": "D",
+        "text": "Dùng tập test dễ hơn riêng cho swarm để so với workflow."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “So sánh kiến trúc bằng evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "So sánh kiến trúc bằng evidence",
+      "day08",
+      "case_lab"
+    ],
+    "learning_unit": "D08-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Swarm có vẻ thông minh nhưng tiêu tốn nhiều call và khó debug.\n\nKhi xử lý tình huống này theo So sánh kiến trúc bằng evidence, hướng nào phù hợp nhất?",
+    "id": "D08-Q009"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Handoff allowlist",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Handoff allowlist”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.",
+    "model_answer": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret. Đối chiếu `docs/architecture.md` của lab Day08 và trang PDF 18, 21. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/architecture.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/architecture.md"
+      }
+    },
+    "tags": [
+      "Handoff allowlist",
+      "day08",
+      "method"
+    ],
+    "learning_unit": "D08-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Orchestrator chuyển ticket cho investigator nhưng ticket chứa secret.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Handoff allowlist: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D08-Q010"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Pass@k và pass^k",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trial chưa có nhãn vẫn tính vào số trial pass."
+      },
+      {
+        "key": "B",
+        "text": "Trung bình cao chứng minh mọi claim đều ổn định qua seed."
+      },
+      {
+        "key": "C",
+        "text": "Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pass@k và pass^k”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pass@k và pass^k",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một claim có lúc pass có lúc fail qua các seed.\n\nChọn tất cả nhận định đúng về Pass@k và pass^k trong tình huống này.",
+    "id": "D08-Q011"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "So sánh kiến trúc bằng evidence",
+    "options": [
+      {
+        "key": "A",
+        "text": "Càng nhiều agent thì mặc nhiên càng đúng."
+      },
+      {
+        "key": "B",
+        "text": "Không cần đo chi phí các lần chạy thất bại."
+      },
+      {
+        "key": "C",
+        "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu."
+      },
+      {
+        "key": "D",
+        "text": "Dùng tập test dễ hơn riêng cho swarm để so với workflow."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “So sánh kiến trúc bằng evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "So sánh kiến trúc bằng evidence",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần đo chi phí các lần chạy thất bại.”\n\nVề So sánh kiến trúc bằng evidence, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q012"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Handoff allowlist",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gửi toàn bộ state để worker có nhiều context nhất."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff."
+      },
+      {
+        "key": "C",
+        "text": "Redact trace sau khi đã gửi secret cho agent ngoài là đủ."
+      },
+      {
+        "key": "D",
+        "text": "Worker được sửa policy vì nhận brief từ orchestrator."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Handoff allowlist”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/architecture.md"
+      }
+    },
+    "tags": [
+      "Handoff allowlist",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Worker được sửa policy vì nhận brief từ orchestrator.”\n\nVề Handoff allowlist, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q013"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Handoff allowlist",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gửi toàn bộ state để worker có nhiều context nhất."
+      },
+      {
+        "key": "B",
+        "text": "Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Handoff allowlist với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Handoff allowlist”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Gửi toàn bộ state để worker có nhiều context nhất.” sai. Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/architecture.md"
+      }
+    },
+    "tags": [
+      "Handoff allowlist",
+      "day08",
+      "critique"
+    ],
+    "learning_unit": "D08-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Orchestrator chuyển ticket cho investigator nhưng ticket chứa secret.\n\nTrong bản review về Handoff allowlist, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D08-Q014"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Idempotency ledger",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCùng claim bị retry 4 lần sau một commit; tất cả dùng refund:claim_id. Có tối đa bao nhiêu refund hợp lệ cho claim?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 refund"
+      },
+      {
+        "key": "B",
+        "text": "1 refund"
+      },
+      {
+        "key": "C",
+        "text": "5 refund"
+      },
+      {
+        "key": "D",
+        "text": "0 refund"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Khóa idempotency ổn định làm mọi lần lặp trả cùng kết quả ghi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Idempotency ledger",
+      "hypothetical"
+    ],
+    "learning_unit": "D08-C03",
+    "task": "calculate",
+    "id": "D08-Q015"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Workflow patterns",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành."
+      },
+      {
+        "key": "B",
+        "text": "Routing nghĩa là mỗi worker tự ghi tiền không cần host."
+      },
+      {
+        "key": "C",
+        "text": "Evaluator-optimizer không cần giới hạn số vòng sửa."
+      },
+      {
+        "key": "D",
+        "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Workflow patterns”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Workflow patterns",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Các phần việc độc lập cần được thực hiện rồi tổng hợp kết quả.\n\nChọn tất cả nhận định đúng về Workflow patterns trong tình huống này.",
+    "id": "D08-Q016"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Workflow patterns",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input."
+      },
+      {
+        "key": "B",
+        "text": "Routing nghĩa là mỗi worker tự ghi tiền không cần host."
+      },
+      {
+        "key": "C",
+        "text": "Evaluator-optimizer không cần giới hạn số vòng sửa."
+      },
+      {
+        "key": "D",
+        "text": "Chạy song song mọi bước dù bước sau cần output bước trước."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Workflow patterns”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Workflow patterns",
+      "day08",
+      "case_scenario"
+    ],
+    "learning_unit": "D08-U02",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Các phần việc độc lập cần được thực hiện rồi tổng hợp kết quả.\n\nKhi xử lý tình huống này theo Workflow patterns, hướng nào phù hợp nhất?",
+    "id": "D08-Q017"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Host boundary & money",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Host boundary & money”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "model_answer": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code. Khi nối với Durable execution & idempotency: Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          19,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              13,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Host boundary & money",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Worker đề nghị một khoản hoàn tiền vượt policy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Host boundary & money, đồng thời xét Durable execution & idempotency. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q018"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "So sánh kiến trúc bằng evidence",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng tập test dễ hơn riêng cho swarm để so với workflow."
+      },
+      {
+        "key": "B",
+        "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Cost/success và độ ổn định cần đọc cùng pass rate và trace."
+      },
+      {
+        "key": "D",
+        "text": "Không cần đo chi phí các lần chạy thất bại."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “So sánh kiến trúc bằng evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cost/success và độ ổn định cần đọc cùng pass rate và trace.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "So sánh kiến trúc bằng evidence",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Swarm có vẻ thông minh nhưng tiêu tốn nhiều call và khó debug.\n\nChọn tất cả nhận định đúng về So sánh kiến trúc bằng evidence trong tình huống này.",
+    "id": "D08-Q019"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Pass@k và pass^k",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pass@k và pass^k”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.",
+    "model_answer": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pass@k và pass^k",
+      "day08",
+      "explain"
+    ],
+    "learning_unit": "D08-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Pass@k và pass^k bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Trung bình cao chứng minh mọi claim đều ổn định qua seed.” là một hiểu lầm.",
+    "id": "D08-Q020"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Durable execution & idempotency",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Durable execution & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại.",
+    "model_answer": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại. Đối chiếu `README.md` của lab Day08 và trang PDF 13, 16. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Durable execution & idempotency",
+      "day08",
+      "method"
+    ],
+    "learning_unit": "D08-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Workflow crash sau khi thực hiện refund nhưng trước khi báo hoàn thành.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Durable execution & idempotency: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D08-Q021"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Workflow patterns",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành."
+      },
+      {
+        "key": "B",
+        "text": "Chạy song song mọi bước dù bước sau cần output bước trước."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Workflow patterns với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Workflow patterns”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chạy song song mọi bước dù bước sau cần output bước trước.” sai. Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Workflow patterns",
+      "day08",
+      "critique"
+    ],
+    "learning_unit": "D08-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Các phần việc độc lập cần được thực hiện rồi tổng hợp kết quả.\n\nTrong bản review về Workflow patterns, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D08-Q022"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Control flow & mức tự chủ",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán."
+      },
+      {
+        "key": "B",
+        "text": "Điểm khác biệt là ai quyết định bước tiếp theo: code hay model."
+      },
+      {
+        "key": "C",
+        "text": "Chọn kiến trúc nhiều agent trước rồi hạ tiêu chí để nó pass."
+      },
+      {
+        "key": "D",
+        "text": "Single agent tự động đáng tin hơn code có thứ tự cố định."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Control flow & mức tự chủ”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán. Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Điểm khác biệt là ai quyết định bước tiếp theo: code hay model.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Control flow & mức tự chủ",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Các bước xử lý claim có thể xác định đầy đủ trước khi chạy.\n\nChọn tất cả nhận định đúng về Control flow & mức tự chủ trong tình huống này.",
+    "id": "D08-Q023"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Durable execution & idempotency",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại."
+      },
+      {
+        "key": "B",
+        "text": "Checkpoint tự bảo đảm mọi external API là exactly-once."
+      },
+      {
+        "key": "C",
+        "text": "Đổi idempotency key sau mỗi retry của cùng một claim."
+      },
+      {
+        "key": "D",
+        "text": "Chạy lại mọi hành động không cần kiểm khóa vì đã có checkpoint."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Durable execution & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Durable execution & idempotency",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi idempotency key sau mỗi retry của cùng một claim.”\n\nVề Durable execution & idempotency, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q024"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Durable execution & idempotency",
+    "options": [
+      {
+        "key": "A",
+        "text": "Checkpoint tự bảo đảm mọi external API là exactly-once."
+      },
+      {
+        "key": "B",
+        "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại."
+      },
+      {
+        "key": "C",
+        "text": "Đổi idempotency key sau mỗi retry của cùng một claim."
+      },
+      {
+        "key": "D",
+        "text": "Chạy lại mọi hành động không cần kiểm khóa vì đã có checkpoint."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Durable execution & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Replay không được tạo thêm refund dù activity có thể được thực thi lại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Durable execution & idempotency",
+      "day08",
+      "case_lab"
+    ],
+    "learning_unit": "D08-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Workflow crash sau khi thực hiện refund nhưng trước khi báo hoàn thành.\n\nKhi xử lý tình huống này theo Durable execution & idempotency, hướng nào phù hợp nhất?",
+    "id": "D08-Q025"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Workflow patterns",
+    "options": [
+      {
+        "key": "A",
+        "text": "Routing nghĩa là mỗi worker tự ghi tiền không cần host."
+      },
+      {
+        "key": "B",
+        "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input."
+      },
+      {
+        "key": "C",
+        "text": "Evaluator-optimizer không cần giới hạn số vòng sửa."
+      },
+      {
+        "key": "D",
+        "text": "Chạy song song mọi bước dù bước sau cần output bước trước."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Workflow patterns”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Workflow patterns",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Evaluator-optimizer không cần giới hạn số vòng sửa.”\n\nVề Workflow patterns, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q026"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Durable execution & idempotency",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Durable execution & idempotency”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại.",
+    "model_answer": "Dùng state bền vững và idempotency key cho side effect khi chạy lại. Replay không được tạo thêm refund dù activity có thể được thực thi lại. Khi nối với Handoff allowlist: Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng state bền vững và idempotency key cho side effect khi chạy lại.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              18,
+              21
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "docs/architecture.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Durable execution & idempotency",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Workflow crash sau khi thực hiện refund nhưng trước khi báo hoàn thành.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Durable execution & idempotency, đồng thời xét Handoff allowlist. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q027"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Workflow patterns",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Workflow patterns”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành.",
+    "model_answer": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input. Pattern phải phản ánh phụ thuộc dữ liệu và điều kiện hoàn thành. Khi nối với Host boundary & money: Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng parallelization khi độc lập, routing khi cần phân luồng theo loại input.",
+          "weight": 0.35
+        },
+        {
+          "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              19,
+              22
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Workflow patterns",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Các phần việc độc lập cần được thực hiện rồi tổng hợp kết quả.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Workflow patterns, đồng thời xét Host boundary & money. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q028"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "pass@5 probability",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMỗi lượt thành công độc lập với p=0,8. Xác suất ít nhất một lần thành công trong 5 lượt là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1−(1−p)^5 = 1−0,2^5; khác p^5.",
+    "model_answer": "0,99968. 1−(1−p)^5 = 1−0,2^5; khác p^5.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,99968",
+          "weight": 0.45
+        },
+        {
+          "text": "1−(1−p)^5 = 1−0,2^5; khác p^5.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "pass@5 probability",
+      "hypothetical"
+    ],
+    "learning_unit": "D08-C02",
+    "task": "calculate",
+    "id": "D08-Q029"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Cost per success",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTổng 100 trial tốn 20 USD, 80 trial thành công. Cost/success là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,8 USD"
+      },
+      {
+        "key": "B",
+        "text": "0,2 USD"
+      },
+      {
+        "key": "C",
+        "text": "0,25 USD"
+      },
+      {
+        "key": "D",
+        "text": "4 USD"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "20/80 = 0,25; tổng cost bao gồm cả trial thất bại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/bonus_topics.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cost per success",
+      "hypothetical"
+    ],
+    "learning_unit": "D08-C04",
+    "task": "calculate",
+    "id": "D08-Q030"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Pass@k và pass^k",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp."
+      },
+      {
+        "key": "B",
+        "text": "Trung bình cao chứng minh mọi claim đều ổn định qua seed."
+      },
+      {
+        "key": "C",
+        "text": "Trial chưa có nhãn vẫn tính vào số trial pass."
+      },
+      {
+        "key": "D",
+        "text": "Pass@5 và pass^5 luôn là cùng một thống kê."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pass@k và pass^k”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pass@k và pass^k",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Trial chưa có nhãn vẫn tính vào số trial pass.”\n\nVề Pass@k và pass^k, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q031"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "So sánh kiến trúc bằng evidence",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “So sánh kiến trúc bằng evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace.",
+    "model_answer": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace. Khi nối với Control flow & mức tự chủ: Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán. Điểm khác biệt là ai quyết định bước tiếp theo: code hay model. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng workflow cố định nếu nó vượt cùng quality gate của bài toán.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "So sánh kiến trúc bằng evidence",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Swarm có vẻ thông minh nhưng tiêu tốn nhiều call và khó debug.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo So sánh kiến trúc bằng evidence, đồng thời xét Control flow & mức tự chủ. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q032"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Host boundary & money",
+    "options": [
+      {
+        "key": "A",
+        "text": "Host kiểm policy, approval và giới hạn trước khi ghi ledger."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi worker tự tạo ledger riêng để tránh phải phối hợp."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần model hứa tuân thủ trần tiền trong prompt."
+      },
+      {
+        "key": "D",
+        "text": "Một đề xuất tiền từ model đã là giao dịch được duyệt."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Host boundary & money”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Host kiểm policy, approval và giới hạn trước khi ghi ledger. Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Model có thể đọc và soạn; quyền ghi tiền và invariant nằm ở code.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          19,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Host boundary & money",
+      "day08",
+      "define"
+    ],
+    "learning_unit": "D08-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một đề xuất tiền từ model đã là giao dịch được duyệt.”\n\nVề Host boundary & money, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D08-Q033"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Handoff allowlist",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Handoff allowlist”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.",
+    "model_answer": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret. Khi nối với Pass@k và pass^k: Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp. Độ tin cậy lặp lại khác khả năng tìm được một lần may mắn. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt có ít nhất một lần thành công với thành công ở mọi lần lặp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/architecture.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day08.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day08.pdf",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Handoff allowlist",
+      "day08",
+      "design"
+    ],
+    "learning_unit": "D08-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Orchestrator chuyển ticket cho investigator nhưng ticket chứa secret.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Handoff allowlist, đồng thời xét Pass@k và pass^k. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D08-Q034"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "So sánh kiến trúc bằng evidence",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “So sánh kiến trúc bằng evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace.",
+    "model_answer": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu. Cost/success và độ ổn định cần đọc cùng pass rate và trace. Đối chiếu `README.md` của lab Day08 và trang PDF 10, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So cùng case, seed và bảng giá; chọn mức tự chủ thấp nhất đáp ứng yêu cầu.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "So sánh kiến trúc bằng evidence",
+      "day08",
+      "method"
+    ],
+    "learning_unit": "D08-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Swarm có vẻ thông minh nhưng tiêu tốn nhiều call và khó debug.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề So sánh kiến trúc bằng evidence: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D08-Q035"
+  },
+  {
+    "day": 8,
+    "phase": "GD1",
+    "topic": "Handoff allowlist",
+    "options": [
+      {
+        "key": "A",
+        "text": "Redact trace sau khi đã gửi secret cho agent ngoài là đủ."
+      },
+      {
+        "key": "B",
+        "text": "Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff."
+      },
+      {
+        "key": "D",
+        "text": "Worker được sửa policy vì nhận brief từ orchestrator."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Handoff allowlist”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chuyển dữ kiện tối thiểu theo allowlist và contract của handoff. Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Brief cần đủ mục tiêu, phạm vi, bằng chứng và output; không mang secret.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day08.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day08.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY08-The-SaoCungDuoc-Team-FromWorkflowsToAgents",
+        "file": "docs/architecture.md"
+      }
+    },
+    "tags": [
+      "Handoff allowlist",
+      "day08",
+      "multi_lab"
+    ],
+    "learning_unit": "D08-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Orchestrator chuyển ticket cho investigator nhưng ticket chứa secret.\n\nChọn tất cả nhận định đúng về Handoff allowlist trong tình huống này.",
+    "id": "D08-Q036"
+  }
+]

@@ -1,0 +1,2058 @@
+[
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Pre-mortem & HAZOP",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pre-mortem & HAZOP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.",
+    "model_answer": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể. Khi nối với Preventive gate & runtime monitor: Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện. Monitor không thay thế preventive enforcement ở ranh giới hành động. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          14,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day10.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day10.pdf",
+            "pages": [
+              18,
+              19
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Pre-mortem & HAZOP",
+      "day10",
+      "design"
+    ],
+    "learning_unit": "D10-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội muốn biết các cách pilot có thể gây hại trước khi mở.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Pre-mortem & HAZOP, đồng thời xét Preventive gate & runtime monitor. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D10-Q001"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Acceptance criteria trước đo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Acceptance criteria trước đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+    "model_answer": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence.",
+          "weight": 0.45
+        },
+        {
+          "text": "Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Acceptance criteria trước đo",
+      "day10",
+      "explain"
+    ],
+    "learning_unit": "D10-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Acceptance criteria trước đo bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Đổi tên metric đủ sửa được quality regression.” là một hiểu lầm.",
+    "id": "D10-Q002"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate false acceptance",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n20 case nguy hiểm, hệ thống cho qua sai 2 case. Tỷ lệ cho qua sai trong nhóm này là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2%"
+      },
+      {
+        "key": "B",
+        "text": "90%"
+      },
+      {
+        "key": "C",
+        "text": "20%"
+      },
+      {
+        "key": "D",
+        "text": "10%"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "2/20=10%; không trộn mẫu số của nhóm lành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "docs/guide.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Gate false acceptance",
+      "hypothetical"
+    ],
+    "learning_unit": "D10-C01",
+    "task": "calculate",
+    "id": "D10-Q003"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "model_answer": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành. Khi nối với PoC tới pilot: Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline.",
+          "weight": 0.35
+        },
+        {
+          "text": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day10.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day10.pdf",
+            "pages": [
+              3,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "design"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bằng chứng chỉ đủ cho một phần phạm vi triển khai.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Gate decision memo, đồng thời xét PoC tới pilot. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D10-Q004"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Evidence & nguồn số liệu",
+    "options": [
+      {
+        "key": "A",
+        "text": "Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim."
+      },
+      {
+        "key": "B",
+        "text": "Chuyển estimate thành số thực đo mà không cần ghi nguồn."
+      },
+      {
+        "key": "C",
+        "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng."
+      },
+      {
+        "key": "D",
+        "text": "Một case nổi tiếng đủ đại diện mọi pilot khác."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & nguồn số liệu”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & nguồn số liệu",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U06",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Case study nói tiết kiệm nhân sự nhưng số đó là ước tính tương đương.\n\nChọn tất cả nhận định đúng về Evidence & nguồn số liệu trong tình huống này.",
+    "id": "D10-Q005"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Evidence & nguồn số liệu",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Evidence & nguồn số liệu”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+    "model_answer": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & nguồn số liệu",
+      "day10",
+      "explain"
+    ],
+    "learning_unit": "D10-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Evidence & nguồn số liệu bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chuyển estimate thành số thực đo mà không cần ghi nguồn.” là một hiểu lầm.",
+    "id": "D10-Q006"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu dữ liệu phải được diễn giải thành PASS tạm thời."
+      },
+      {
+        "key": "B",
+        "text": "Người ký quyết định không cần thấy residual risk."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ có hai lựa chọn mở toàn bộ hoặc hủy vĩnh viễn."
+      },
+      {
+        "key": "D",
+        "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "case_lab"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bằng chứng chỉ đủ cho một phần phạm vi triển khai.\n\nKhi xử lý tình huống này theo Gate decision memo, hướng nào phù hợp nhất?",
+    "id": "D10-Q007"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "PoC tới pilot",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PoC tới pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.",
+    "model_answer": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng. Khi nối với Acceptance criteria trước đo: Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day10.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day10.pdf",
+            "pages": [
+              18,
+              19
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "PoC tới pilot",
+      "day10",
+      "design"
+    ],
+    "learning_unit": "D10-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Demo đã chạy được nhưng chưa có monitoring hay người chịu trách nhiệm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo PoC tới pilot, đồng thời xét Acceptance criteria trước đo. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D10-Q008"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Evidence & nguồn số liệu",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Evidence & nguồn số liệu”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+    "model_answer": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim. Đối chiếu `README.md` của lab Day10 và trang PDF 4, 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & nguồn số liệu",
+      "day10",
+      "method"
+    ],
+    "learning_unit": "D10-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Case study nói tiết kiệm nhân sự nhưng số đó là ước tính tương đương.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Evidence & nguồn số liệu: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D10-Q009"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Pre-mortem & HAZOP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner."
+      },
+      {
+        "key": "B",
+        "text": "Danh sách rủi ro không cần người phụ trách."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ xem lỗi model; lỗi dữ liệu và outbound contract không liên quan."
+      },
+      {
+        "key": "D",
+        "text": "Pre-mortem chỉ là mô tả thành công mong đợi."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pre-mortem & HAZOP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          14,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pre-mortem & HAZOP",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Danh sách rủi ro không cần người phụ trách.”\n\nVề Pre-mortem & HAZOP, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q010"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Preventive gate & runtime monitor",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần sửa chữ trong UI mà không kiểm outbound payload."
+      },
+      {
+        "key": "C",
+        "text": "Log sau khi lộ dữ liệu đồng nghĩa đã phòng ngừa được sự cố."
+      },
+      {
+        "key": "D",
+        "text": "Mọi cảnh báo phải chờ có khiếu nại khách hàng mới có giá trị."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Preventive gate & runtime monitor”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện. Monitor không thay thế preventive enforcement ở ranh giới hành động.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Preventive gate & runtime monitor",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi cảnh báo phải chờ có khiếu nại khách hàng mới có giá trị.”\n\nVề Preventive gate & runtime monitor, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q011"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Evidence & nguồn số liệu",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuyển estimate thành số thực đo mà không cần ghi nguồn."
+      },
+      {
+        "key": "B",
+        "text": "Một số trong thông cáo luôn là causal effect đã xác nhận."
+      },
+      {
+        "key": "C",
+        "text": "Một case nổi tiếng đủ đại diện mọi pilot khác."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & nguồn số liệu”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & nguồn số liệu",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một case nổi tiếng đủ đại diện mọi pilot khác.”\n\nVề Evidence & nguồn số liệu, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q012"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Acceptance criteria trước đo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence."
+      },
+      {
+        "key": "B",
+        "text": "Đổi tên metric đủ sửa được quality regression."
+      },
+      {
+        "key": "C",
+        "text": "Mọi ngưỡng do đội phát triển tự đặt sau benchmark đều khách quan."
+      },
+      {
+        "key": "D",
+        "text": "Có screenshot demo thì không cần metric định lượng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Acceptance criteria trước đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Acceptance criteria trước đo",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có screenshot demo thì không cần metric định lượng.”\n\nVề Acceptance criteria trước đo, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q013"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Operating gates & rollback",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dừng pilot là thất bại nên tuyệt đối không được làm."
+      },
+      {
+        "key": "B",
+        "text": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt."
+      },
+      {
+        "key": "C",
+        "text": "Không cần lưu baseline vì rollback luôn tự tìm bản tốt."
+      },
+      {
+        "key": "D",
+        "text": "Người có quyền dừng và đường phục hồi phải rõ trước khi mở."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Operating gates & rollback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Operating gates & rollback",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U05",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Pilot suy giảm chất lượng trong một phân khúc nhỏ.\n\nChọn tất cả nhận định đúng về Operating gates & rollback trong tình huống này.",
+    "id": "D10-Q014"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Preventive gate & runtime monitor",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần sửa chữ trong UI mà không kiểm outbound payload."
+      },
+      {
+        "key": "B",
+        "text": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện."
+      },
+      {
+        "key": "C",
+        "text": "Log sau khi lộ dữ liệu đồng nghĩa đã phòng ngừa được sự cố."
+      },
+      {
+        "key": "D",
+        "text": "Mọi cảnh báo phải chờ có khiếu nại khách hàng mới có giá trị."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Preventive gate & runtime monitor”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện. Monitor không thay thế preventive enforcement ở ranh giới hành động.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Preventive gate & runtime monitor",
+      "day10",
+      "case_scenario"
+    ],
+    "learning_unit": "D10-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Một hành vi gửi dữ liệu ra ngoài đã xảy ra rồi mới phát cảnh báo.\n\nKhi xử lý tình huống này theo Preventive gate & runtime monitor, hướng nào phù hợp nhất?",
+    "id": "D10-Q015"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate evidence coverage",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBộ acceptance có 30 điều kiện; 27 đã có evidence đạt, 3 chưa đo. Tỷ lệ có evidence là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "10%; cả bộ trượt chắc chắn"
+      },
+      {
+        "key": "B",
+        "text": "90%; đủ gọi 100% pass"
+      },
+      {
+        "key": "C",
+        "text": "90%; chưa đủ kết luận cả bộ đạt"
+      },
+      {
+        "key": "D",
+        "text": "100%; mọi điều kiện đều đạt"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "27/30=90%; chưa đo không phải PASS.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Gate evidence coverage",
+      "hypothetical"
+    ],
+    "learning_unit": "D10-C03",
+    "task": "calculate",
+    "id": "D10-Q016"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người ký quyết định không cần thấy residual risk."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ có hai lựa chọn mở toàn bộ hoặc hủy vĩnh viễn."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu dữ liệu phải được diễn giải thành PASS tạm thời."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Người ký quyết định không cần thấy residual risk.”\n\nVề Gate decision memo, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q017"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "PoC tới pilot",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PoC tới pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.",
+    "model_answer": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ.",
+          "weight": 0.45
+        },
+        {
+          "text": "PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC tới pilot",
+      "day10",
+      "explain"
+    ],
+    "learning_unit": "D10-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc PoC tới pilot bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Pilot là mở ngay cho mọi khách hàng không giới hạn.” là một hiểu lầm.",
+    "id": "D10-Q018"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Operating gates & rollback",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Operating gates & rollback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.",
+    "model_answer": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở. Khi nối với Evidence & nguồn số liệu: Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day10.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day10.pdf",
+            "pages": [
+              4,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Operating gates & rollback",
+      "day10",
+      "design"
+    ],
+    "learning_unit": "D10-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Pilot suy giảm chất lượng trong một phân khúc nhỏ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Operating gates & rollback, đồng thời xét Evidence & nguồn số liệu. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D10-Q019"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Incident slice",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nNhóm A có 2 lỗi/20 request, nhóm B có 2 lỗi/180 request. Error rate nhóm nào cao hơn và bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "B: 10%"
+      },
+      {
+        "key": "B",
+        "text": "A và B cùng 1%"
+      },
+      {
+        "key": "C",
+        "text": "A và B cùng 2%"
+      },
+      {
+        "key": "D",
+        "text": "A: 10%"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "A=2/20=10%; B≈1,11%. Cùng số lỗi không đồng nghĩa cùng tỷ lệ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Incident slice",
+      "hypothetical"
+    ],
+    "learning_unit": "D10-C02",
+    "task": "calculate",
+    "id": "D10-Q020"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Operating gates & rollback",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ xem metric toàn hệ thống vì phân khúc nhỏ không đáng kể."
+      },
+      {
+        "key": "B",
+        "text": "Không cần lưu baseline vì rollback luôn tự tìm bản tốt."
+      },
+      {
+        "key": "C",
+        "text": "Dừng pilot là thất bại nên tuyệt đối không được làm."
+      },
+      {
+        "key": "D",
+        "text": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Operating gates & rollback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Người có quyền dừng và đường phục hồi phải rõ trước khi mở.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Operating gates & rollback",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dừng pilot là thất bại nên tuyệt đối không được làm.”\n\nVề Operating gates & rollback, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q021"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Evidence & nguồn số liệu",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một số trong thông cáo luôn là causal effect đã xác nhận."
+      },
+      {
+        "key": "B",
+        "text": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng."
+      },
+      {
+        "key": "C",
+        "text": "Chuyển estimate thành số thực đo mà không cần ghi nguồn."
+      },
+      {
+        "key": "D",
+        "text": "Một case nổi tiếng đủ đại diện mọi pilot khác."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Evidence & nguồn số liệu”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt số đo, dự báo, tự báo cáo và kết quả đã kiểm chứng. Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Định nghĩa thành công và phương pháp đo quyết định cách diễn giải claim.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          4,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Evidence & nguồn số liệu",
+      "day10",
+      "case_scenario"
+    ],
+    "learning_unit": "D10-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Case study nói tiết kiệm nhân sự nhưng số đó là ước tính tương đương.\n\nKhi xử lý tình huống này theo Evidence & nguồn số liệu, hướng nào phù hợp nhất?",
+    "id": "D10-Q022"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Operating gates & rollback",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Operating gates & rollback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.",
+    "model_answer": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Người có quyền dừng và đường phục hồi phải rõ trước khi mở.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Operating gates & rollback",
+      "day10",
+      "explain"
+    ],
+    "learning_unit": "D10-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Operating gates & rollback bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không cần lưu baseline vì rollback luôn tự tìm bản tốt.” là một hiểu lầm.",
+    "id": "D10-Q023"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "PoC tới pilot",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilot là mở ngay cho mọi khách hàng không giới hạn."
+      },
+      {
+        "key": "B",
+        "text": "Có model tốt thì không cần thiết kế escalation và rollback."
+      },
+      {
+        "key": "C",
+        "text": "Demo thành công một lần đồng nghĩa đủ điều kiện production."
+      },
+      {
+        "key": "D",
+        "text": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PoC tới pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC tới pilot",
+      "day10",
+      "define"
+    ],
+    "learning_unit": "D10-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có model tốt thì không cần thiết kế escalation và rollback.”\n\nVề PoC tới pilot, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D10-Q024"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Acceptance criteria trước đo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Acceptance criteria trước đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+    "model_answer": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate. Khi nối với Pre-mortem & HAZOP: Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day10.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day10.pdf",
+            "pages": [
+              14,
+              18
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Acceptance criteria trước đo",
+      "day10",
+      "design"
+    ],
+    "learning_unit": "D10-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm vừa thấy kết quả 0,78 rồi muốn đặt ngưỡng 0,77.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Acceptance criteria trước đo, đồng thời xét Pre-mortem & HAZOP. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D10-Q025"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Pre-mortem & HAZOP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pre-mortem chỉ là mô tả thành công mong đợi."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Pre-mortem & HAZOP với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Phân tích rủi ro phải dẫn tới prevention và detection cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pre-mortem & HAZOP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Pre-mortem chỉ là mô tả thành công mong đợi.” sai. Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          14,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pre-mortem & HAZOP",
+      "day10",
+      "critique"
+    ],
+    "learning_unit": "D10-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Đội muốn biết các cách pilot có thể gây hại trước khi mở.\n\nTrong bản review về Pre-mortem & HAZOP, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D10-Q026"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Operating gates & rollback",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Operating gates & rollback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở.",
+    "model_answer": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt. Người có quyền dừng và đường phục hồi phải rõ trước khi mở. Đối chiếu `README.md` của lab Day10 và trang PDF 18, 21. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi theo slice và kích hoạt degrade, pause hoặc rollback theo tiêu chí đã chốt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Operating gates & rollback",
+      "day10",
+      "method"
+    ],
+    "learning_unit": "D10-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Pilot suy giảm chất lượng trong một phân khúc nhỏ.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Operating gates & rollback: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D10-Q027"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Pre-mortem & HAZOP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ xem lỗi model; lỗi dữ liệu và outbound contract không liên quan."
+      },
+      {
+        "key": "B",
+        "text": "Phân tích rủi ro phải dẫn tới prevention và detection cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner."
+      },
+      {
+        "key": "D",
+        "text": "Danh sách rủi ro không cần người phụ trách."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pre-mortem & HAZOP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          14,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pre-mortem & HAZOP",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Đội muốn biết các cách pilot có thể gây hại trước khi mở.\n\nChọn tất cả nhận định đúng về Pre-mortem & HAZOP trong tình huống này.",
+    "id": "D10-Q028"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "model_answer": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline.",
+          "weight": 0.45
+        },
+        {
+          "text": "Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "explain"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Gate decision memo bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ có hai lựa chọn mở toàn bộ hoặc hủy vĩnh viễn.” là một hiểu lầm.",
+    "id": "D10-Q029"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Acceptance criteria trước đo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate."
+      },
+      {
+        "key": "B",
+        "text": "Đổi tên metric đủ sửa được quality regression."
+      },
+      {
+        "key": "C",
+        "text": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence."
+      },
+      {
+        "key": "D",
+        "text": "Có screenshot demo thì không cần metric định lượng."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Acceptance criteria trước đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chốt metric, ngưỡng, bộ case và người duyệt trước khi lấy evidence. Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đặt ngưỡng sau kết quả làm mất ý nghĩa kiểm định của gate.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Acceptance criteria trước đo",
+      "day10",
+      "multi_lab"
+    ],
+    "learning_unit": "D10-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm vừa thấy kết quả 0,78 rồi muốn đặt ngưỡng 0,77.\n\nChọn tất cả nhận định đúng về Acceptance criteria trước đo trong tình huống này.",
+    "id": "D10-Q030"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline."
+      },
+      {
+        "key": "B",
+        "text": "Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành."
+      },
+      {
+        "key": "C",
+        "text": "Thiếu dữ liệu phải được diễn giải thành PASS tạm thời."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Gate decision memo với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Thiếu dữ liệu phải được diễn giải thành PASS tạm thời.” sai. Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "critique"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Bằng chứng chỉ đủ cho một phần phạm vi triển khai.\n\nTrong bản review về Gate decision memo, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D10-Q031"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Gate decision memo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ có hai lựa chọn mở toàn bộ hoặc hủy vĩnh viễn."
+      },
+      {
+        "key": "C",
+        "text": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline."
+      },
+      {
+        "key": "D",
+        "text": "Người ký quyết định không cần thấy residual risk."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate decision memo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quyết định tiếp tục, thu hẹp, đo thêm hoặc dừng kèm điều kiện và deadline. Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gate là quyết định dựa trên evidence chứ không chỉ ô checklist hoàn thành.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate decision memo",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Bằng chứng chỉ đủ cho một phần phạm vi triển khai.\n\nChọn tất cả nhận định đúng về Gate decision memo trong tình huống này.",
+    "id": "D10-Q032"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Preventive gate & runtime monitor",
+    "options": [
+      {
+        "key": "A",
+        "text": "Monitor không thay thế preventive enforcement ở ranh giới hành động."
+      },
+      {
+        "key": "B",
+        "text": "Mọi cảnh báo phải chờ có khiếu nại khách hàng mới có giá trị."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần sửa chữ trong UI mà không kiểm outbound payload."
+      },
+      {
+        "key": "D",
+        "text": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Preventive gate & runtime monitor”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách kiểm soát chặn trước side effect khỏi phát hiện sau sự kiện. Monitor không thay thế preventive enforcement ở ranh giới hành động.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Monitor không thay thế preventive enforcement ở ranh giới hành động.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Preventive gate & runtime monitor",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Một hành vi gửi dữ liệu ra ngoài đã xảy ra rồi mới phát cảnh báo.\n\nChọn tất cả nhận định đúng về Preventive gate & runtime monitor trong tình huống này.",
+    "id": "D10-Q033"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "PoC tới pilot",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ."
+      },
+      {
+        "key": "B",
+        "text": "PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng."
+      },
+      {
+        "key": "C",
+        "text": "Có model tốt thì không cần thiết kế escalation và rollback."
+      },
+      {
+        "key": "D",
+        "text": "Pilot là mở ngay cho mọi khách hàng không giới hạn."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PoC tới pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Pilot cần phạm vi thử thật có kiểm soát và điều kiện vận hành rõ. PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: PoC chứng minh khả thi trong điều kiện thử, chưa chứng minh sẵn sàng mở rộng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC tới pilot",
+      "day10",
+      "multi_compare"
+    ],
+    "learning_unit": "D10-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Demo đã chạy được nhưng chưa có monitoring hay người chịu trách nhiệm.\n\nChọn tất cả nhận định đúng về PoC tới pilot trong tình huống này.",
+    "id": "D10-Q034"
+  },
+  {
+    "day": 10,
+    "phase": "GD1",
+    "topic": "Pre-mortem & HAZOP",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ xem lỗi model; lỗi dữ liệu và outbound contract không liên quan."
+      },
+      {
+        "key": "B",
+        "text": "Danh sách rủi ro không cần người phụ trách."
+      },
+      {
+        "key": "C",
+        "text": "Pre-mortem chỉ là mô tả thành công mong đợi."
+      },
+      {
+        "key": "D",
+        "text": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pre-mortem & HAZOP”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự đoán failure mode, nguyên nhân, hậu quả và biện pháp kiểm soát có owner. Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phân tích rủi ro phải dẫn tới prevention và detection cụ thể.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day10.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day10.pdf",
+        "pages": [
+          14,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY10-SaoCungDuoc-PoCtoPilotGate1",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pre-mortem & HAZOP",
+      "day10",
+      "case_lab"
+    ],
+    "learning_unit": "D10-U03",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội muốn biết các cách pilot có thể gây hại trước khi mở.\n\nKhi xử lý tình huống này theo Pre-mortem & HAZOP, hướng nào phù hợp nhất?",
+    "id": "D10-Q035"
+  }
+]

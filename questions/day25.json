@@ -1,0 +1,2108 @@
+[
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một SLA luôn giống hoàn toàn SLO nội bộ về ngưỡng và hệ quả."
+      },
+      {
+        "key": "B",
+        "text": "Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ."
+      },
+      {
+        "key": "C",
+        "text": "Availability cao tự chứng minh quality của mọi câu trả lời."
+      },
+      {
+        "key": "D",
+        "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "multi_lab"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dịch vụ cần xác định mức chấp nhận được và cách đo trải nghiệm user.\n\nChọn tất cả nhận định đúng về SLI, SLO và SLA trong tình huống này.",
+    "id": "D25-Q001"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Open-loop load & Little's law",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Open-loop load & Little's law”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+    "model_answer": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput. Đối chiếu `docs/GUIDE.md` của lab Day25 và trang PDF 10, 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/GUIDE.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          10,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Open-loop load & Little's law",
+      "day25",
+      "method"
+    ],
+    "learning_unit": "D25-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Benchmark client chờ response mới gửi request kế khiến tải tự giảm lúc service chậm.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Open-loop load & Little's law: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D25-Q002"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Circuit breaker & fallback",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Circuit breaker & fallback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+    "model_answer": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback.",
+          "weight": 0.45
+        },
+        {
+          "text": "Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Circuit breaker & fallback",
+      "day25",
+      "explain"
+    ],
+    "learning_unit": "D25-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Circuit breaker & fallback bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Half-open cho phép tải vô hạn để kiểm recovery nhanh hơn.” là một hiểu lầm.",
+    "id": "D25-Q003"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Retry, backoff, jitter",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter."
+      },
+      {
+        "key": "B",
+        "text": "Mọi lỗi 4xx đều retry vô hạn."
+      },
+      {
+        "key": "C",
+        "text": "Không cần idempotency cho thao tác ghi vì đang xử lý lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Retry càng dồn dập càng giúp provider hồi phục nhanh."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry, backoff, jitter”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry, backoff, jitter",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần idempotency cho thao tác ghi vì đang xử lý lỗi.”\n\nVề Retry, backoff, jitter, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q004"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Retry, backoff, jitter",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retry càng dồn dập càng giúp provider hồi phục nhanh."
+      },
+      {
+        "key": "B",
+        "text": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter."
+      },
+      {
+        "key": "C",
+        "text": "Retry có thể khuếch đại tải khi upstream đang quá tải."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Retry, backoff, jitter với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry, backoff, jitter”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Retry càng dồn dập càng giúp provider hồi phục nhanh.” sai. Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry, backoff, jitter",
+      "day25",
+      "critique"
+    ],
+    "learning_unit": "D25-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Provider trả 429 cùng retry-after và client đồng loạt gọi lại.\n\nTrong bản review về Retry, backoff, jitter, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D25-Q005"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.",
+    "model_answer": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ. Khi nối với Error budget & burn rate: So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả.",
+          "weight": 0.35
+        },
+        {
+          "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "docs/GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Dịch vụ cần xác định mức chấp nhận được và cách đo trải nghiệm user.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo SLI, SLO và SLA, đồng thời xét Error budget & burn rate. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q006"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.",
+    "model_answer": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ. Đối chiếu `README.md` của lab Day25 và trang PDF 4, 5. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "method"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dịch vụ cần xác định mức chấp nhận được và cách đo trải nghiệm user.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề SLI, SLO và SLA: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D25-Q007"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.",
+    "model_answer": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả.",
+          "weight": 0.45
+        },
+        {
+          "text": "Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "explain"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc SLI, SLO và SLA bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một SLA luôn giống hoàn toàn SLO nội bộ về ngưỡng và hệ quả.” là một hiểu lầm.",
+    "id": "D25-Q008"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Token bucket & load shedding",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Token bucket & load shedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.",
+    "model_answer": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải. Khi nối với Open-loop load & Little's law: Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          9,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              10,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "docs/GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Token bucket & load shedding",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một tenant dùng gần hết input-token budget khiến tenant khác bị đói.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Token bucket & load shedding, đồng thời xét Open-loop load & Little's law. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q009"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Open-loop load & Little's law",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện."
+      },
+      {
+        "key": "B",
+        "text": "Closed-loop có thể che coordinated omission; cần kiểm knee và goodput."
+      },
+      {
+        "key": "C",
+        "text": "Mọi closed-loop benchmark đều mô phỏng đúng arrival rate ngoài đời."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Open-loop load & Little's law với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Open-loop load & Little's law”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi closed-loop benchmark đều mô phỏng đúng arrival rate ngoài đời.” sai. Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          10,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Open-loop load & Little's law",
+      "day25",
+      "critique"
+    ],
+    "learning_unit": "D25-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Benchmark client chờ response mới gửi request kế khiến tải tự giảm lúc service chậm.\n\nTrong bản review về Open-loop load & Little's law, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D25-Q010"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn."
+      },
+      {
+        "key": "B",
+        "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ."
+      },
+      {
+        "key": "C",
+        "text": "Một giờ lỗi nhẹ không bao giờ ảnh hưởng ngân sách tháng."
+      },
+      {
+        "key": "D",
+        "text": "Error budget không thay đổi khi đổi SLO."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "multi_lab"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dịch vụ tiêu hao ngân sách lỗi nhanh trong một giờ dù tháng chưa hết.\n\nChọn tất cả nhận định đúng về Error budget & burn rate trong tình huống này.",
+    "id": "D25-Q011"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Little's law",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nSteady state có arrival lambda=20 req/s và W=0,4s. L trung bình là bao nhiêu request?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "L=lambda×W=20×0,4=8; cần hệ ổn định và cùng đơn vị.",
+    "model_answer": "8 request. L=lambda×W=20×0,4=8; cần hệ ổn định và cùng đơn vị.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 8 request",
+          "weight": 0.45
+        },
+        {
+          "text": "L=lambda×W=20×0,4=8; cần hệ ổn định và cùng đơn vị.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Little's law",
+      "hypothetical"
+    ],
+    "learning_unit": "D25-C03",
+    "task": "calculate",
+    "id": "D25-Q012"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Runbook & postmortem",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Runbook & postmortem”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+    "model_answer": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể. Khi nối với SLI, SLO và SLA: SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi.",
+          "weight": 0.35
+        },
+        {
+          "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Runbook & postmortem",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Alert page liên tục nhưng người trực không biết phải làm gì.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Runbook & postmortem, đồng thời xét SLI, SLO và SLA. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q013"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": [
+      {
+        "key": "A",
+        "text": "Availability cao tự chứng minh quality của mọi câu trả lời."
+      },
+      {
+        "key": "B",
+        "text": "Một SLA luôn giống hoàn toàn SLO nội bộ về ngưỡng và hệ quả."
+      },
+      {
+        "key": "C",
+        "text": "SLO chính là mọi sample CPU đã thu thập."
+      },
+      {
+        "key": "D",
+        "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Availability cao tự chứng minh quality của mọi câu trả lời.”\n\nVề SLI, SLO và SLA, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q014"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Retry, backoff, jitter",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi lỗi 4xx đều retry vô hạn."
+      },
+      {
+        "key": "B",
+        "text": "Retry có thể khuếch đại tải khi upstream đang quá tải."
+      },
+      {
+        "key": "C",
+        "text": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter."
+      },
+      {
+        "key": "D",
+        "text": "Không cần idempotency cho thao tác ghi vì đang xử lý lỗi."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry, backoff, jitter”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể khuếch đại tải khi upstream đang quá tải.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry, backoff, jitter",
+      "day25",
+      "multi_lab"
+    ],
+    "learning_unit": "D25-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Provider trả 429 cùng retry-after và client đồng loạt gọi lại.\n\nChọn tất cả nhận định đúng về Retry, backoff, jitter trong tình huống này.",
+    "id": "D25-Q015"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Retry amplification",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n100 request gốc gây 160 upstream attempts. Retry amplification là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1,6 lần"
+      },
+      {
+        "key": "B",
+        "text": "0,6 lần"
+      },
+      {
+        "key": "C",
+        "text": "160 lần"
+      },
+      {
+        "key": "D",
+        "text": "60 lần"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "160/100=1,6; 60 là số attempts tăng thêm, không phải hệ số.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Retry amplification",
+      "hypothetical"
+    ],
+    "learning_unit": "D25-C04",
+    "task": "calculate",
+    "id": "D25-Q016"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Circuit breaker & fallback",
+    "options": [
+      {
+        "key": "A",
+        "text": "Half-open cho phép tải vô hạn để kiểm recovery nhanh hơn."
+      },
+      {
+        "key": "B",
+        "text": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback."
+      },
+      {
+        "key": "C",
+        "text": "Circuit open nghĩa là tiếp tục gửi mọi request như cũ."
+      },
+      {
+        "key": "D",
+        "text": "Fallback luôn có chất lượng giống hệt model chính."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Circuit breaker & fallback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Circuit breaker & fallback",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Fallback luôn có chất lượng giống hệt model chính.”\n\nVề Circuit breaker & fallback, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q017"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Runbook & postmortem",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần dashboard đỏ là người trực tự biết mọi root cause."
+      },
+      {
+        "key": "C",
+        "text": "Postmortem tập trung tìm người để quy trách nhiệm là mục tiêu chính."
+      },
+      {
+        "key": "D",
+        "text": "Sau rollback không cần theo dõi chất lượng hoặc budget còn lại."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Runbook & postmortem”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Runbook & postmortem",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Sau rollback không cần theo dõi chất lượng hoặc budget còn lại.”\n\nVề Runbook & postmortem, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q018"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Circuit breaker & fallback",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Circuit breaker & fallback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+    "model_answer": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency. Khi nối với Token bucket & load shedding: Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback.",
+          "weight": 0.35
+        },
+        {
+          "text": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              9,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Circuit breaker & fallback",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Upstream lỗi liên tiếp và retry không còn tạo giá trị.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Circuit breaker & fallback, đồng thời xét Token bucket & load shedding. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q019"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Circuit breaker & fallback",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback."
+      },
+      {
+        "key": "B",
+        "text": "Fallback luôn có chất lượng giống hệt model chính."
+      },
+      {
+        "key": "C",
+        "text": "Circuit open nghĩa là tiếp tục gửi mọi request như cũ."
+      },
+      {
+        "key": "D",
+        "text": "Half-open cho phép tải vô hạn để kiểm recovery nhanh hơn."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Circuit breaker & fallback”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Circuit breaker & fallback",
+      "day25",
+      "case_scenario"
+    ],
+    "learning_unit": "D25-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Upstream lỗi liên tiếp và retry không còn tạo giá trị.\n\nKhi xử lý tình huống này theo Circuit breaker & fallback, hướng nào phù hợp nhất?",
+    "id": "D25-Q020"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Monthly error budget",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nSLO availability 99,9% theo thời gian, cửa sổ đúng 30 ngày. Downtime budget là bao nhiêu phút?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "30×24×60×(1−0,999)=43,2 phút.",
+    "model_answer": "43,2 phút. 30×24×60×(1−0,999)=43,2 phút.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 43,2 phút",
+          "weight": 0.45
+        },
+        {
+          "text": "30×24×60×(1−0,999)=43,2 phút.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Monthly error budget",
+      "hypothetical"
+    ],
+    "learning_unit": "D25-C01",
+    "task": "calculate",
+    "id": "D25-Q021"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Token bucket & load shedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhận mọi request rồi để timeout luôn tốt hơn từ chối sớm có lý do."
+      },
+      {
+        "key": "B",
+        "text": "Từ chối tenant nhỏ để tenant lớn luôn đạt throughput tối đa."
+      },
+      {
+        "key": "C",
+        "text": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần một bucket dùng chung là luôn bảo đảm fairness."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Token bucket & load shedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          9,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token bucket & load shedding",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Nhận mọi request rồi để timeout luôn tốt hơn từ chối sớm có lý do.”\n\nVề Token bucket & load shedding, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q022"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+    "model_answer": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "explain"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Error budget & burn rate bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Error budget không thay đổi khi đổi SLO.” là một hiểu lầm.",
+    "id": "D25-Q023"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Token bucket & load shedding",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Token bucket & load shedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.",
+    "model_answer": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải. Đối chiếu `README.md` của lab Day25 và trang PDF 9, 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          9,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token bucket & load shedding",
+      "day25",
+      "method"
+    ],
+    "learning_unit": "D25-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tenant dùng gần hết input-token budget khiến tenant khác bị đói.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Token bucket & load shedding: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D25-Q024"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Runbook & postmortem",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Runbook & postmortem”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+    "model_answer": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi.",
+          "weight": 0.45
+        },
+        {
+          "text": "Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Runbook & postmortem",
+      "day25",
+      "explain"
+    ],
+    "learning_unit": "D25-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Runbook & postmortem bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Postmortem tập trung tìm người để quy trách nhiệm là mục tiêu chính.” là một hiểu lầm.",
+    "id": "D25-Q025"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+    "model_answer": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn. Khi nối với Retry, backoff, jitter: Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              8,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Dịch vụ tiêu hao ngân sách lỗi nhanh trong một giờ dù tháng chưa hết.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Error budget & burn rate, đồng thời xét Retry, backoff, jitter. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q026"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Open-loop load & Little's law",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Open-loop load & Little's law”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+    "model_answer": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện.",
+          "weight": 0.45
+        },
+        {
+          "text": "Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          10,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Open-loop load & Little's law",
+      "day25",
+      "explain"
+    ],
+    "learning_unit": "D25-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Open-loop load & Little's law bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Little's law dùng lambda tính theo phút với W theo giây mà không đổi đơn vị.” là một hiểu lầm.",
+    "id": "D25-Q027"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Retry, backoff, jitter",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Retry, backoff, jitter”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải.",
+    "model_answer": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter. Retry có thể khuếch đại tải khi upstream đang quá tải. Khi nối với Circuit breaker & fallback: Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback. Fallback là đường suy giảm có kiểm soát, cần đo quality lẫn latency. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giới hạn retry, tôn trọng retry-after và dùng backoff có jitter.",
+          "weight": 0.35
+        },
+        {
+          "text": "Mở circuit để ngắt call tạm thời, thăm dò half-open và kiểm fallback.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day25.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day25.pdf",
+            "pages": [
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Retry, backoff, jitter",
+      "day25",
+      "design"
+    ],
+    "learning_unit": "D25-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Provider trả 429 cùng retry-after và client đồng loạt gọi lại.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Retry, backoff, jitter, đồng thời xét Circuit breaker & fallback. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D25-Q028"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Burn rate bằng error rate mà không cần biết SLO."
+      },
+      {
+        "key": "B",
+        "text": "Một giờ lỗi nhẹ không bao giờ ảnh hưởng ngân sách tháng."
+      },
+      {
+        "key": "C",
+        "text": "Error budget không thay đổi khi đổi SLO."
+      },
+      {
+        "key": "D",
+        "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một giờ lỗi nhẹ không bao giờ ảnh hưởng ngân sách tháng.”\n\nVề Error budget & burn rate, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q029"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "SLI, SLO và SLA",
+    "options": [
+      {
+        "key": "A",
+        "text": "SLO chính là mọi sample CPU đã thu thập."
+      },
+      {
+        "key": "B",
+        "text": "Availability cao tự chứng minh quality của mọi câu trả lời."
+      },
+      {
+        "key": "C",
+        "text": "Một SLA luôn giống hoàn toàn SLO nội bộ về ngưỡng và hệ quả."
+      },
+      {
+        "key": "D",
+        "text": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO và SLA”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "SLI là phép đo; SLO là mục tiêu; SLA là cam kết có điều khoản hệ quả. Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải định nghĩa good/total events và cửa sổ áp dụng trước khi diễn giải tỷ lệ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO và SLA",
+      "day25",
+      "case_lab"
+    ],
+    "learning_unit": "D25-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dịch vụ cần xác định mức chấp nhận được và cách đo trải nghiệm user.\n\nKhi xử lý tình huống này theo SLI, SLO và SLA, hướng nào phù hợp nhất?",
+    "id": "D25-Q030"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Error budget không thay đổi khi đổi SLO."
+      },
+      {
+        "key": "B",
+        "text": "Một giờ lỗi nhẹ không bao giờ ảnh hưởng ngân sách tháng."
+      },
+      {
+        "key": "C",
+        "text": "Burn rate bằng error rate mà không cần biết SLO."
+      },
+      {
+        "key": "D",
+        "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "case_scenario"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Dịch vụ tiêu hao ngân sách lỗi nhanh trong một giờ dù tháng chưa hết.\n\nKhi xử lý tình huống này theo Error budget & burn rate, hướng nào phù hợp nhất?",
+    "id": "D25-Q031"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Token bucket & load shedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhận mọi request rồi để timeout luôn tốt hơn từ chối sớm có lý do."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần một bucket dùng chung là luôn bảo đảm fairness."
+      },
+      {
+        "key": "C",
+        "text": "Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải."
+      },
+      {
+        "key": "D",
+        "text": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Token bucket & load shedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp rate limit và admission theo tenant, shed khi không còn khả năng đạt SLO. Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Rate limit kiểm quyền dùng tài nguyên; load shedding bảo vệ service quá tải.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          9,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token bucket & load shedding",
+      "day25",
+      "multi_lab"
+    ],
+    "learning_unit": "D25-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tenant dùng gần hết input-token budget khiến tenant khác bị đói.\n\nChọn tất cả nhận định đúng về Token bucket & load shedding trong tình huống này.",
+    "id": "D25-Q032"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Open-loop load & Little's law",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi closed-loop benchmark đều mô phỏng đúng arrival rate ngoài đời."
+      },
+      {
+        "key": "B",
+        "text": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện."
+      },
+      {
+        "key": "C",
+        "text": "Tăng queue vô hạn giúp giảm end-to-end latency."
+      },
+      {
+        "key": "D",
+        "text": "Little's law dùng lambda tính theo phút với W theo giây mà không đổi đơn vị."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Open-loop load & Little's law”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng open-loop để quan sát overload và đọc L bằng lambda nhân W đúng điều kiện. Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Closed-loop có thể che coordinated omission; cần kiểm knee và goodput.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          10,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Open-loop load & Little's law",
+      "day25",
+      "define"
+    ],
+    "learning_unit": "D25-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Tăng queue vô hạn giúp giảm end-to-end latency.”\n\nVề Open-loop load & Little's law, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D25-Q033"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Error budget & burn rate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Error budget & burn rate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn.",
+    "model_answer": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ. Burn rate nối lỗi ngắn hạn với nguy cơ tiêu hết budget dài hạn. Đối chiếu `docs/GUIDE.md` của lab Day25 và trang PDF 6, 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So tốc độ lỗi với phần lỗi được phép của SLO và dùng nhiều cửa sổ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/GUIDE.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "docs/GUIDE.md"
+      }
+    },
+    "tags": [
+      "Error budget & burn rate",
+      "day25",
+      "method"
+    ],
+    "learning_unit": "D25-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dịch vụ tiêu hao ngân sách lỗi nhanh trong một giờ dù tháng chưa hết.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Error budget & burn rate: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D25-Q034"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Burn rate",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nSLO 99%, error rate quan sát 5%. Burn rate bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,05 lần"
+      },
+      {
+        "key": "B",
+        "text": "50 lần"
+      },
+      {
+        "key": "C",
+        "text": "0,5 lần"
+      },
+      {
+        "key": "D",
+        "text": "5 lần"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "0,05/(1−0,99)=5; error allowance là 1%.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Burn rate",
+      "hypothetical"
+    ],
+    "learning_unit": "D25-C02",
+    "task": "calculate",
+    "id": "D25-Q035"
+  },
+  {
+    "day": 25,
+    "phase": "GD2-T2",
+    "topic": "Runbook & postmortem",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sau rollback không cần theo dõi chất lượng hoặc budget còn lại."
+      },
+      {
+        "key": "B",
+        "text": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Postmortem tập trung tìm người để quy trách nhiệm là mục tiêu chính."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Runbook & postmortem”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn alert với runbook, owner, kiểm chứng phục hồi và postmortem không đổ lỗi. Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Observability có giá trị khi dẫn tới chẩn đoán và hành động cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day25.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day25.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day25-NguyenBinhAn-2A202603606-Site-Reliability-Engineering-for-AI",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Runbook & postmortem",
+      "day25",
+      "multi_compare"
+    ],
+    "learning_unit": "D25-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Alert page liên tục nhưng người trực không biết phải làm gì.\n\nChọn tất cả nhận định đúng về Runbook & postmortem trong tình huống này.",
+    "id": "D25-Q036"
+  }
+]

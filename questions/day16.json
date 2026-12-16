@@ -1,0 +1,2070 @@
+[
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Kubernetes desired state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kubernetes chỉ là một script chạy một lần khi deploy."
+      },
+      {
+        "key": "B",
+        "text": "Pod ở trạng thái Running luôn đã sẵn sàng nhận request model."
+      },
+      {
+        "key": "C",
+        "text": "Controller liên tục reconcile trạng thái thực tế về desired state."
+      },
+      {
+        "key": "D",
+        "text": "Service bắt buộc hard-code từng IP Pod."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Kubernetes desired state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Kubernetes desired state",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Pod ở trạng thái Running luôn đã sẵn sàng nhận request model.”\n\nVề Kubernetes desired state, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q001"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Weights storage",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nModel 8 tỷ tham số, FP16 đúng 2 byte/tham số. Chỉ weights thô chiếm bao nhiêu GB thập phân?",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 GB"
+      },
+      {
+        "key": "B",
+        "text": "4 GB"
+      },
+      {
+        "key": "C",
+        "text": "32 GB"
+      },
+      {
+        "key": "D",
+        "text": "16 GB"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "8×10^9×2/10^9=16 GB; chưa gồm KV và overhead.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Weights storage",
+      "hypothetical"
+    ],
+    "learning_unit": "D16-C02",
+    "task": "calculate",
+    "id": "D16-Q002"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Kubernetes desired state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Service bắt buộc hard-code từng IP Pod."
+      },
+      {
+        "key": "B",
+        "text": "Pod ở trạng thái Running luôn đã sẵn sàng nhận request model."
+      },
+      {
+        "key": "C",
+        "text": "Controller liên tục reconcile trạng thái thực tế về desired state."
+      },
+      {
+        "key": "D",
+        "text": "Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Kubernetes desired state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Kubernetes desired state",
+      "day16",
+      "multi_lab"
+    ],
+    "learning_unit": "D16-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Pod hỏng và service cần khôi phục số replica khai báo.\n\nChọn tất cả nhận định đúng về Kubernetes desired state trong tình huống này.",
+    "id": "D16-Q003"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud hourly cost",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHai instance giá 0,5 USD/giờ chạy 3 giờ; chưa phí khác. Tổng compute cost là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3 USD"
+      },
+      {
+        "key": "B",
+        "text": "6 USD"
+      },
+      {
+        "key": "C",
+        "text": "1,5 USD"
+      },
+      {
+        "key": "D",
+        "text": "0,75 USD"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "2×0,5×3=3 USD.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cloud hourly cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D16-C03",
+    "task": "calculate",
+    "id": "D16-Q004"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Terraform state & cleanup",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Terraform state & cleanup”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.",
+    "model_answer": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường. Khi nối với Cloud account & least privilege: Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Cấp quyền tối thiểu đúng action, resource và workload identity.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          17,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Terraform state & cleanup",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Lab đã deploy bằng Terraform và chuẩn bị thu hồi tài nguyên.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Terraform state & cleanup, đồng thời xét Cloud account & least privilege. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q005"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Quota & capacity",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budget, quota và capacity là các giới hạn khác nhau."
+      },
+      {
+        "key": "B",
+        "text": "Một vCPU quota cho phép tạo vô hạn instance nhiều vCPU."
+      },
+      {
+        "key": "C",
+        "text": "Tăng replica ứng dụng tự động tăng service quota."
+      },
+      {
+        "key": "D",
+        "text": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quota & capacity”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng. Budget, quota và capacity là các giới hạn khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quota & capacity",
+      "day16",
+      "multi_lab"
+    ],
+    "learning_unit": "D16-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Instance GPU mong muốn không tạo được dù tài khoản còn tiền.\n\nChọn tất cả nhận định đúng về Quota & capacity trong tình huống này.",
+    "id": "D16-Q006"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Kubernetes desired state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau."
+      },
+      {
+        "key": "B",
+        "text": "Kubernetes chỉ là một script chạy một lần khi deploy."
+      },
+      {
+        "key": "C",
+        "text": "Controller liên tục reconcile trạng thái thực tế về desired state."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Kubernetes desired state với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Kubernetes desired state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Kubernetes chỉ là một script chạy một lần khi deploy.” sai. Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Kubernetes desired state",
+      "day16",
+      "critique"
+    ],
+    "learning_unit": "D16-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Pod hỏng và service cần khôi phục số replica khai báo.\n\nTrong bản review về Kubernetes desired state, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D16-Q007"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Kubernetes desired state",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Kubernetes desired state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.",
+    "model_answer": "Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau. Khi nối với GPU memory & scheduling: Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Controller liên tục reconcile trạng thái thực tế về desired state.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              9,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Kubernetes desired state",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Pod hỏng và service cần khôi phục số replica khai báo.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Kubernetes desired state, đồng thời xét GPU memory & scheduling. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q008"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud account & least privilege",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi workload nên dùng chung root credential."
+      },
+      {
+        "key": "B",
+        "text": "Cấp quyền tối thiểu đúng action, resource và workload identity."
+      },
+      {
+        "key": "C",
+        "text": "Cho quyền wildcard là điều kiện bắt buộc để scale."
+      },
+      {
+        "key": "D",
+        "text": "Có VPN nghĩa là mọi service không cần authorization."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cloud account & least privilege”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Cloud account & least privilege",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Cho quyền wildcard là điều kiện bắt buộc để scale.”\n\nVề Cloud account & least privilege, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q009"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Terraform state & cleanup",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Terraform state & cleanup”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.",
+    "model_answer": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường. Đối chiếu `GUIDE.md` của lab Day16 và trang PDF 17, 20. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab GUIDE.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          17,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Terraform state & cleanup",
+      "day16",
+      "method"
+    ],
+    "learning_unit": "D16-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Lab đã deploy bằng Terraform và chuẩn bị thu hồi tài nguyên.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Terraform state & cleanup: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D16-Q010"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "GPU memory & scheduling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node."
+      },
+      {
+        "key": "B",
+        "text": "GPU memory request tự tạo thêm VRAM vật lý khi đầy."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ nhìn số lõi CPU để chọn accelerator phục vụ LLM."
+      },
+      {
+        "key": "D",
+        "text": "Tăng số request luôn giải quyết được out-of-memory."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GPU memory & scheduling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          9,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU memory & scheduling",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “GPU memory request tự tạo thêm VRAM vật lý khi đầy.”\n\nVề GPU memory & scheduling, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q011"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud account & least privilege",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho quyền wildcard là điều kiện bắt buộc để scale."
+      },
+      {
+        "key": "B",
+        "text": "Cấp quyền tối thiểu đúng action, resource và workload identity."
+      },
+      {
+        "key": "C",
+        "text": "Mọi workload nên dùng chung root credential."
+      },
+      {
+        "key": "D",
+        "text": "Có VPN nghĩa là mọi service không cần authorization."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cloud account & least privilege”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Cloud account & least privilege",
+      "day16",
+      "case_lab"
+    ],
+    "learning_unit": "D16-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một ứng dụng chỉ cần đọc một bucket nhưng được cấp quyền quản trị toàn tài khoản.\n\nKhi xử lý tình huống này theo Cloud account & least privilege, hướng nào phù hợp nhất?",
+    "id": "D16-Q012"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud account & least privilege",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cloud account & least privilege”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+    "model_answer": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách. Khi nối với Network segmentation: Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu. Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cấp quyền tối thiểu đúng action, resource và workload identity.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Cloud account & least privilege",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một ứng dụng chỉ cần đọc một bucket nhưng được cấp quyền quản trị toàn tài khoản.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Cloud account & least privilege, đồng thời xét Network segmentation. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q013"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Network segmentation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mở mọi cổng trên Internet giúp giảm đáng kể attack surface."
+      },
+      {
+        "key": "B",
+        "text": "Database chỉ cần password yếu nếu chạy trên cloud."
+      },
+      {
+        "key": "C",
+        "text": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu."
+      },
+      {
+        "key": "D",
+        "text": "Security group thay thế được mọi policy ứng dụng."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Network segmentation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu. Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Network segmentation",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Database chỉ cần password yếu nếu chạy trên cloud.”\n\nVề Network segmentation, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q014"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud account & least privilege",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cloud account & least privilege”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+    "model_answer": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cấp quyền tối thiểu đúng action, resource và workload identity.",
+          "weight": 0.45
+        },
+        {
+          "text": "Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Cloud account & least privilege",
+      "day16",
+      "explain"
+    ],
+    "learning_unit": "D16-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Cloud account & least privilege bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Có VPN nghĩa là mọi service không cần authorization.” là một hiểu lầm.",
+    "id": "D16-Q015"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Secrets Manager",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Secrets Manager”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository.",
+    "model_answer": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository. Khi nối với Kubernetes desired state: Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity.",
+          "weight": 0.35
+        },
+        {
+          "text": "Controller liên tục reconcile trạng thái thực tế về desired state.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          5,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "aws/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              12,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Secrets Manager",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Chatbot cần gọi provider bằng API key thật trong môi trường cloud.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Secrets Manager, đồng thời xét Kubernetes desired state. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q016"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Secrets Manager",
+    "options": [
+      {
+        "key": "A",
+        "text": "Base64 key là đã mã hóa an toàn để commit."
+      },
+      {
+        "key": "B",
+        "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity."
+      },
+      {
+        "key": "C",
+        "text": "Dùng cùng credential admin cho tất cả người và service."
+      },
+      {
+        "key": "D",
+        "text": "Đưa key vào frontend để browser gọi provider trực tiếp."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets Manager”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          5,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "aws/README.md"
+      }
+    },
+    "tags": [
+      "Secrets Manager",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dùng cùng credential admin cho tất cả người và service.”\n\nVề Secrets Manager, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q017"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Network segmentation",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Network segmentation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu. Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần.",
+    "model_answer": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu. Luồng mạng và ranh giới truy cập cần phản ánh vai trò của từng thành phần. Đối chiếu `README.md` của lab Day16 và trang PDF 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đặt ingress cần thiết ở lớp ngoài, backend/private subnet và rule tối thiểu.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Network segmentation",
+      "day16",
+      "method"
+    ],
+    "learning_unit": "D16-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model API cần phục vụ HTTPS nhưng database không nên public.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Network segmentation: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D16-Q018"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "GPU memory & scheduling",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU memory & scheduling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+    "model_answer": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node.",
+          "weight": 0.45
+        },
+        {
+          "text": "Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          9,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU memory & scheduling",
+      "day16",
+      "explain"
+    ],
+    "learning_unit": "D16-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc GPU memory & scheduling bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ nhìn số lõi CPU để chọn accelerator phục vụ LLM.” là một hiểu lầm.",
+    "id": "D16-Q019"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Quota & capacity",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Quota & capacity”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng. Budget, quota và capacity là các giới hạn khác nhau.",
+    "model_answer": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng. Budget, quota và capacity là các giới hạn khác nhau. Khi nối với Secrets Manager: Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              5,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "aws/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Quota & capacity",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Instance GPU mong muốn không tạo được dù tài khoản còn tiền.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Quota & capacity, đồng thời xét Secrets Manager. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q020"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Terraform state & cleanup",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng."
+      },
+      {
+        "key": "B",
+        "text": "Đóng terminal tự động xóa mọi tài nguyên cloud đã tạo."
+      },
+      {
+        "key": "C",
+        "text": "Destroy luôn xóa tất cả secret tự tạo ngoài stack mà không cần kiểm."
+      },
+      {
+        "key": "D",
+        "text": "Xóa thư mục state trước rồi chạy destroy sẽ an toàn hơn."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Terraform state & cleanup”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          17,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Terraform state & cleanup",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Destroy luôn xóa tất cả secret tự tạo ngoài stack mà không cần kiểm.”\n\nVề Terraform state & cleanup, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q021"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Secrets Manager",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity."
+      },
+      {
+        "key": "B",
+        "text": "Dùng cùng credential admin cho tất cả người và service."
+      },
+      {
+        "key": "C",
+        "text": "Base64 key là đã mã hóa an toàn để commit."
+      },
+      {
+        "key": "D",
+        "text": "Đưa key vào frontend để browser gọi provider trực tiếp."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets Manager”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          5,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "aws/README.md"
+      }
+    },
+    "tags": [
+      "Secrets Manager",
+      "day16",
+      "case_scenario"
+    ],
+    "learning_unit": "D16-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Chatbot cần gọi provider bằng API key thật trong môi trường cloud.\n\nKhi xử lý tình huống này theo Secrets Manager, hướng nào phù hợp nhất?",
+    "id": "D16-Q022"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Secrets Manager",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng cùng credential admin cho tất cả người và service."
+      },
+      {
+        "key": "B",
+        "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity."
+      },
+      {
+        "key": "C",
+        "text": "Key không nên đi vào image, log hoặc repository."
+      },
+      {
+        "key": "D",
+        "text": "Đưa key vào frontend để browser gọi provider trực tiếp."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets Manager”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          5,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "aws/README.md"
+      }
+    },
+    "tags": [
+      "Secrets Manager",
+      "day16",
+      "multi_lab"
+    ],
+    "learning_unit": "D16-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chatbot cần gọi provider bằng API key thật trong môi trường cloud.\n\nChọn tất cả nhận định đúng về Secrets Manager trong tình huống này.",
+    "id": "D16-Q023"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Sustained capacity",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nLoad 90 req/s; một replica đã đo đạt 30 req/s. Nếu chỉ dùng tối đa 75% capacity, cần ít nhất mấy replica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 replica"
+      },
+      {
+        "key": "B",
+        "text": "5 replica"
+      },
+      {
+        "key": "C",
+        "text": "3 replica"
+      },
+      {
+        "key": "D",
+        "text": "2 replica"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "ceil(90/(30×0,75))=4; công suất dự kiến 90 req/s ở 75%.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Sustained capacity",
+      "hypothetical"
+    ],
+    "learning_unit": "D16-C04",
+    "task": "calculate",
+    "id": "D16-Q024"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "GPU memory & scheduling",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU memory & scheduling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+    "model_answer": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload. Khi nối với Terraform state & cleanup: Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          9,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day16.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day16.pdf",
+            "pages": [
+              17,
+              20
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "GPU memory & scheduling",
+      "day16",
+      "design"
+    ],
+    "learning_unit": "D16-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Workload có nhiều FLOPS nhưng không đủ VRAM cho weights và KV cache.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo GPU memory & scheduling, đồng thời xét Terraform state & cleanup. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D16-Q025"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Secrets Manager",
+    "options": [
+      {
+        "key": "A",
+        "text": "Base64 key là đã mã hóa an toàn để commit."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Secrets Manager với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Lưu secret ngoài source và cấp quyền đọc cho đúng service identity."
+      },
+      {
+        "key": "D",
+        "text": "Key không nên đi vào image, log hoặc repository."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Secrets Manager”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Base64 key là đã mã hóa an toàn để commit.” sai. Lưu secret ngoài source và cấp quyền đọc cho đúng service identity. Key không nên đi vào image, log hoặc repository.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Key không nên đi vào image, log hoặc repository.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          5,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "aws/README.md"
+      }
+    },
+    "tags": [
+      "Secrets Manager",
+      "day16",
+      "critique"
+    ],
+    "learning_unit": "D16-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Chatbot cần gọi provider bằng API key thật trong môi trường cloud.\n\nTrong bản review về Secrets Manager, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D16-Q026"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Terraform state & cleanup",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường."
+      },
+      {
+        "key": "B",
+        "text": "Đóng terminal tự động xóa mọi tài nguyên cloud đã tạo."
+      },
+      {
+        "key": "C",
+        "text": "Destroy luôn xóa tất cả secret tự tạo ngoài stack mà không cần kiểm."
+      },
+      {
+        "key": "D",
+        "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Terraform state & cleanup”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          17,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Terraform state & cleanup",
+      "day16",
+      "multi_compare"
+    ],
+    "learning_unit": "D16-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Lab đã deploy bằng Terraform và chuẩn bị thu hồi tài nguyên.\n\nChọn tất cả nhận định đúng về Terraform state & cleanup trong tình huống này.",
+    "id": "D16-Q027"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "GPU memory & scheduling",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU memory & scheduling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.",
+    "model_answer": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload. Đối chiếu `README.md` của lab Day16 và trang PDF 9, 15. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          9,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU memory & scheduling",
+      "day16",
+      "method"
+    ],
+    "learning_unit": "D16-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Workload có nhiều FLOPS nhưng không đủ VRAM cho weights và KV cache.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề GPU memory & scheduling: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D16-Q028"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Terraform state & cleanup",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đóng terminal tự động xóa mọi tài nguyên cloud đã tạo."
+      },
+      {
+        "key": "B",
+        "text": "Xóa thư mục state trước rồi chạy destroy sẽ an toàn hơn."
+      },
+      {
+        "key": "C",
+        "text": "Dùng đúng state, account/project, region và lệnh destroy tương ứng."
+      },
+      {
+        "key": "D",
+        "text": "Destroy luôn xóa tất cả secret tự tạo ngoài stack mà không cần kiểm."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Terraform state & cleanup”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng đúng state, account/project, region và lệnh destroy tương ứng. Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cleanup sai context có thể bỏ sót tài nguyên hoặc tác động nhầm môi trường.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          17,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Terraform state & cleanup",
+      "day16",
+      "case_scenario"
+    ],
+    "learning_unit": "D16-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Lab đã deploy bằng Terraform và chuẩn bị thu hồi tài nguyên.\n\nKhi xử lý tình huống này theo Terraform state & cleanup, hướng nào phù hợp nhất?",
+    "id": "D16-Q029"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "vCPU quota",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nQuota 32 vCPU còn trống; mỗi instance cần 16 vCPU. Tối đa thêm bao nhiêu instance trong quota này?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "floor(32/16)=2; chưa xét khả năng cung ứng thực tế.",
+    "model_answer": "2 instance. floor(32/16)=2; chưa xét khả năng cung ứng thực tế.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 2 instance",
+          "weight": 0.45
+        },
+        {
+          "text": "floor(32/16)=2; chưa xét khả năng cung ứng thực tế.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "vCPU quota",
+      "hypothetical"
+    ],
+    "learning_unit": "D16-C01",
+    "task": "calculate",
+    "id": "D16-Q030"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Quota & capacity",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budget, quota và capacity là các giới hạn khác nhau."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Quota & capacity với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng."
+      },
+      {
+        "key": "D",
+        "text": "Có credit đồng nghĩa mọi GPU ở mọi region luôn sẵn có."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quota & capacity”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Có credit đồng nghĩa mọi GPU ở mọi region luôn sẵn có.” sai. Kiểm quota theo loại tài nguyên, region và khả năng cung ứng. Budget, quota và capacity là các giới hạn khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quota & capacity",
+      "day16",
+      "critique"
+    ],
+    "learning_unit": "D16-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Instance GPU mong muốn không tạo được dù tài khoản còn tiền.\n\nTrong bản review về Quota & capacity, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D16-Q031"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Kubernetes desired state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Service bắt buộc hard-code từng IP Pod."
+      },
+      {
+        "key": "B",
+        "text": "Pod ở trạng thái Running luôn đã sẵn sàng nhận request model."
+      },
+      {
+        "key": "C",
+        "text": "Controller liên tục reconcile trạng thái thực tế về desired state."
+      },
+      {
+        "key": "D",
+        "text": "Kubernetes chỉ là một script chạy một lần khi deploy."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Kubernetes desired state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Controller liên tục reconcile trạng thái thực tế về desired state. Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Pod là đơn vị chạy; Deployment/Service đảm nhiệm các trách nhiệm khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Kubernetes desired state",
+      "day16",
+      "case_lab"
+    ],
+    "learning_unit": "D16-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Pod hỏng và service cần khôi phục số replica khai báo.\n\nKhi xử lý tình huống này theo Kubernetes desired state, hướng nào phù hợp nhất?",
+    "id": "D16-Q032"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Quota & capacity",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng."
+      },
+      {
+        "key": "B",
+        "text": "Tăng replica ứng dụng tự động tăng service quota."
+      },
+      {
+        "key": "C",
+        "text": "Một vCPU quota cho phép tạo vô hạn instance nhiều vCPU."
+      },
+      {
+        "key": "D",
+        "text": "Có credit đồng nghĩa mọi GPU ở mọi region luôn sẵn có."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quota & capacity”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm quota theo loại tài nguyên, region và khả năng cung ứng. Budget, quota và capacity là các giới hạn khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Budget, quota và capacity là các giới hạn khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quota & capacity",
+      "day16",
+      "define"
+    ],
+    "learning_unit": "D16-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một vCPU quota cho phép tạo vô hạn instance nhiều vCPU.”\n\nVề Quota & capacity, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D16-Q033"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "GPU memory & scheduling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ nhìn số lõi CPU để chọn accelerator phục vụ LLM."
+      },
+      {
+        "key": "B",
+        "text": "GPU memory request tự tạo thêm VRAM vật lý khi đầy."
+      },
+      {
+        "key": "C",
+        "text": "Compute throughput cao không bù được thiếu bộ nhớ chứa workload."
+      },
+      {
+        "key": "D",
+        "text": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GPU memory & scheduling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính dung lượng bộ nhớ và yêu cầu tài nguyên trước khi chọn GPU/node. Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Compute throughput cao không bù được thiếu bộ nhớ chứa workload.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          9,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU memory & scheduling",
+      "day16",
+      "multi_lab"
+    ],
+    "learning_unit": "D16-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Workload có nhiều FLOPS nhưng không đủ VRAM cho weights và KV cache.\n\nChọn tất cả nhận định đúng về GPU memory & scheduling trong tình huống này.",
+    "id": "D16-Q034"
+  },
+  {
+    "day": 16,
+    "phase": "GD2-T2",
+    "topic": "Cloud account & least privilege",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có VPN nghĩa là mọi service không cần authorization."
+      },
+      {
+        "key": "B",
+        "text": "Cấp quyền tối thiểu đúng action, resource và workload identity."
+      },
+      {
+        "key": "C",
+        "text": "Cho quyền wildcard là điều kiện bắt buộc để scale."
+      },
+      {
+        "key": "D",
+        "text": "Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cloud account & least privilege”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cấp quyền tối thiểu đúng action, resource và workload identity. Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tách phạm vi tài khoản/project giúp kiểm soát rủi ro và ngân sách.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day16.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day16.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY16-NguyenBinhAn-2A202603606-Track2-Assignment",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Cloud account & least privilege",
+      "day16",
+      "multi_lab"
+    ],
+    "learning_unit": "D16-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một ứng dụng chỉ cần đọc một bucket nhưng được cấp quyền quản trị toàn tài khoản.\n\nChọn tất cả nhận định đúng về Cloud account & least privilege trong tình huống này.",
+    "id": "D16-Q035"
+  }
+]

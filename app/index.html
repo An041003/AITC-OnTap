@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>AITC · Ôn tập toàn khóa</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <aside class="sidebar" aria-label="Điều hướng chính">
+    <a class="brand" href="#overview"><span class="brand-mark">A</span><span>AITC<span class="brand-sub">Không gian ôn tập</span></span></a>
+    <nav id="navigation">
+      <a href="#overview" data-nav="overview"><span aria-hidden="true">▦</span>Tổng quan</a>
+      <a href="#knowledge" data-nav="knowledge"><span aria-hidden="true">▤</span>Kho kiến thức</a>
+      <a href="#study" data-nav="study"><span aria-hidden="true">✎</span>Ôn tập</a>
+      <a href="#exam" data-nav="exam"><span aria-hidden="true">◷</span>Thi thử 60 phút</a>
+      <a href="#history" data-nav="history"><span aria-hidden="true">↗</span>Lịch sử & tiến độ</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="local-label"><span aria-hidden="true">⌂</span> Chạy trên máy của bạn</div><button id="theme-toggle" class="theme-toggle" aria-label="Đổi giao diện sáng tối">Giao diện tối</button><p>28 ngày học · 2 giai đoạn<br>Không cần kết nối Internet</p></div>
+  </aside>
+  <div class="workspace"><header class="topbar"><span id="breadcrumb">AITC / Tổng quan</span><span class="topbar-note">Học có nguồn. Luyện có phản hồi.</span><button id="theme-mobile" class="mobile-theme" aria-label="Đổi giao diện sáng tối">Tối</button></header>
+    <div id="notice" class="notice hidden" role="alert"></div>
+    <main id="main" tabindex="-1"><div class="loading">Đang mở không gian ôn tập…</div></main>
+    <footer>AITC · Tài liệu ôn tập cá nhân dựa trên slide và lab của khóa học.</footer>
+  </div>
+  <dialog id="submit-dialog"><h2>Nộp bài làm?</h2><p id="submit-message"></p><p>Sau khi nộp, bạn sẽ xem được lời giải và tài liệu. Phần viết được lưu để chấm sau.</p><div class="actions"><button id="cancel-submit">Tiếp tục làm</button><button id="confirm-submit" class="primary">Nộp bài</button></div></dialog>
+  <aside id="knowledge-drawer" class="drawer hidden" aria-label="Tra cứu kiến thức"><div class="drawer-heading"><h2>Tra cứu kiến thức</h2><button id="close-drawer" aria-label="Đóng tra cứu">Đóng ×</button></div><div id="drawer-content" class="markdown"></div></aside>
+</body>
+</html>

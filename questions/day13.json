@@ -1,0 +1,2033 @@
+[
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Sensitivity review minutes",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n100 review; mỗi review tăng từ 2 lên 4 phút, giá công 2.000đ/phút. Chi phí tăng bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "100×(4−2)×2.000=400.000đ.",
+    "model_answer": "400.000đ. 100×(4−2)×2.000=400.000đ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 400.000đ",
+          "weight": 0.45
+        },
+        {
+          "text": "100×(4−2)×2.000=400.000đ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Sensitivity review minutes",
+      "hypothetical"
+    ],
+    "learning_unit": "D13-C03",
+    "task": "calculate",
+    "id": "D13-Q001"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": [
+      {
+        "key": "A",
+        "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công."
+      },
+      {
+        "key": "B",
+        "text": "Tự động hóa luôn tiết kiệm tiền dù chất lượng giảm."
+      },
+      {
+        "key": "C",
+        "text": "Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng."
+      },
+      {
+        "key": "D",
+        "text": "Không tính phí nhà cung cấp tính theo resolution."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "multi_compare"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent rẻ hơn model đắt nhưng vẫn tốn hơn quy trình hiện hành.\n\nChọn tất cả nhận định đúng về Baseline & alternatives trong tình huống này.",
+    "id": "D13-Q002"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Ba tầng thành công",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Ba tầng thành công”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact.",
+    "model_answer": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact. Đối chiếu `docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md` của lab Day13 và trang PDF 10, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md"
+      }
+    },
+    "tags": [
+      "Ba tầng thành công",
+      "day13",
+      "method"
+    ],
+    "learning_unit": "D13-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Daily active user tăng nhưng thời gian xử lý và lợi ích doanh nghiệp chưa đo.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Ba tầng thành công: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D13-Q003"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Ba tầng thành công",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Ba tầng thành công với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Adoption không tự chứng minh năng suất hay causal business impact."
+      },
+      {
+        "key": "C",
+        "text": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh."
+      },
+      {
+        "key": "D",
+        "text": "Mở ứng dụng mỗi ngày đủ chứng minh ROI dương."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Ba tầng thành công”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mở ứng dụng mỗi ngày đủ chứng minh ROI dương.” sai. Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md"
+      }
+    },
+    "tags": [
+      "Ba tầng thành công",
+      "day13",
+      "critique"
+    ],
+    "learning_unit": "D13-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Daily active user tăng nhưng thời gian xử lý và lợi ích doanh nghiệp chưa đo.\n\nTrong bản review về Ba tầng thành công, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D13-Q004"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Failure response & owner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi lỗi đều sửa bằng tăng model size."
+      },
+      {
+        "key": "B",
+        "text": "Có runbook thì không cần theo dõi tái phát."
+      },
+      {
+        "key": "C",
+        "text": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner."
+      },
+      {
+        "key": "D",
+        "text": "Không cần owner vì toàn nhóm đều đã đọc báo cáo."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure response & owner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure response & owner",
+      "day13",
+      "case_scenario"
+    ],
+    "learning_unit": "D13-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Lỗi phối hợp giữa agent lặp lại nhưng không ai chịu trách nhiệm sửa.\n\nKhi xử lý tình huống này theo Failure response & owner, hướng nào phù hợp nhất?",
+    "id": "D13-Q005"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Pilot có đối chứng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pilot có đối chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.",
+    "model_answer": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy.",
+          "weight": 0.45
+        },
+        {
+          "text": "Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pilot có đối chứng",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Pilot có đối chứng bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Đổi KPI chính khi thấy một KPI khác có kết quả đẹp.” là một hiểu lầm.",
+    "id": "D13-Q006"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Cost per successful task",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cost per successful task”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework.",
+    "model_answer": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chi phí token riêng bỏ sót tool, retry, review và rework.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per successful task",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Cost per successful task bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ tính các run thành công, bỏ chi phí run thất bại.” là một hiểu lầm.",
+    "id": "D13-Q007"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ so với phương án tệ nhất để chứng minh agent đáng triển khai."
+      },
+      {
+        "key": "B",
+        "text": "Tự động hóa luôn tiết kiệm tiền dù chất lượng giảm."
+      },
+      {
+        "key": "C",
+        "text": "Không tính phí nhà cung cấp tính theo resolution."
+      },
+      {
+        "key": "D",
+        "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "case_lab"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent rẻ hơn model đắt nhưng vẫn tốn hơn quy trình hiện hành.\n\nKhi xử lý tình huống này theo Baseline & alternatives, hướng nào phù hợp nhất?",
+    "id": "D13-Q008"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tự động hóa luôn tiết kiệm tiền dù chất lượng giảm."
+      },
+      {
+        "key": "B",
+        "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ so với phương án tệ nhất để chứng minh agent đáng triển khai."
+      },
+      {
+        "key": "D",
+        "text": "Không tính phí nhà cung cấp tính theo resolution."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Tự động hóa luôn tiết kiệm tiền dù chất lượng giảm.”\n\nVề Baseline & alternatives, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q009"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Cost per successful task",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lấy tổng chi phí chia mọi lần thử để gọi là cost per resolved task."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ tính các run thành công, bỏ chi phí run thất bại."
+      },
+      {
+        "key": "C",
+        "text": "Review của con người không tính là chi phí vì không có API invoice."
+      },
+      {
+        "key": "D",
+        "text": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cost per successful task”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí token riêng bỏ sót tool, retry, review và rework.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí token riêng bỏ sót tool, retry, review và rework.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí token riêng bỏ sót tool, retry, review và rework.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per successful task",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Review của con người không tính là chi phí vì không có API invoice.”\n\nVề Cost per successful task, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q010"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Pilot có đối chứng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi KPI chính khi thấy một KPI khác có kết quả đẹp."
+      },
+      {
+        "key": "B",
+        "text": "Chọn nhóm AI toàn ca dễ còn nhóm đối chứng toàn ca khó."
+      },
+      {
+        "key": "C",
+        "text": "Dừng ngay lần đầu p nhỏ mà bỏ kế hoạch kiểm định."
+      },
+      {
+        "key": "D",
+        "text": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Pilot có đối chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pilot có đối chứng",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dừng ngay lần đầu p nhỏ mà bỏ kế hoạch kiểm định.”\n\nVề Pilot có đối chứng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q011"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Ba tầng thành công",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Ba tầng thành công”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact.",
+    "model_answer": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh.",
+          "weight": 0.45
+        },
+        {
+          "text": "Adoption không tự chứng minh năng suất hay causal business impact.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md"
+      }
+    },
+    "tags": [
+      "Ba tầng thành công",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Ba tầng thành công bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Số token dùng tăng đồng nghĩa hiệu quả tăng.” là một hiểu lầm.",
+    "id": "D13-Q012"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Failure response & owner",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Failure response & owner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.",
+    "model_answer": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner.",
+          "weight": 0.45
+        },
+        {
+          "text": "Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure response & owner",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Failure response & owner bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Có runbook thì không cần theo dõi tái phát.” là một hiểu lầm.",
+    "id": "D13-Q013"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Baseline & alternatives bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không tính phí nhà cung cấp tính theo resolution.” là một hiểu lầm.",
+    "id": "D13-Q014"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Retry & resolution",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Retry & resolution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách. Retry có thể tăng resolution đồng thời làm cost và latency tăng.",
+    "model_answer": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách. Retry có thể tăng resolution đồng thời làm cost và latency tăng. Khi nối với Sensitivity analysis: Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách.",
+          "weight": 0.35
+        },
+        {
+          "text": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day13.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day13.pdf",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Retry & resolution",
+      "day13",
+      "design"
+    ],
+    "learning_unit": "D13-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tăng số lần retry làm nhiều yêu cầu thành công nhưng tổng call tăng.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Retry & resolution, đồng thời xét Sensitivity analysis. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D13-Q015"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Retry & resolution",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần biết cost/call mà không cần số call mỗi request."
+      },
+      {
+        "key": "B",
+        "text": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách."
+      },
+      {
+        "key": "C",
+        "text": "Tăng retry vô hạn luôn tối ưu unit economics."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi retry luôn miễn phí vì request trước thất bại."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry & resolution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách. Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry & resolution",
+      "day13",
+      "case_lab"
+    ],
+    "learning_unit": "D13-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tăng số lần retry làm nhiều yêu cầu thành công nhưng tổng call tăng.\n\nKhi xử lý tình huống này theo Retry & resolution, hướng nào phù hợp nhất?",
+    "id": "D13-Q016"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Pilot có đối chứng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pilot có đối chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.",
+    "model_answer": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau. Khi nối với Failure response & owner: Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day13.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day13.pdf",
+            "pages": [
+              13,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Pilot có đối chứng",
+      "day13",
+      "design"
+    ],
+    "learning_unit": "D13-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội muốn tuyên bố agent tạo cải thiện chỉ từ số liệu sau triển khai.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Pilot có đối chứng, đồng thời xét Failure response & owner. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D13-Q017"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Net benefit per task",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBaseline 12.000đ/tác vụ thành công, agent tổng cộng 7.000đ/tác vụ thành công. Với 200 tác vụ, tiết kiệm bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(12.000−7.000)×200=1.000.000đ; cùng định nghĩa outcome.",
+    "model_answer": "1.000.000đ. (12.000−7.000)×200=1.000.000đ; cùng định nghĩa outcome.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 1.000.000đ",
+          "weight": 0.45
+        },
+        {
+          "text": "(12.000−7.000)×200=1.000.000đ; cùng định nghĩa outcome.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Net benefit per task",
+      "hypothetical"
+    ],
+    "learning_unit": "D13-C04",
+    "task": "calculate",
+    "id": "D13-Q018"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Pilot có đối chứng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Pilot có đối chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau.",
+    "model_answer": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy. Seasonality và khác biệt nhóm có thể gây nhiễu kết luận trước/sau. Đối chiếu `README.md` của lab Day13 và trang PDF 16, 18. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thiết kế nhóm so sánh, đơn vị phân bổ và tiêu chí trước khi chạy.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          16,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Pilot có đối chứng",
+      "day13",
+      "method"
+    ],
+    "learning_unit": "D13-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội muốn tuyên bố agent tạo cải thiện chỉ từ số liệu sau triển khai.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Pilot có đối chứng: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D13-Q019"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Failure response & owner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần owner vì toàn nhóm đều đã đọc báo cáo."
+      },
+      {
+        "key": "B",
+        "text": "Có runbook thì không cần theo dõi tái phát."
+      },
+      {
+        "key": "C",
+        "text": "Mọi lỗi đều sửa bằng tăng model size."
+      },
+      {
+        "key": "D",
+        "text": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure response & owner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure response & owner",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần owner vì toàn nhóm đều đã đọc báo cáo.”\n\nVề Failure response & owner, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q020"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng. Đối chiếu `README.md` của lab Day13 và trang PDF 8, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "method"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent rẻ hơn model đắt nhưng vẫn tốn hơn quy trình hiện hành.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Baseline & alternatives: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D13-Q021"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Retry & resolution",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách."
+      },
+      {
+        "key": "B",
+        "text": "Tăng retry vô hạn luôn tối ưu unit economics."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi retry luôn miễn phí vì request trước thất bại."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần biết cost/call mà không cần số call mỗi request."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry & resolution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách. Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry & resolution",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ cần biết cost/call mà không cần số call mỗi request.”\n\nVề Retry & resolution, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q022"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Human review cost",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n1.000 yêu cầu, 10% cần review 3 phút; lương 120.000đ/giờ. Tổng review cost là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "60.000đ"
+      },
+      {
+        "key": "B",
+        "text": "6.000.000đ"
+      },
+      {
+        "key": "C",
+        "text": "600.000đ"
+      },
+      {
+        "key": "D",
+        "text": "360.000đ"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1.000×0,1×3/60×120.000=600.000đ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Human review cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D13-C02",
+    "task": "calculate",
+    "id": "D13-Q023"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng. Khi nối với Ba tầng thành công: Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day13.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day13.pdf",
+            "pages": [
+              10,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+            "file": "docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "design"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent rẻ hơn model đắt nhưng vẫn tốn hơn quy trình hiện hành.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Baseline & alternatives, đồng thời xét Ba tầng thành công. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D13-Q024"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Ba tầng thành công",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh."
+      },
+      {
+        "key": "B",
+        "text": "Số token dùng tăng đồng nghĩa hiệu quả tăng."
+      },
+      {
+        "key": "C",
+        "text": "Một feedback tích cực thay được mọi metric kết quả."
+      },
+      {
+        "key": "D",
+        "text": "Mở ứng dụng mỗi ngày đủ chứng minh ROI dương."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Ba tầng thành công”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách sử dụng, hiệu quả công việc và tác động kinh doanh. Adoption không tự chứng minh năng suất hay causal business impact.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Adoption không tự chứng minh năng suất hay causal business impact.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "docs/Lab13_Huong_dan_chi_tiet_buoi_chieu.md"
+      }
+    },
+    "tags": [
+      "Ba tầng thành công",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một feedback tích cực thay được mọi metric kết quả.”\n\nVề Ba tầng thành công, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q025"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Sensitivity analysis",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Sensitivity analysis”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.",
+    "model_answer": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào. Khi nối với Baseline & alternatives: So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi.",
+          "weight": 0.35
+        },
+        {
+          "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day13.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day13.pdf",
+            "pages": [
+              8,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Sensitivity analysis",
+      "day13",
+      "design"
+    ],
+    "learning_unit": "D13-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Thời gian review và tỷ lệ rework chưa ổn định giữa các depot.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Sensitivity analysis, đồng thời xét Baseline & alternatives. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D13-Q026"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Total cost outcome",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nToken/tool 200.000đ, review/rework 300.000đ; 100 tác vụ thành công. Cost per success là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "500đ"
+      },
+      {
+        "key": "B",
+        "text": "3.000đ"
+      },
+      {
+        "key": "C",
+        "text": "5.000đ"
+      },
+      {
+        "key": "D",
+        "text": "2.000đ"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(200.000+300.000)/100=5.000đ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Total cost outcome",
+      "hypothetical"
+    ],
+    "learning_unit": "D13-C01",
+    "task": "calculate",
+    "id": "D13-Q027"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Cost per successful task",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cost per successful task”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework.",
+    "model_answer": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework. Đối chiếu `README.md` của lab Day13 và trang PDF 4, 5. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per successful task",
+      "day13",
+      "method"
+    ],
+    "learning_unit": "D13-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hóa đơn LLM thấp nhưng nhiều yêu cầu cần người sửa hoặc chạy lại.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Cost per successful task: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D13-Q028"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Sensitivity analysis",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần ghi đơn vị tiền và thời gian trong bảng độ nhạy."
+      },
+      {
+        "key": "B",
+        "text": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chọn kịch bản đẹp nhất để ra quyết định launch."
+      },
+      {
+        "key": "D",
+        "text": "Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sensitivity analysis”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sensitivity analysis",
+      "day13",
+      "multi_lab"
+    ],
+    "learning_unit": "D13-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Thời gian review và tỷ lệ rework chưa ổn định giữa các depot.\n\nChọn tất cả nhận định đúng về Sensitivity analysis trong tình huống này.",
+    "id": "D13-Q029"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Sensitivity analysis",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Sensitivity analysis”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.",
+    "model_answer": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi.",
+          "weight": 0.45
+        },
+        {
+          "text": "Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sensitivity analysis",
+      "day13",
+      "explain"
+    ],
+    "learning_unit": "D13-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Sensitivity analysis bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không cần ghi đơn vị tiền và thời gian trong bảng độ nhạy.” là một hiểu lầm.",
+    "id": "D13-Q030"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Cost per successful task",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review của con người không tính là chi phí vì không có API invoice."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ tính các run thành công, bỏ chi phí run thất bại."
+      },
+      {
+        "key": "C",
+        "text": "Chi phí token riêng bỏ sót tool, retry, review và rework."
+      },
+      {
+        "key": "D",
+        "text": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cost per successful task”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí token riêng bỏ sót tool, retry, review và rework.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí token riêng bỏ sót tool, retry, review và rework.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per successful task",
+      "day13",
+      "multi_lab"
+    ],
+    "learning_unit": "D13-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hóa đơn LLM thấp nhưng nhiều yêu cầu cần người sửa hoặc chạy lại.\n\nChọn tất cả nhận định đúng về Cost per successful task trong tình huống này.",
+    "id": "D13-Q031"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Baseline & alternatives",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Baseline & alternatives với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ so với phương án tệ nhất để chứng minh agent đáng triển khai."
+      },
+      {
+        "key": "D",
+        "text": "So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Baseline & alternatives”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ so với phương án tệ nhất để chứng minh agent đáng triển khai.” sai. So với nhân viên tự làm và phương án mua/xây có cùng định nghĩa thành công. Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chi phí thấp chỉ có ý nghĩa với baseline và lợi ích tương ứng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Baseline & alternatives",
+      "day13",
+      "critique"
+    ],
+    "learning_unit": "D13-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent rẻ hơn model đắt nhưng vẫn tốn hơn quy trình hiện hành.\n\nTrong bản review về Baseline & alternatives, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D13-Q032"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Failure response & owner",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Failure response & owner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê.",
+    "model_answer": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner. Bảng lỗi phải dẫn tới hành động cụ thể chứ không chỉ thống kê. Khi nối với Cost per successful task: Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt. Chi phí token riêng bỏ sót tool, retry, review và rework. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân loại lỗi, đặt biện pháp phòng/phát hiện/phục hồi và owner.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chia tổng chi phí liên quan cho số tác vụ thành công theo định nghĩa đã chốt.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day13.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day13.pdf",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Failure response & owner",
+      "day13",
+      "design"
+    ],
+    "learning_unit": "D13-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Lỗi phối hợp giữa agent lặp lại nhưng không ai chịu trách nhiệm sửa.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Failure response & owner, đồng thời xét Cost per successful task. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D13-Q033"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Retry & resolution",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retry có thể tăng resolution đồng thời làm cost và latency tăng."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Retry & resolution với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi retry luôn miễn phí vì request trước thất bại."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retry & resolution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mỗi retry luôn miễn phí vì request trước thất bại.” sai. Đánh giá cả xác suất thành công và chi phí kỳ vọng của từng chính sách. Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Retry có thể tăng resolution đồng thời làm cost và latency tăng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retry & resolution",
+      "day13",
+      "critique"
+    ],
+    "learning_unit": "D13-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Tăng số lần retry làm nhiều yêu cầu thành công nhưng tổng call tăng.\n\nTrong bản review về Retry & resolution, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D13-Q034"
+  },
+  {
+    "day": 13,
+    "phase": "GD1",
+    "topic": "Sensitivity analysis",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần ghi đơn vị tiền và thời gian trong bảng độ nhạy."
+      },
+      {
+        "key": "B",
+        "text": "Thay mọi giả định cùng lúc rồi kết luận một biến gây toàn bộ tác động."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chọn kịch bản đẹp nhất để ra quyết định launch."
+      },
+      {
+        "key": "D",
+        "text": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sensitivity analysis”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét các giả định quan trọng và tìm yếu tố làm quyết định kinh tế đổi. Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một ước lượng điểm không phản ánh mức nhạy với biến đầu vào.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day13.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day13.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY13-SaoCungDuoc-LaunchEconomics",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Sensitivity analysis",
+      "day13",
+      "define"
+    ],
+    "learning_unit": "D13-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ chọn kịch bản đẹp nhất để ra quyết định launch.”\n\nVề Sensitivity analysis, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D13-Q035"
+  }
+]

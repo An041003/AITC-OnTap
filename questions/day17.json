@@ -1,0 +1,2118 @@
+[
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Thiết kế scale có số đo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Số đo minh họa của kit được báo thành số đo máy cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Các giả định thiết kế phải phân biệt với số đo từ thiết bị."
+      },
+      {
+        "key": "C",
+        "text": "Checkpoint tự loại bỏ mọi chi phí phục hồi trong hệ phân tán."
+      },
+      {
+        "key": "D",
+        "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thiết kế scale có số đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Thiết kế scale có số đo",
+      "day17",
+      "multi_lab"
+    ],
+    "learning_unit": "D17-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm đề xuất số replica nhưng chưa có throughput hoặc target load.\n\nChọn tất cả nhận định đúng về Thiết kế scale có số đo trong tình huống này.",
+    "id": "D17-Q001"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "MIG và time-slicing",
+    "options": [
+      {
+        "key": "A",
+        "text": "MIG là tên của một hàng đợi CPU trong Python."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ cần request một GPU là mọi loại chia sẻ có cùng isolation."
+      },
+      {
+        "key": "C",
+        "text": "Time-slicing nhân đôi VRAM khả dụng cho mỗi workload."
+      },
+      {
+        "key": "D",
+        "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MIG và time-slicing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/s3-design.md"
+      }
+    },
+    "tags": [
+      "MIG và time-slicing",
+      "day17",
+      "case_lab"
+    ],
+    "learning_unit": "D17-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai workload cùng chia GPU và một workload ăn hết VRAM.\n\nKhi xử lý tình huống này theo MIG và time-slicing, hướng nào phù hợp nhất?",
+    "id": "D17-Q002"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GPU pipeline bottleneck",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU pipeline bottleneck”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.",
+    "model_answer": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end. Khi nối với GIL, process và IO: Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              7,
+              10
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "CHECKPOINTS.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "GPU pipeline bottleneck",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Model chạy kernel nhanh nhưng pipeline ảnh tổng thể vẫn chậm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo GPU pipeline bottleneck, đồng thời xét GIL, process và IO. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q003"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Amdahl speedup",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n40% pipeline được tăng tốc gấp đôi, phần còn lại không đổi. Speedup end-to-end tối đa là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1/(0,6+0,4/2)=1,25; không phải gấp đôi toàn bộ.",
+    "model_answer": "1,25 lần. 1/(0,6+0,4/2)=1,25; không phải gấp đôi toàn bộ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 1,25 lần",
+          "weight": 0.45
+        },
+        {
+          "text": "1/(0,6+0,4/2)=1,25; không phải gấp đôi toàn bộ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "RUBRIC.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Amdahl speedup",
+      "hypothetical"
+    ],
+    "learning_unit": "D17-C04",
+    "task": "calculate",
+    "id": "D17-Q004"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GIL, process và IO",
+    "options": [
+      {
+        "key": "A",
+        "text": "Async tự làm phép nhân ma trận CPU nhanh hơn dù không nhường IO."
+      },
+      {
+        "key": "B",
+        "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL."
+      },
+      {
+        "key": "C",
+        "text": "Process không có chi phí khởi tạo hay truyền dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Thread luôn dùng mọi lõi cho Python CPU-bound."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GIL, process và IO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "GIL, process và IO",
+      "day17",
+      "case_lab"
+    ],
+    "learning_unit": "D17-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tác vụ Python thuần CPU và một tác vụ chờ IO cần chọn cách song song.\n\nKhi xử lý tình huống này theo GIL, process và IO, hướng nào phù hợp nhất?",
+    "id": "D17-Q005"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "MIG và time-slicing",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “MIG và time-slicing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.",
+    "model_answer": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng. Đối chiếu `docs/s3-design.md` của lab Day17 và trang PDF 13, 15. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/s3-design.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/s3-design.md"
+      }
+    },
+    "tags": [
+      "MIG và time-slicing",
+      "day17",
+      "method"
+    ],
+    "learning_unit": "D17-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai workload cùng chia GPU và một workload ăn hết VRAM.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề MIG và time-slicing: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D17-Q006"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GPU pipeline bottleneck",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU pipeline bottleneck”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.",
+    "model_answer": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end. Đối chiếu `README.md` của lab Day17 và trang PDF 7, 8. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU pipeline bottleneck",
+      "day17",
+      "method"
+    ],
+    "learning_unit": "D17-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model chạy kernel nhanh nhưng pipeline ảnh tổng thể vẫn chậm.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề GPU pipeline bottleneck: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D17-Q007"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GPU pipeline bottleneck",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GPU pipeline bottleneck”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.",
+    "model_answer": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute.",
+          "weight": 0.45
+        },
+        {
+          "text": "Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU pipeline bottleneck",
+      "day17",
+      "explain"
+    ],
+    "learning_unit": "D17-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc GPU pipeline bottleneck bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ báo thời gian kernel để gọi là latency toàn pipeline.” là một hiểu lầm.",
+    "id": "D17-Q008"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GIL, process và IO",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GIL, process và IO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "model_answer": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL.",
+          "weight": 0.45
+        },
+        {
+          "text": "Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "GIL, process và IO",
+      "day17",
+      "explain"
+    ],
+    "learning_unit": "D17-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc GIL, process và IO bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Process không có chi phí khởi tạo hay truyền dữ liệu.” là một hiểu lầm.",
+    "id": "D17-Q009"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Queue, placement, replicas",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một quota danh nghĩa bảo đảm đúng số VRAM còn rảnh."
+      },
+      {
+        "key": "B",
+        "text": "Tăng replicas vô hạn dù không có GPU trống vẫn tăng capacity."
+      },
+      {
+        "key": "C",
+        "text": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật."
+      },
+      {
+        "key": "D",
+        "text": "Hàng đợi ngắn chứng minh SLO luôn đạt."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Queue, placement, replicas”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật. Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Queue, placement, replicas",
+      "day17",
+      "case_lab"
+    ],
+    "learning_unit": "D17-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Batch embedding và online serving tranh cùng card lúc cao điểm.\n\nKhi xử lý tình huống này theo Queue, placement, replicas, hướng nào phù hợp nhất?",
+    "id": "D17-Q010"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GIL, process và IO",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thread luôn dùng mọi lõi cho Python CPU-bound."
+      },
+      {
+        "key": "B",
+        "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL."
+      },
+      {
+        "key": "C",
+        "text": "Process không có chi phí khởi tạo hay truyền dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Async tự làm phép nhân ma trận CPU nhanh hơn dù không nhường IO."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GIL, process và IO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "GIL, process và IO",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Async tự làm phép nhân ma trận CPU nhanh hơn dù không nhường IO.”\n\nVề GIL, process và IO, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q011"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Thiết kế scale có số đo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Thiết kế scale có số đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị.",
+    "model_answer": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị. Khi nối với GPU pipeline bottleneck: Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Thiết kế scale có số đo",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm đề xuất số replica nhưng chưa có throughput hoặc target load.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Thiết kế scale có số đo, đồng thời xét GPU pipeline bottleneck. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q012"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GPU pipeline bottleneck",
+    "options": [
+      {
+        "key": "A",
+        "text": "GPU utilization cao chứng minh không có bottleneck CPU."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ báo thời gian kernel để gọi là latency toàn pipeline."
+      },
+      {
+        "key": "C",
+        "text": "Mọi công việc Python đều nhanh hơn khi thêm thread."
+      },
+      {
+        "key": "D",
+        "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GPU pipeline bottleneck”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU pipeline bottleneck",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi công việc Python đều nhanh hơn khi thêm thread.”\n\nVề GPU pipeline bottleneck, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q013"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GIL, process và IO",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GIL, process và IO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "model_answer": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism. Khi nối với Weights & KV cache: Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dự trù weights, runtime overhead và KV theo số token của các session.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "docs/yolox-challenge.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "GIL, process và IO",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một tác vụ Python thuần CPU và một tác vụ chờ IO cần chọn cách song song.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo GIL, process và IO, đồng thời xét Weights & KV cache. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q014"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Weights & KV cache",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Weights & KV cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.",
+    "model_answer": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung. Khi nối với MIG và time-slicing: Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dự trù weights, runtime overhead và KV theo số token của các session.",
+          "weight": 0.35
+        },
+        {
+          "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/yolox-challenge.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              13,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "docs/s3-design.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Weights & KV cache",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Cùng model vừa đủ weights nhưng tăng context và concurrency thì OOM.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Weights & KV cache, đồng thời xét MIG và time-slicing. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q015"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "MIG và time-slicing",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần request một GPU là mọi loại chia sẻ có cùng isolation."
+      },
+      {
+        "key": "B",
+        "text": "MIG là tên của một hàng đợi CPU trong Python."
+      },
+      {
+        "key": "C",
+        "text": "Time-slicing nhân đôi VRAM khả dụng cho mỗi workload."
+      },
+      {
+        "key": "D",
+        "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MIG và time-slicing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/s3-design.md"
+      }
+    },
+    "tags": [
+      "MIG và time-slicing",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ cần request một GPU là mọi loại chia sẻ có cùng isolation.”\n\nVề MIG và time-slicing, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q016"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Queue, placement, replicas",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một quota danh nghĩa bảo đảm đúng số VRAM còn rảnh."
+      },
+      {
+        "key": "B",
+        "text": "Hàng đợi ngắn chứng minh SLO luôn đạt."
+      },
+      {
+        "key": "C",
+        "text": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật."
+      },
+      {
+        "key": "D",
+        "text": "Tăng replicas vô hạn dù không có GPU trống vẫn tăng capacity."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Queue, placement, replicas”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật. Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Queue, placement, replicas",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một quota danh nghĩa bảo đảm đúng số VRAM còn rảnh.”\n\nVề Queue, placement, replicas, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q017"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Readiness & cold start",
+    "options": [
+      {
+        "key": "A",
+        "text": "Autoscaler có thể bỏ qua thời gian tạo node GPU."
+      },
+      {
+        "key": "B",
+        "text": "Running đồng nghĩa request đầu tiên có cùng latency với steady state."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale."
+      },
+      {
+        "key": "D",
+        "text": "Liveness restart càng thường xuyên thì cold start càng thấp."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Readiness & cold start”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Readiness & cold start",
+      "day17",
+      "case_lab"
+    ],
+    "learning_unit": "D17-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Pod đã Running nhưng download và load model chưa xong.\n\nKhi xử lý tình huống này theo Readiness & cold start, hướng nào phù hợp nhất?",
+    "id": "D17-Q018"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "MIG và time-slicing",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “MIG và time-slicing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.",
+    "model_answer": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng. Khi nối với Readiness & cold start: Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/s3-design.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "CHECKPOINTS.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "MIG và time-slicing",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai workload cùng chia GPU và một workload ăn hết VRAM.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo MIG và time-slicing, đồng thời xét Readiness & cold start. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q019"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Weights & KV cache",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi request luôn tải một bản weights độc lập đầy đủ."
+      },
+      {
+        "key": "B",
+        "text": "Dự trù weights, runtime overhead và KV theo số token của các session."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần model file nhỏ hơn VRAM thì mọi concurrency đều chạy được."
+      },
+      {
+        "key": "D",
+        "text": "KV cache không phụ thuộc chiều dài context."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Weights & KV cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/yolox-challenge.md"
+      }
+    },
+    "tags": [
+      "Weights & KV cache",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mỗi request luôn tải một bản weights độc lập đầy đủ.”\n\nVề Weights & KV cache, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q020"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "KV per token",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nL=32, h_kv=8, d_head=128, 2 byte/phần tử. KV mỗi token là bao nhiêu KiB?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "2(K,V)×32×8×128×2=131.072 byte=128 KiB.",
+    "model_answer": "128 KiB. 2(K,V)×32×8×128×2=131.072 byte=128 KiB.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 128 KiB",
+          "weight": 0.45
+        },
+        {
+          "text": "2(K,V)×32×8×128×2=131.072 byte=128 KiB.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "KV per token",
+      "hypothetical"
+    ],
+    "learning_unit": "D17-C03",
+    "task": "calculate",
+    "id": "D17-Q021"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Weights & KV cache",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần model file nhỏ hơn VRAM thì mọi concurrency đều chạy được."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Weights & KV cache với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Dự trù weights, runtime overhead và KV theo số token của các session."
+      },
+      {
+        "key": "D",
+        "text": "KV là tài nguyên tăng theo token và phiên, khác weights dùng chung."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Weights & KV cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ cần model file nhỏ hơn VRAM thì mọi concurrency đều chạy được.” sai. Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/yolox-challenge.md"
+      }
+    },
+    "tags": [
+      "Weights & KV cache",
+      "day17",
+      "critique"
+    ],
+    "learning_unit": "D17-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Cùng model vừa đủ weights nhưng tăng context và concurrency thì OOM.\n\nTrong bản review về Weights & KV cache, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D17-Q022"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Weights & KV cache",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ cần model file nhỏ hơn VRAM thì mọi concurrency đều chạy được."
+      },
+      {
+        "key": "B",
+        "text": "KV cache không phụ thuộc chiều dài context."
+      },
+      {
+        "key": "C",
+        "text": "Dự trù weights, runtime overhead và KV theo số token của các session."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi request luôn tải một bản weights độc lập đầy đủ."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Weights & KV cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/yolox-challenge.md"
+      }
+    },
+    "tags": [
+      "Weights & KV cache",
+      "day17",
+      "case_scenario"
+    ],
+    "learning_unit": "D17-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Cùng model vừa đủ weights nhưng tăng context và concurrency thì OOM.\n\nKhi xử lý tình huống này theo Weights & KV cache, hướng nào phù hợp nhất?",
+    "id": "D17-Q023"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "MIG và time-slicing",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “MIG và time-slicing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.",
+    "model_answer": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile. Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Time-slicing chia thời gian; MIG chia tài nguyên phần cứng theo profile.",
+          "weight": 0.45
+        },
+        {
+          "text": "Nhiều vé chia sẻ không tạo thêm bộ nhớ và không tương đương cô lập cứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/s3-design.md"
+      }
+    },
+    "tags": [
+      "MIG và time-slicing",
+      "day17",
+      "explain"
+    ],
+    "learning_unit": "D17-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc MIG và time-slicing bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “MIG là tên của một hàng đợi CPU trong Python.” là một hiểu lầm.",
+    "id": "D17-Q024"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Pipeline breakdown",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nĐọc ảnh 20 ms, CPU 30 ms, transfer 10 ms, GPU 40 ms tuần tự. GPU chiếm bao nhiêu tổng thời gian?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Tổng=100 ms; GPU=40/100=40%.",
+    "model_answer": "40%. Tổng=100 ms; GPU=40/100=40%.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 40%",
+          "weight": 0.45
+        },
+        {
+          "text": "Tổng=100 ms; GPU=40/100=40%.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Pipeline breakdown",
+      "hypothetical"
+    ],
+    "learning_unit": "D17-C01",
+    "task": "calculate",
+    "id": "D17-Q025"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Readiness & cold start",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Readiness & cold start”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng.",
+    "model_answer": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng. Khi nối với Queue, placement, replicas: Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật. Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              18,
+              20
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Readiness & cold start",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Pod đã Running nhưng download và load model chưa xong.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Readiness & cold start, đồng thời xét Queue, placement, replicas. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q026"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Thiết kế scale có số đo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lấy thông số TFLOPS vendor làm request/s của ứng dụng."
+      },
+      {
+        "key": "B",
+        "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình."
+      },
+      {
+        "key": "C",
+        "text": "Checkpoint tự loại bỏ mọi chi phí phục hồi trong hệ phân tán."
+      },
+      {
+        "key": "D",
+        "text": "Số đo minh họa của kit được báo thành số đo máy cá nhân."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thiết kế scale có số đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Thiết kế scale có số đo",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Checkpoint tự loại bỏ mọi chi phí phục hồi trong hệ phân tán.”\n\nVề Thiết kế scale có số đo, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q027"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Readiness & cold start",
+    "options": [
+      {
+        "key": "A",
+        "text": "Autoscaler có thể bỏ qua thời gian tạo node GPU."
+      },
+      {
+        "key": "B",
+        "text": "Liveness restart càng thường xuyên thì cold start càng thấp."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale."
+      },
+      {
+        "key": "D",
+        "text": "Process tồn tại sớm hơn thời điểm model sẵn sàng."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Readiness & cold start”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Readiness & cold start",
+      "day17",
+      "multi_compare"
+    ],
+    "learning_unit": "D17-U05",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Pod đã Running nhưng download và load model chưa xong.\n\nChọn tất cả nhận định đúng về Readiness & cold start trong tình huống này.",
+    "id": "D17-Q028"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Thiết kế scale có số đo",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lấy thông số TFLOPS vendor làm request/s của ứng dụng."
+      },
+      {
+        "key": "B",
+        "text": "Các giả định thiết kế phải phân biệt với số đo từ thiết bị."
+      },
+      {
+        "key": "C",
+        "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Thiết kế scale có số đo với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Thiết kế scale có số đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Lấy thông số TFLOPS vendor làm request/s của ứng dụng.” sai. Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các giả định thiết kế phải phân biệt với số đo từ thiết bị.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Thiết kế scale có số đo",
+      "day17",
+      "critique"
+    ],
+    "learning_unit": "D17-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Nhóm đề xuất số replica nhưng chưa có throughput hoặc target load.\n\nTrong bản review về Thiết kế scale có số đo, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D17-Q029"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GIL, process và IO",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “GIL, process và IO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism.",
+    "model_answer": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL. Cơ chế thực thi và overhead quyết định lợi ích của parallelism. Đối chiếu `CHECKPOINTS.md` của lab Day17 và trang PDF 7, 10. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn process cho CPU Python khi phù hợp; thread/async cho IO và thư viện nhả GIL.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab CHECKPOINTS.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "GIL, process và IO",
+      "day17",
+      "method"
+    ],
+    "learning_unit": "D17-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tác vụ Python thuần CPU và một tác vụ chờ IO cần chọn cách song song.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề GIL, process và IO: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D17-Q030"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Queue, placement, replicas",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Queue, placement, replicas”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật. Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa.",
+    "model_answer": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật. Kueue quyết định được chạy; scheduler chọn nơi; autoscaler điều chỉnh sức chứa. Khi nối với Thiết kế scale có số đo: Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách admission, placement và autoscaling theo nhu cầu và tài nguyên thật.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day17.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day17.pdf",
+            "pages": [
+              21,
+              23
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Queue, placement, replicas",
+      "day17",
+      "design"
+    ],
+    "learning_unit": "D17-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Batch embedding và online serving tranh cùng card lúc cao điểm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Queue, placement, replicas, đồng thời xét Thiết kế scale có số đo. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D17-Q031"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Thiết kế scale có số đo",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Thiết kế scale có số đo”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị.",
+    "model_answer": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình. Các giả định thiết kế phải phân biệt với số đo từ thiết bị. Đối chiếu `README.md` của lab Day17 và trang PDF 21, 23. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng throughput thực đo, headroom, cold start và SLO để tính cấu hình.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          21,
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Thiết kế scale có số đo",
+      "day17",
+      "method"
+    ],
+    "learning_unit": "D17-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm đề xuất số replica nhưng chưa có throughput hoặc target load.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Thiết kế scale có số đo: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D17-Q032"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "GPU pipeline bottleneck",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ báo thời gian kernel để gọi là latency toàn pipeline."
+      },
+      {
+        "key": "B",
+        "text": "Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end."
+      },
+      {
+        "key": "C",
+        "text": "Mọi công việc Python đều nhanh hơn khi thêm thread."
+      },
+      {
+        "key": "D",
+        "text": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “GPU pipeline bottleneck”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo riêng đọc dữ liệu, CPU preprocessing, transfer và GPU compute. Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu chỉ phần kernel có thể không cải thiện bottleneck end-to-end.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "GPU pipeline bottleneck",
+      "day17",
+      "multi_lab"
+    ],
+    "learning_unit": "D17-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model chạy kernel nhanh nhưng pipeline ảnh tổng thể vẫn chậm.\n\nChọn tất cả nhận định đúng về GPU pipeline bottleneck trong tình huống này.",
+    "id": "D17-Q033"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Weights & KV cache",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Weights & KV cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung.",
+    "model_answer": "Dự trù weights, runtime overhead và KV theo số token của các session. KV là tài nguyên tăng theo token và phiên, khác weights dùng chung. Đối chiếu `docs/yolox-challenge.md` của lab Day17 và trang PDF 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dự trù weights, runtime overhead và KV theo số token của các session.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/yolox-challenge.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "docs/yolox-challenge.md"
+      }
+    },
+    "tags": [
+      "Weights & KV cache",
+      "day17",
+      "method"
+    ],
+    "learning_unit": "D17-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Cùng model vừa đủ weights nhưng tăng context và concurrency thì OOM.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Weights & KV cache: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D17-Q034"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Readiness & cold start",
+    "options": [
+      {
+        "key": "A",
+        "text": "Running đồng nghĩa request đầu tiên có cùng latency với steady state."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale."
+      },
+      {
+        "key": "C",
+        "text": "Liveness restart càng thường xuyên thì cold start càng thấp."
+      },
+      {
+        "key": "D",
+        "text": "Autoscaler có thể bỏ qua thời gian tạo node GPU."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Readiness & cold start”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ route traffic khi readiness phản ánh phục vụ được; tính cold start khi scale. Process tồn tại sớm hơn thời điểm model sẵn sàng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Process tồn tại sớm hơn thời điểm model sẵn sàng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Readiness & cold start",
+      "day17",
+      "define"
+    ],
+    "learning_unit": "D17-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Autoscaler có thể bỏ qua thời gian tạo node GPU.”\n\nVề Readiness & cold start, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D17-Q035"
+  },
+  {
+    "day": 17,
+    "phase": "GD2-T2",
+    "topic": "Replica headroom",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nLoad 120 req/s, mỗi replica đạt 50 req/s và dùng tối đa 80% capacity. Cần ít nhất bao nhiêu replica?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "ceil(120/(50×0,8))=3.",
+    "model_answer": "3 replica. ceil(120/(50×0,8))=3.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 3 replica",
+          "weight": 0.45
+        },
+        {
+          "text": "ceil(120/(50×0,8))=3.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day17.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day17.pdf",
+        "pages": [
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY17-NguyenBinhAn-2A202603606-GPU-Platform",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Replica headroom",
+      "hypothetical"
+    ],
+    "learning_unit": "D17-C02",
+    "task": "calculate",
+    "id": "D17-Q036"
+  }
+]

@@ -1,0 +1,2131 @@
+[
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Contract & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Contract & quality gate với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field."
+      },
+      {
+        "key": "C",
+        "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay."
+      },
+      {
+        "key": "D",
+        "text": "Hai dòng cùng is_current không sao nếu JSON parse thành công."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Hai dòng cùng is_current không sao nếu JSON parse thành công.” sai. Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract & quality gate",
+      "day06",
+      "critique"
+    ],
+    "learning_unit": "D06-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Batch mới có hai version cùng được gắn hiện hành cho một tài liệu.\n\nTrong bản review về Contract & quality gate, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D06-Q001"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Extraction & fact ledger",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Extraction & fact ledger”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.",
+    "model_answer": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order.",
+          "weight": 0.45
+        },
+        {
+          "text": "Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Extraction & fact ledger",
+      "day06",
+      "explain"
+    ],
+    "learning_unit": "D06-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Extraction & fact ledger bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chọn parser theo benchmark vendor mà không đo corpus thật.” là một hiểu lầm.",
+    "id": "D06-Q002"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record."
+      },
+      {
+        "key": "B",
+        "text": "Một ID ngẫu nhiên thay thế được lineage của điều khoản."
+      },
+      {
+        "key": "C",
+        "text": "Đổi embedding model mà giữ nguyên vector cũ cho query mới."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ lưu vector rồi xóa text và metadata nguồn."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một ID ngẫu nhiên thay thế được lineage của điều khoản.”\n\nVề Chunk lineage & embedding version, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q003"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Idempotent ingestion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng timestamp chạy làm khóa duy nhất chống trùng nội dung."
+      },
+      {
+        "key": "B",
+        "text": "Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố."
+      },
+      {
+        "key": "C",
+        "text": "Xóa toàn bộ lịch sử không kiểm tra rồi gọi đó là merge."
+      },
+      {
+        "key": "D",
+        "text": "Merge theo khóa ổn định thay vì append mù làm nhân đôi record."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Idempotent ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Merge theo khóa ổn định thay vì append mù làm nhân đôi record. Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Idempotent ingestion",
+      "day06",
+      "multi_lab"
+    ],
+    "learning_unit": "D06-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Pipeline load lại cùng một tài liệu sau khi tiến trình bị ngắt.\n\nChọn tất cả nhận định đúng về Idempotent ingestion trong tình huống này.",
+    "id": "D06-Q004"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Extraction & fact ledger",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn parser theo benchmark vendor mà không đo corpus thật."
+      },
+      {
+        "key": "B",
+        "text": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order."
+      },
+      {
+        "key": "C",
+        "text": "Tự điền số liệu bị mất rồi báo đó là dữ liệu trích xuất."
+      },
+      {
+        "key": "D",
+        "text": "Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Extraction & fact ledger”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Extraction & fact ledger",
+      "day06",
+      "multi_compare"
+    ],
+    "learning_unit": "D06-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "PDF scan có bảng gộp khiến text trích xuất thiếu số liệu.\n\nChọn tất cả nhận định đúng về Extraction & fact ledger trong tình huống này.",
+    "id": "D06-Q005"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Cohen kappa",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHai người chấm: cùng có 12, A có/B không 3, A không/B có 3, cùng không 12. Kappa bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,8"
+      },
+      {
+        "key": "B",
+        "text": "0,6"
+      },
+      {
+        "key": "C",
+        "text": "0,5"
+      },
+      {
+        "key": "D",
+        "text": "0,9"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Po=24/30=0,8; hai marginal đều 0,5 nên Pe=0,5; kappa=(0,8−0,5)/(1−0,5)=0,6.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          29
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cohen kappa",
+      "hypothetical"
+    ],
+    "learning_unit": "D06-C01",
+    "task": "calculate",
+    "id": "D06-Q006"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể. Đối chiếu `README.md` của lab Day06 và trang PDF 18, 21. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "method"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Query trúng chunk nhưng không biết nó lấy từ trang và version nào.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Chunk lineage & embedding version: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D06-Q007"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Critical gate rate",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nFixture có 12 lỗi critical; gate bắt 11. Critical recall là bao nhiêu và có đạt mục tiêu bắt đủ không?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "11/12≈91,67%; mục tiêu bắt 100% critical nên còn một miss.",
+    "model_answer": "91,67%; chưa đạt. 11/12≈91,67%; mục tiêu bắt 100% critical nên còn một miss.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 91,67%; chưa đạt",
+          "weight": 0.45
+        },
+        {
+          "text": "11/12≈91,67%; mục tiêu bắt 100% critical nên còn một miss.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Critical gate rate",
+      "hypothetical"
+    ],
+    "learning_unit": "D06-C03",
+    "task": "calculate",
+    "id": "D06-Q008"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Identity & supersession",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ giữ URL rồi bỏ toàn bộ version và hash."
+      },
+      {
+        "key": "B",
+        "text": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi lần tải lại đổi doc_id ngẫu nhiên là truy vết tốt."
+      },
+      {
+        "key": "D",
+        "text": "Mọi bản cũ phải được gắn is_current như bản mới."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Identity & supersession”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Identity & supersession",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ giữ URL rồi bỏ toàn bộ version và hash.”\n\nVề Identity & supersession, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q009"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Extraction & fact ledger",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Extraction & fact ledger”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.",
+    "model_answer": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn. Khi nối với Contract & quality gate: Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              13,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Extraction & fact ledger",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "PDF scan có bảng gộp khiến text trích xuất thiếu số liệu.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Extraction & fact ledger, đồng thời xét Contract & quality gate. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q010"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Dev/test cho ingestion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test."
+      },
+      {
+        "key": "B",
+        "text": "Hit retrieval và grounding của câu trả lời là cùng một phép đo."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi cấu hình dùng một gold set riêng vẫn so công bằng."
+      },
+      {
+        "key": "D",
+        "text": "Tinh chỉnh trên test lặp lại vẫn là đánh giá chưa thấy."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dev/test cho ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          12,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dev/test cho ingestion",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Hit retrieval và grounding của câu trả lời là cùng một phép đo.”\n\nVề Dev/test cho ingestion, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q011"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record.",
+          "weight": 0.45
+        },
+        {
+          "text": "Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "explain"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Chunk lineage & embedding version bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Đổi embedding model mà giữ nguyên vector cũ cho query mới.” là một hiểu lầm.",
+    "id": "D06-Q012"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Gold set & kappa",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gold set & kappa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.",
+    "model_answer": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu. Khi nối với Identity & supersession: Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              4,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Gold set & kappa",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai người đồng ý 90% nhưng phân bố nhãn rất lệch.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Gold set & kappa, đồng thời xét Identity & supersession. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q013"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Contract & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warning và critical luôn có cùng cách xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay."
+      },
+      {
+        "key": "C",
+        "text": "Cứ index trước; retrieval tự sửa được mọi lỗi upstream."
+      },
+      {
+        "key": "D",
+        "text": "Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract & quality gate",
+      "day06",
+      "multi_lab"
+    ],
+    "learning_unit": "D06-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Batch mới có hai version cùng được gắn hiện hành cho một tài liệu.\n\nChọn tất cả nhận định đúng về Contract & quality gate trong tình huống này.",
+    "id": "D06-Q014"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Contract & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warning và critical luôn có cùng cách xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Hai dòng cùng is_current không sao nếu JSON parse thành công."
+      },
+      {
+        "key": "C",
+        "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay."
+      },
+      {
+        "key": "D",
+        "text": "Cứ index trước; retrieval tự sửa được mọi lỗi upstream."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract & quality gate",
+      "day06",
+      "case_scenario"
+    ],
+    "learning_unit": "D06-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Batch mới có hai version cùng được gắn hiện hành cho một tài liệu.\n\nKhi xử lý tình huống này theo Contract & quality gate, hướng nào phù hợp nhất?",
+    "id": "D06-Q015"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Dev/test cho ingestion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test."
+      },
+      {
+        "key": "B",
+        "text": "Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi cấu hình dùng một gold set riêng vẫn so công bằng."
+      },
+      {
+        "key": "D",
+        "text": "Hit retrieval và grounding của câu trả lời là cùng một phép đo."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dev/test cho ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          12,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dev/test cho ingestion",
+      "day06",
+      "multi_compare"
+    ],
+    "learning_unit": "D06-U06",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Nhóm thử ba cấu hình chunking và định chọn bằng điểm test.\n\nChọn tất cả nhận định đúng về Dev/test cho ingestion trong tình huống này.",
+    "id": "D06-Q016"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Identity & supersession",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ giữ URL rồi bỏ toàn bộ version và hash."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi lần tải lại đổi doc_id ngẫu nhiên là truy vết tốt."
+      },
+      {
+        "key": "D",
+        "text": "Mọi bản cũ phải được gắn is_current như bản mới."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Identity & supersession”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Identity & supersession",
+      "day06",
+      "case_lab"
+    ],
+    "learning_unit": "D06-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Corpus có ba phiên bản chính sách và agent trích nhầm bản cũ.\n\nKhi xử lý tình huống này theo Identity & supersession, hướng nào phù hợp nhất?",
+    "id": "D06-Q017"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Extraction & fact ledger",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order."
+      },
+      {
+        "key": "B",
+        "text": "Chọn parser theo benchmark vendor mà không đo corpus thật."
+      },
+      {
+        "key": "C",
+        "text": "Không thấy exception nghĩa là OCR đúng mọi bảng."
+      },
+      {
+        "key": "D",
+        "text": "Tự điền số liệu bị mất rồi báo đó là dữ liệu trích xuất."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Extraction & fact ledger”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Extraction & fact ledger",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Tự điền số liệu bị mất rồi báo đó là dữ liệu trích xuất.”\n\nVề Extraction & fact ledger, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q018"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ lưu vector rồi xóa text và metadata nguồn."
+      },
+      {
+        "key": "B",
+        "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Chunk lineage & embedding version với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ lưu vector rồi xóa text và metadata nguồn.” sai. Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "critique"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Query trúng chunk nhưng không biết nó lấy từ trang và version nào.\n\nTrong bản review về Chunk lineage & embedding version, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D06-Q019"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Gold set & kappa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đồng ý 90% luôn tương đương kappa bằng 0,9."
+      },
+      {
+        "key": "B",
+        "text": "Một nhãn do model tự sinh đã là human-verified gold."
+      },
+      {
+        "key": "C",
+        "text": "Kappa luôn nằm trong khoảng từ 0 đến 1 nên không thể âm."
+      },
+      {
+        "key": "D",
+        "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gold set & kappa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gold set & kappa",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một nhãn do model tự sinh đã là human-verified gold.”\n\nVề Gold set & kappa, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q020"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Identity & supersession",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ giữ URL rồi bỏ toàn bộ version và hash."
+      },
+      {
+        "key": "C",
+        "text": "Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ."
+      },
+      {
+        "key": "D",
+        "text": "Mọi bản cũ phải được gắn is_current như bản mới."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Identity & supersession”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Identity & supersession",
+      "day06",
+      "multi_compare"
+    ],
+    "learning_unit": "D06-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Corpus có ba phiên bản chính sách và agent trích nhầm bản cũ.\n\nChọn tất cả nhận định đúng về Identity & supersession trong tình huống này.",
+    "id": "D06-Q021"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Contract & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay."
+      },
+      {
+        "key": "B",
+        "text": "Warning và critical luôn có cùng cách xử lý."
+      },
+      {
+        "key": "C",
+        "text": "Cứ index trước; retrieval tự sửa được mọi lỗi upstream."
+      },
+      {
+        "key": "D",
+        "text": "Hai dòng cùng is_current không sao nếu JSON parse thành công."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Contract & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Contract & quality gate",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Warning và critical luôn có cùng cách xử lý.”\n\nVề Contract & quality gate, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q022"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Idempotent ingestion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xóa toàn bộ lịch sử không kiểm tra rồi gọi đó là merge."
+      },
+      {
+        "key": "B",
+        "text": "Merge theo khóa ổn định thay vì append mù làm nhân đôi record."
+      },
+      {
+        "key": "C",
+        "text": "Dùng timestamp chạy làm khóa duy nhất chống trùng nội dung."
+      },
+      {
+        "key": "D",
+        "text": "Append lại mọi dòng là bắt buộc để bảo toàn idempotency."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Idempotent ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Merge theo khóa ổn định thay vì append mù làm nhân đôi record. Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Idempotent ingestion",
+      "day06",
+      "define"
+    ],
+    "learning_unit": "D06-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Xóa toàn bộ lịch sử không kiểm tra rồi gọi đó là merge.”\n\nVề Idempotent ingestion, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D06-Q023"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Dev/test cho ingestion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Dev/test cho ingestion với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Tinh chỉnh trên test lặp lại vẫn là đánh giá chưa thấy."
+      },
+      {
+        "key": "D",
+        "text": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dev/test cho ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tinh chỉnh trên test lặp lại vẫn là đánh giá chưa thấy.” sai. Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          12,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dev/test cho ingestion",
+      "day06",
+      "critique"
+    ],
+    "learning_unit": "D06-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Nhóm thử ba cấu hình chunking và định chọn bằng điểm test.\n\nTrong bản review về Dev/test cho ingestion, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D06-Q024"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể. Khi nối với Dev/test cho ingestion: Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              12,
+              24
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Query trúng chunk nhưng không biết nó lấy từ trang và version nào.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Chunk lineage & embedding version, đồng thời xét Dev/test cho ingestion. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q025"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi embedding model mà giữ nguyên vector cũ cho query mới."
+      },
+      {
+        "key": "B",
+        "text": "Một ID ngẫu nhiên thay thế được lineage của điều khoản."
+      },
+      {
+        "key": "C",
+        "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ lưu vector rồi xóa text và metadata nguồn."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "case_scenario"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Query trúng chunk nhưng không biết nó lấy từ trang và version nào.\n\nKhi xử lý tình huống này theo Chunk lineage & embedding version, hướng nào phù hợp nhất?",
+    "id": "D06-Q026"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Dev/test cho ingestion",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Dev/test cho ingestion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược.",
+    "model_answer": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test. Cùng corpus, model và câu hỏi giúp phân biệt tác động của chiến lược. Khi nối với Gold set & kappa: Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn trên dev rồi khóa cấu hình trước khi đánh giá test.",
+          "weight": 0.35
+        },
+        {
+          "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          12,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              24,
+              25
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Dev/test cho ingestion",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm thử ba cấu hình chunking và định chọn bằng điểm test.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Dev/test cho ingestion, đồng thời xét Gold set & kappa. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q027"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Gold set & kappa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đồng ý 90% luôn tương đương kappa bằng 0,9."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Gold set & kappa với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu."
+      },
+      {
+        "key": "D",
+        "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gold set & kappa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Đồng ý 90% luôn tương đương kappa bằng 0,9.” sai. Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gold set & kappa",
+      "day06",
+      "critique"
+    ],
+    "learning_unit": "D06-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hai người đồng ý 90% nhưng phân bố nhãn rất lệch.\n\nTrong bản review về Gold set & kappa, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D06-Q028"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Identity & supersession",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Identity & supersession”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ.",
+    "model_answer": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành. Tên file hay mtime không đủ định danh nội dung và hiệu lực nghiệp vụ. Khi nối với Idempotent ingestion: Merge theo khóa ổn định thay vì append mù làm nhân đôi record. Chạy lại cùng input cần giữ kết quả tương đương về dữ liệu đã công bố. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ doc_id, version, effective date, hash và trạng thái hiện hành.",
+          "weight": 0.35
+        },
+        {
+          "text": "Merge theo khóa ổn định thay vì append mù làm nhân đôi record.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Identity & supersession",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Corpus có ba phiên bản chính sách và agent trích nhầm bản cũ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Identity & supersession, đồng thời xét Idempotent ingestion. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q029"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Gold set & kappa",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gold set & kappa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.",
+    "model_answer": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu. Đối chiếu `README.md` của lab Day06 và trang PDF 24, 25. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gold set & kappa",
+      "day06",
+      "method"
+    ],
+    "learning_unit": "D06-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai người đồng ý 90% nhưng phân bố nhãn rất lệch.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Gold set & kappa: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D06-Q030"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Hit@3",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n20 query có gold; 15 query có ít nhất một chunk gold trong top-3. Hit@3 bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "75%"
+      },
+      {
+        "key": "B",
+        "text": "25%"
+      },
+      {
+        "key": "C",
+        "text": "300%"
+      },
+      {
+        "key": "D",
+        "text": "45%"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Hit@3 = số query có hit / số query được chấm = 15/20.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Hit@3",
+      "hypothetical"
+    ],
+    "learning_unit": "D06-C02",
+    "task": "calculate",
+    "id": "D06-Q031"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Extraction & fact ledger",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn."
+      },
+      {
+        "key": "B",
+        "text": "Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Extraction & fact ledger với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Không thấy exception nghĩa là OCR đúng mọi bảng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Extraction & fact ledger”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Không thấy exception nghĩa là OCR đúng mọi bảng.” sai. Đánh giá parser trên fact ledger của corpus và kiểm lỗi reading order. Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trích được một chuỗi text không chứng minh bảo toàn thông tin nguồn.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Extraction & fact ledger",
+      "day06",
+      "critique"
+    ],
+    "learning_unit": "D06-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "PDF scan có bảng gộp khiến text trích xuất thiếu số liệu.\n\nTrong bản review về Extraction & fact ledger, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D06-Q032"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Chunk lineage & embedding version",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Một ID ngẫu nhiên thay thế được lineage của điều khoản."
+      },
+      {
+        "key": "C",
+        "text": "Đổi embedding model mà giữ nguyên vector cũ cho query mới."
+      },
+      {
+        "key": "D",
+        "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunk lineage & embedding version”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunk lineage & embedding version",
+      "day06",
+      "multi_lab"
+    ],
+    "learning_unit": "D06-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Query trúng chunk nhưng không biết nó lấy từ trang và version nào.\n\nChọn tất cả nhận định đúng về Chunk lineage & embedding version trong tình huống này.",
+    "id": "D06-Q033"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Ingestion idempotency",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nNạp 100 record khóa riêng, sau đó replay đúng 30 record đã có bằng merge đúng khóa. Tổng record cuối là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Replay cùng khóa không tạo dòng mới; 100+0=100.",
+    "model_answer": "100. Replay cùng khóa không tạo dòng mới; 100+0=100.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 100",
+          "weight": 0.45
+        },
+        {
+          "text": "Replay cùng khóa không tạo dòng mới; 100+0=100.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Ingestion idempotency",
+      "hypothetical"
+    ],
+    "learning_unit": "D06-C04",
+    "task": "calculate",
+    "id": "D06-Q034"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Gold set & kappa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đồng ý 90% luôn tương đương kappa bằng 0,9."
+      },
+      {
+        "key": "B",
+        "text": "Kappa luôn nằm trong khoảng từ 0 đến 1 nên không thể âm."
+      },
+      {
+        "key": "C",
+        "text": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô."
+      },
+      {
+        "key": "D",
+        "text": "Một nhãn do model tự sinh đã là human-verified gold."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gold set & kappa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem bảng counts và kappa bên cạnh tỷ lệ đồng ý thô. Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Kappa hiệu chỉnh phần đồng ý kỳ vọng do phân bố nhãn; cần đọc cùng cỡ mẫu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gold set & kappa",
+      "day06",
+      "case_lab"
+    ],
+    "learning_unit": "D06-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai người đồng ý 90% nhưng phân bố nhãn rất lệch.\n\nKhi xử lý tình huống này theo Gold set & kappa, hướng nào phù hợp nhất?",
+    "id": "D06-Q035"
+  },
+  {
+    "day": 6,
+    "phase": "GD1",
+    "topic": "Contract & quality gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Contract & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field.",
+    "model_answer": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay. Contract bao gồm ràng buộc ngữ nghĩa, không chỉ kiểu dữ liệu từng field. Khi nối với Chunk lineage & embedding version: Lưu nguồn, vị trí, version và model/revision embedding cùng record. Phải lần ngược câu trả lời tới dữ liệu đã được xử lý và phiên bản cụ thể. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chặn lỗi critical trước công bố và giữ bằng chứng để sửa hoặc replay.",
+          "weight": 0.35
+        },
+        {
+          "text": "Lưu nguồn, vị trí, version và model/revision embedding cùng record.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day06.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day06.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day06.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day06.pdf",
+            "pages": [
+              18,
+              21
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY06-NguyenBinhAn-2A202603606-DataIngestion",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Contract & quality gate",
+      "day06",
+      "design"
+    ],
+    "learning_unit": "D06-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Batch mới có hai version cùng được gắn hiện hành cho một tài liệu.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Contract & quality gate, đồng thời xét Chunk lineage & embedding version. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D06-Q036"
+  }
+]

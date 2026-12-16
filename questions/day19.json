@@ -1,0 +1,2059 @@
+[
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Manifest tái lập",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ giữ screenshot terminal là đủ cho mọi lần tái lập."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Manifest tái lập với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Lưu input hash, version, cấu hình và output evidence trong manifest."
+      },
+      {
+        "key": "D",
+        "text": "Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Manifest tái lập”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ giữ screenshot terminal là đủ cho mọi lần tái lập.” sai. Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Manifest tái lập",
+      "day19",
+      "critique"
+    ],
+    "learning_unit": "D19-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Báo cáo có kết quả nhưng không ghi snapshot và config để tái tạo.\n\nTrong bản review về Manifest tái lập, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D19-Q001"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.",
+    "model_answer": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted. Đối chiếu `docs/CHECKPOINTS.md` của lab Day19 và trang PDF 4, 8. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/CHECKPOINTS.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "method"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Corpus v2 chỉ thay đổi một phần nội dung đã có embedding.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Hash-based re-embedding: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D19-Q002"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Manifest tái lập",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Manifest tái lập”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.",
+    "model_answer": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng. Khi nối với Lakehouse & medallion: Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp. Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu input hash, version, cấu hình và output evidence trong manifest.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day19.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day19.pdf",
+            "pages": [
+              2,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Manifest tái lập",
+      "day19",
+      "design"
+    ],
+    "learning_unit": "D19-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Báo cáo có kết quả nhưng không ghi snapshot và config để tái tạo.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Manifest tái lập, đồng thời xét Lakehouse & medallion. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D19-Q003"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catalog chính là nơi chứa toàn bộ trọng số LLM."
+      },
+      {
+        "key": "B",
+        "text": "Object files, table format, catalog và query engine là các thành phần khác nhau."
+      },
+      {
+        "key": "C",
+        "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu ACID & catalog với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Catalog chính là nơi chứa toàn bộ trọng số LLM.” sai. Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "critique"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hai engine cần đọc cùng bảng có version và schema quản lý thống nhất.\n\nTrong bản review về ACID & catalog, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D19-Q004"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Incremental cost",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMỗi lần embed một chunk tốn 0,002 USD. Incremental cần 30 chunk, full cần 130. Tiết kiệm bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,2 USD"
+      },
+      {
+        "key": "B",
+        "text": "0,26 USD"
+      },
+      {
+        "key": "C",
+        "text": "0,06 USD"
+      },
+      {
+        "key": "D",
+        "text": "2 USD"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(130−30)×0,002=0,2 USD; cùng model và đơn vị.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Incremental cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D19-C02",
+    "task": "calculate",
+    "id": "D19-Q005"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Logical và physical delete",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vacuum không thể ảnh hưởng khả năng đọc snapshot cũ."
+      },
+      {
+        "key": "B",
+        "text": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ xóa metadata là chắc chắn không còn ghost trong retrieval."
+      },
+      {
+        "key": "D",
+        "text": "Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Logical và physical delete”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum. Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Logical và physical delete",
+      "day19",
+      "multi_compare"
+    ],
+    "learning_unit": "D19-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Chunk bị thu hồi không được xuất hiện trong query nhưng file cũ còn trên đĩa.\n\nChọn tất cả nhận định đúng về Logical và physical delete trong tình huống này.",
+    "id": "D19-Q006"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Lakehouse & medallion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có file Parquet đồng nghĩa đã có đủ transaction và catalog."
+      },
+      {
+        "key": "B",
+        "text": "Gold luôn phải chứa toàn bộ dữ liệu raw không lọc."
+      },
+      {
+        "key": "C",
+        "text": "Lakehouse cấm truy vấn bằng mọi engine khác nhau."
+      },
+      {
+        "key": "D",
+        "text": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Lakehouse & medallion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp. Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Lakehouse & medallion",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Lakehouse cấm truy vấn bằng mọi engine khác nhau.”\n\nVề Lakehouse & medallion, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q007"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ vector của nội dung đã bị thu hồi giúp retrieval chính xác hơn."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi lượt cập nhật phải tạo vector mới cho mọi chunk giống hệt."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ tên file đủ phát hiện nội dung thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Corpus v2 chỉ thay đổi một phần nội dung đã có embedding.\n\nKhi xử lý tình huống này theo Hash-based re-embedding, hướng nào phù hợp nhất?",
+    "id": "D19-Q008"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Lakehouse & medallion",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Lakehouse & medallion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp. Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.",
+    "model_answer": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp. Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục. Khi nối với Snapshots & time travel: Đọc đúng snapshot/version đã ghi trong manifest. Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đọc đúng snapshot/version đã ghi trong manifest.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day19.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day19.pdf",
+            "pages": [
+              3,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+            "file": "docs/student_guide.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Lakehouse & medallion",
+      "day19",
+      "design"
+    ],
+    "learning_unit": "D19-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội cần raw evidence, dữ liệu chuẩn hóa và bảng phục vụ tiêu thụ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Lakehouse & medallion, đồng thời xét Snapshots & time travel. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D19-Q009"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Manifest tái lập",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lưu input hash, version, cấu hình và output evidence trong manifest."
+      },
+      {
+        "key": "B",
+        "text": "Sửa expected trong test thay thế được việc đối chiếu dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Tái lập đồng nghĩa phải chạy lại toàn bộ benchmark không cần lý do."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ giữ screenshot terminal là đủ cho mọi lần tái lập."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Manifest tái lập”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Manifest tái lập",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Tái lập đồng nghĩa phải chạy lại toàn bộ benchmark không cần lý do.”\n\nVề Manifest tái lập, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q010"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai engine đọc file bất kỳ luôn thấy cùng snapshot."
+      },
+      {
+        "key": "B",
+        "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán."
+      },
+      {
+        "key": "C",
+        "text": "Object files, table format, catalog và query engine là các thành phần khác nhau."
+      },
+      {
+        "key": "D",
+        "text": "Parquet tự cung cấp mọi cơ chế transaction đa file."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "multi_compare"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Hai engine cần đọc cùng bảng có version và schema quản lý thống nhất.\n\nChọn tất cả nhận định đúng về ACID & catalog trong tình huống này.",
+    "id": "D19-Q011"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Lakehouse & medallion",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có file Parquet đồng nghĩa đã có đủ transaction và catalog."
+      },
+      {
+        "key": "B",
+        "text": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp."
+      },
+      {
+        "key": "C",
+        "text": "Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục."
+      },
+      {
+        "key": "D",
+        "text": "Lakehouse cấm truy vấn bằng mọi engine khác nhau."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Lakehouse & medallion”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách Bronze, Silver, Gold với vai trò và cổng công bố phù hợp. Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các lớp thể hiện mức tinh chế và hợp đồng, không chỉ ba tên thư mục.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Lakehouse & medallion",
+      "day19",
+      "multi_compare"
+    ],
+    "learning_unit": "D19-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Đội cần raw evidence, dữ liệu chuẩn hóa và bảng phục vụ tiêu thụ.\n\nChọn tất cả nhận định đúng về Lakehouse & medallion trong tình huống này.",
+    "id": "D19-Q012"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Snapshot storage reuse",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nSnapshot gốc dùng 10 GB file; bản sau tái dùng 8 GB cũ và thêm 3 GB mới; chưa vacuum. Tổng file duy nhất chiếm bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "10+3=13 GB; 8 GB tái dùng không tính lại.",
+    "model_answer": "13 GB. 10+3=13 GB; 8 GB tái dùng không tính lại.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 13 GB",
+          "weight": 0.45
+        },
+        {
+          "text": "10+3=13 GB; 8 GB tái dùng không tính lại.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Snapshot storage reuse",
+      "hypothetical"
+    ],
+    "learning_unit": "D19-C03",
+    "task": "calculate",
+    "id": "D19-Q013"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Snapshots & time travel",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đọc đúng snapshot/version đã ghi trong manifest."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ ghi ngày chạy là đủ nếu không lưu version dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Đọc version cũ tự thay con trỏ bảng hiện tại."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Snapshots & time travel”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đọc đúng snapshot/version đã ghi trong manifest. Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Snapshots & time travel",
+      "day19",
+      "multi_lab"
+    ],
+    "learning_unit": "D19-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Cần tái tạo dữ liệu đã dùng trong một lần đánh giá cũ.\n\nChọn tất cả nhận định đúng về Snapshots & time travel trong tình huống này.",
+    "id": "D19-Q014"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Embedding model migration",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cắt bớt chiều bất kỳ của mọi model luôn giữ đúng semantics."
+      },
+      {
+        "key": "B",
+        "text": "Version hóa không gian embedding và cutover có kiểm chứng."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Embedding model migration với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Embedding model migration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Cắt bớt chiều bất kỳ của mọi model luôn giữ đúng semantics.” sai. Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Embedding model migration",
+      "day19",
+      "critique"
+    ],
+    "learning_unit": "D19-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Đổi model hoặc dimension nhưng vẫn phải giữ truy vấn đang chạy.\n\nTrong bản review về Embedding model migration, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D19-Q015"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Incremental update phải phân biệt unchanged, changed, new và deleted."
+      },
+      {
+        "key": "B",
+        "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi lượt cập nhật phải tạo vector mới cho mọi chunk giống hệt."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Hash-based re-embedding với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mỗi lượt cập nhật phải tạo vector mới cho mọi chunk giống hệt.” sai. Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "critique"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Corpus v2 chỉ thay đổi một phần nội dung đã có embedding.\n\nTrong bản review về Hash-based re-embedding, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D19-Q016"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Embedding model migration",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cắt bớt chiều bất kỳ của mọi model luôn giữ đúng semantics."
+      },
+      {
+        "key": "B",
+        "text": "Ghi đè model_id cũ là đủ biến vector sang model mới."
+      },
+      {
+        "key": "C",
+        "text": "Version hóa không gian embedding và cutover có kiểm chứng."
+      },
+      {
+        "key": "D",
+        "text": "Một index có thể so trực tiếp mọi vector khác số chiều."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Embedding model migration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Embedding model migration",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đổi model hoặc dimension nhưng vẫn phải giữ truy vấn đang chạy.\n\nKhi xử lý tình huống này theo Embedding model migration, hướng nào phù hợp nhất?",
+    "id": "D19-Q017"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau. Đối chiếu `docs/RUBRIC.md` của lab Day19 và trang PDF 3. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/RUBRIC.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "method"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai engine cần đọc cùng bảng có version và schema quản lý thống nhất.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề ACID & catalog: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D19-Q018"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Embedding model migration",
+    "options": [
+      {
+        "key": "A",
+        "text": "Version hóa không gian embedding và cutover có kiểm chứng."
+      },
+      {
+        "key": "B",
+        "text": "Ghi đè model_id cũ là đủ biến vector sang model mới."
+      },
+      {
+        "key": "C",
+        "text": "Cắt bớt chiều bất kỳ của mọi model luôn giữ đúng semantics."
+      },
+      {
+        "key": "D",
+        "text": "Một index có thể so trực tiếp mọi vector khác số chiều."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Embedding model migration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Embedding model migration",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một index có thể so trực tiếp mọi vector khác số chiều.”\n\nVề Embedding model migration, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q019"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Snapshots & time travel",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đọc version cũ tự thay con trỏ bảng hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Đọc đúng snapshot/version đã ghi trong manifest."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ ghi ngày chạy là đủ nếu không lưu version dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Mọi snapshot phải sao chép vật lý toàn bảng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Snapshots & time travel”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đọc đúng snapshot/version đã ghi trong manifest. Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Snapshots & time travel",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ ghi ngày chạy là đủ nếu không lưu version dữ liệu.”\n\nVề Snapshots & time travel, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q020"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán."
+      },
+      {
+        "key": "B",
+        "text": "Catalog chính là nơi chứa toàn bộ trọng số LLM."
+      },
+      {
+        "key": "C",
+        "text": "Hai engine đọc file bất kỳ luôn thấy cùng snapshot."
+      },
+      {
+        "key": "D",
+        "text": "Parquet tự cung cấp mọi cơ chế transaction đa file."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Hai engine đọc file bất kỳ luôn thấy cùng snapshot.”\n\nVề ACID & catalog, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q021"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Incremental re-embed",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCorpus mới có 100 chunk không đổi, 20 chunk đổi và 10 chunk mới; cùng model. Bao nhiêu chunk cần embed mới?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "100 chunk"
+      },
+      {
+        "key": "B",
+        "text": "130 chunk"
+      },
+      {
+        "key": "C",
+        "text": "20 changed+10 new=30; 100 unchanged tái dùng vector."
+      },
+      {
+        "key": "D",
+        "text": "30 chunk"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "20 changed+10 new=30; 100 unchanged tái dùng vector.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Incremental re-embed",
+      "hypothetical"
+    ],
+    "learning_unit": "D19-C01",
+    "task": "calculate",
+    "id": "D19-Q022"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai engine đọc file bất kỳ luôn thấy cùng snapshot."
+      },
+      {
+        "key": "B",
+        "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán."
+      },
+      {
+        "key": "C",
+        "text": "Catalog chính là nơi chứa toàn bộ trọng số LLM."
+      },
+      {
+        "key": "D",
+        "text": "Parquet tự cung cấp mọi cơ chế transaction đa file."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      }
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai engine cần đọc cùng bảng có version và schema quản lý thống nhất.\n\nKhi xử lý tình huống này theo ACID & catalog, hướng nào phù hợp nhất?",
+    "id": "D19-Q023"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ vector của nội dung đã bị thu hồi giúp retrieval chính xác hơn."
+      },
+      {
+        "key": "B",
+        "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "Incremental update phải phân biệt unchanged, changed, new và deleted."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ tên file đủ phát hiện nội dung thay đổi."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "multi_lab"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Corpus v2 chỉ thay đổi một phần nội dung đã có embedding.\n\nChọn tất cả nhận định đúng về Hash-based re-embedding trong tình huống này.",
+    "id": "D19-Q024"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Snapshots & time travel",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đọc đúng snapshot/version đã ghi trong manifest."
+      },
+      {
+        "key": "B",
+        "text": "Đọc version cũ tự thay con trỏ bảng hiện tại."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ ghi ngày chạy là đủ nếu không lưu version dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Mọi snapshot phải sao chép vật lý toàn bảng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Snapshots & time travel”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đọc đúng snapshot/version đã ghi trong manifest. Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Snapshots & time travel",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Cần tái tạo dữ liệu đã dùng trong một lần đánh giá cũ.\n\nKhi xử lý tình huống này theo Snapshots & time travel, hướng nào phù hợp nhất?",
+    "id": "D19-Q025"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Snapshots & time travel",
+    "options": [
+      {
+        "key": "A",
+        "text": "Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Đọc đúng snapshot/version đã ghi trong manifest."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Snapshots & time travel với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Mọi snapshot phải sao chép vật lý toàn bảng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Snapshots & time travel”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi snapshot phải sao chép vật lý toàn bảng.” sai. Đọc đúng snapshot/version đã ghi trong manifest. Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Snapshot tham chiếu metadata/file; không nhất thiết copy toàn bộ dữ liệu.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Snapshots & time travel",
+      "day19",
+      "critique"
+    ],
+    "learning_unit": "D19-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Cần tái tạo dữ liệu đã dùng trong một lần đánh giá cũ.\n\nTrong bản review về Snapshots & time travel, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D19-Q026"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Manifest tái lập",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sửa expected trong test thay thế được việc đối chiếu dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Lưu input hash, version, cấu hình và output evidence trong manifest."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ giữ screenshot terminal là đủ cho mọi lần tái lập."
+      },
+      {
+        "key": "D",
+        "text": "Tái lập đồng nghĩa phải chạy lại toàn bộ benchmark không cần lý do."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Manifest tái lập”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Manifest tái lập",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Báo cáo có kết quả nhưng không ghi snapshot và config để tái tạo.\n\nKhi xử lý tình huống này theo Manifest tái lập, hướng nào phù hợp nhất?",
+    "id": "D19-Q027"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi lượt cập nhật phải tạo vector mới cho mọi chunk giống hệt."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ tên file đủ phát hiện nội dung thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "Giữ vector của nội dung đã bị thu hồi giúp retrieval chính xác hơn."
+      },
+      {
+        "key": "D",
+        "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Incremental update phải phân biệt unchanged, changed, new và deleted.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Giữ vector của nội dung đã bị thu hồi giúp retrieval chính xác hơn.”\n\nVề Hash-based re-embedding, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q028"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Embedding model migration",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Embedding model migration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.",
+    "model_answer": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên. Khi nối với Manifest tái lập: Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Version hóa không gian embedding và cutover có kiểm chứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Lưu input hash, version, cấu hình và output evidence trong manifest.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day19.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day19.pdf",
+            "pages": [
+              7,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Embedding model migration",
+      "day19",
+      "design"
+    ],
+    "learning_unit": "D19-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đổi model hoặc dimension nhưng vẫn phải giữ truy vấn đang chạy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Embedding model migration, đồng thời xét Manifest tái lập. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D19-Q029"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "ACID & catalog",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ACID & catalog”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau.",
+    "model_answer": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán. Object files, table format, catalog và query engine là các thành phần khác nhau. Khi nối với Logical và physical delete: Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum. Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng table format và catalog để quản lý trạng thái/metadata nhất quán.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/RUBRIC.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day19.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day19.pdf",
+            "pages": [
+              2,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+            "file": "docs/student_guide.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "ACID & catalog",
+      "day19",
+      "design"
+    ],
+    "learning_unit": "D19-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai engine cần đọc cùng bảng có version và schema quản lý thống nhất.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo ACID & catalog, đồng thời xét Logical và physical delete. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D19-Q030"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Manifest tái lập",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Manifest tái lập”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng.",
+    "model_answer": "Lưu input hash, version, cấu hình và output evidence trong manifest. Reproducibility cần biết dữ liệu lẫn logic và tham số đã dùng. Đối chiếu `README.md` của lab Day19 và trang PDF 7, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu input hash, version, cấu hình và output evidence trong manifest.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Manifest tái lập",
+      "day19",
+      "method"
+    ],
+    "learning_unit": "D19-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Báo cáo có kết quả nhưng không ghi snapshot và config để tái tạo.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Manifest tái lập: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D19-Q031"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Embedding model migration",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Embedding model migration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên.",
+    "model_answer": "Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên. Đối chiếu `docs/CHECKPOINTS.md` của lab Day19 và trang PDF 4, 8. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Version hóa không gian embedding và cutover có kiểm chứng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/CHECKPOINTS.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      }
+    },
+    "tags": [
+      "Embedding model migration",
+      "day19",
+      "method"
+    ],
+    "learning_unit": "D19-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đổi model hoặc dimension nhưng vẫn phải giữ truy vấn đang chạy.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Embedding model migration: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D19-Q032"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Logical và physical delete",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ xóa metadata là chắc chắn không còn ghost trong retrieval."
+      },
+      {
+        "key": "B",
+        "text": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum."
+      },
+      {
+        "key": "C",
+        "text": "Logical delete lập tức xóa mọi backup và vector phụ trợ."
+      },
+      {
+        "key": "D",
+        "text": "Vacuum không thể ảnh hưởng khả năng đọc snapshot cũ."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Logical và physical delete”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum. Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Logical và physical delete",
+      "day19",
+      "case_lab"
+    ],
+    "learning_unit": "D19-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chunk bị thu hồi không được xuất hiện trong query nhưng file cũ còn trên đĩa.\n\nKhi xử lý tình huống này theo Logical và physical delete, hướng nào phù hợp nhất?",
+    "id": "D19-Q033"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Logical và physical delete",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vacuum không thể ảnh hưởng khả năng đọc snapshot cũ."
+      },
+      {
+        "key": "B",
+        "text": "Logical delete lập tức xóa mọi backup và vector phụ trợ."
+      },
+      {
+        "key": "C",
+        "text": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ xóa metadata là chắc chắn không còn ghost trong retrieval."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Logical và physical delete”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt loại khỏi snapshot đọc với xóa vật lý theo retention và vacuum. Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Time travel và yêu cầu xóa vật lý có trade-off cần theo dõi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          2,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/student_guide.md"
+      }
+    },
+    "tags": [
+      "Logical và physical delete",
+      "day19",
+      "define"
+    ],
+    "learning_unit": "D19-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ xóa metadata là chắc chắn không còn ghost trong retrieval.”\n\nVề Logical và physical delete, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D19-Q034"
+  },
+  {
+    "day": 19,
+    "phase": "GD2-T2",
+    "topic": "Hash-based re-embedding",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Hash-based re-embedding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted.",
+    "model_answer": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi. Incremental update phải phân biệt unchanged, changed, new và deleted. Khi nối với Embedding model migration: Version hóa không gian embedding và cutover có kiểm chứng. Vector khác model/dimension không được trộn vào cùng phép so mặc nhiên. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng hash nội dung và model version để chỉ embed lại phần thay đổi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Version hóa không gian embedding và cutover có kiểm chứng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day19.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day19.pdf",
+        "pages": [
+          4,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+        "file": "docs/CHECKPOINTS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day19.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day19.pdf",
+            "pages": [
+              4,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY19-NguyenBinhAn-2A202603606-Lakehouse-AI-Data",
+            "file": "docs/CHECKPOINTS.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Hash-based re-embedding",
+      "day19",
+      "design"
+    ],
+    "learning_unit": "D19-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Corpus v2 chỉ thay đổi một phần nội dung đã có embedding.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Hash-based re-embedding, đồng thời xét Embedding model migration. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D19-Q035"
+  }
+]

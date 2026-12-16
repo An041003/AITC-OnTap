@@ -1,0 +1,2008 @@
+[
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Benchmark & deterministic replay",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & deterministic replay”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả. Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.",
+    "model_answer": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả. Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy. Khi nối với Release artifact & kiểm chứng: Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "CHANGELOG.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              13,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Benchmark & deterministic replay",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "FPS được báo nhưng không có seed, thời lượng hoặc thông tin môi trường.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Benchmark & deterministic replay, đồng thời xét Release artifact & kiểm chứng. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q001"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "AI SDLC & contract",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một lời mô tả của AI là bằng chứng đã chơi và đo game."
+      },
+      {
+        "key": "B",
+        "text": "Có code được sinh ra thì mọi acceptance test mặc nhiên pass."
+      },
+      {
+        "key": "C",
+        "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế."
+      },
+      {
+        "key": "D",
+        "text": "Sửa contract sau mỗi lỗi để mọi behavior đều hợp lệ."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI SDLC & contract”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI SDLC & contract",
+      "day12",
+      "case_scenario"
+    ],
+    "learning_unit": "D12-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "AI sinh gameplay code nhưng behavior không khớp game contract.\n\nKhi xử lý tình huống này theo AI SDLC & contract, hướng nào phù hợp nhất?",
+    "id": "D12-Q002"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Environment & secrets",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi tên biến API key làm key hết nhạy cảm."
+      },
+      {
+        "key": "B",
+        "text": "Commit key rồi xóa ở commit sau là đã thu hồi key."
+      },
+      {
+        "key": "C",
+        "text": "Mọi biến môi trường đều nên in ra khi startup."
+      },
+      {
+        "key": "D",
+        "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Environment & secrets”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Environment & secrets",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi biến môi trường đều nên in ra khi startup.”\n\nVề Environment & secrets, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q003"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "AI SDLC & contract",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI SDLC & contract”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "model_answer": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế.",
+          "weight": 0.45
+        },
+        {
+          "text": "AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI SDLC & contract",
+      "day12",
+      "explain"
+    ],
+    "learning_unit": "D12-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc AI SDLC & contract bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Sửa contract sau mỗi lỗi để mọi behavior đều hợp lệ.” là một hiểu lầm.",
+    "id": "D12-Q004"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng latest cho tất cả package là cách tái lập chính xác nhất."
+      },
+      {
+        "key": "B",
+        "text": "Container tự sửa được mọi bug logic của app."
+      },
+      {
+        "key": "C",
+        "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy."
+      },
+      {
+        "key": "D",
+        "text": "Copy cả thư mục home vào image là yêu cầu bắt buộc."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Copy cả thư mục home vào image là yêu cầu bắt buộc.”\n\nVề Container reproducibility, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q005"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Release artifact & kiểm chứng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành."
+      },
+      {
+        "key": "B",
+        "text": "Không cần kiểm assets vì chúng luôn có trong cache máy tác giả."
+      },
+      {
+        "key": "C",
+        "text": "Git push đồng nghĩa đã hoàn thành mọi kênh nộp bài."
+      },
+      {
+        "key": "D",
+        "text": "Evidence cũ không chứng minh behavior của bản code mới."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Release artifact & kiểm chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Release artifact & kiểm chứng",
+      "day12",
+      "multi_compare"
+    ],
+    "learning_unit": "D12-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Bản build được sửa nhưng video và báo cáo vẫn từ phiên bản trước.\n\nChọn tất cả nhận định đúng về Release artifact & kiểm chứng trong tình huống này.",
+    "id": "D12-Q006"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "AI SDLC & contract",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI SDLC & contract”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "model_answer": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi. Khi nối với Benchmark & deterministic replay: Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả. Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế.",
+          "weight": 0.35
+        },
+        {
+          "text": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              3,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "CHANGELOG.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "AI SDLC & contract",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "AI sinh gameplay code nhưng behavior không khớp game contract.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo AI SDLC & contract, đồng thời xét Benchmark & deterministic replay. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q007"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Deploy khác localhost",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đẩy source lên GitHub tự động đồng nghĩa đã deploy ứng dụng."
+      },
+      {
+        "key": "B",
+        "text": "Hard-code đường dẫn máy cá nhân để deploy nhất quán."
+      },
+      {
+        "key": "C",
+        "text": "Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được."
+      },
+      {
+        "key": "D",
+        "text": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Deploy khác localhost”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Deploy khác localhost",
+      "day12",
+      "multi_lab"
+    ],
+    "learning_unit": "D12-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Ứng dụng chạy trên máy tác giả nhưng người khác không truy cập được.\n\nChọn tất cả nhận định đúng về Deploy khác localhost trong tình huống này.",
+    "id": "D12-Q008"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Image size reduction",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nImage giảm từ 800 MB xuống 500 MB. Tỷ lệ giảm kích thước là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "60%"
+      },
+      {
+        "key": "B",
+        "text": "300%"
+      },
+      {
+        "key": "C",
+        "text": "62,5%"
+      },
+      {
+        "key": "D",
+        "text": "37,5%"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(800−500)/800=37,5%.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Image size reduction",
+      "hypothetical"
+    ],
+    "learning_unit": "D12-C03",
+    "task": "calculate",
+    "id": "D12-Q009"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình. Đối chiếu `README.md` của lab Day12 và trang PDF 3, 4. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "method"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai máy cài dependency khác phiên bản cho kết quả chạy khác nhau.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Container reproducibility: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D12-Q010"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy."
+      },
+      {
+        "key": "B",
+        "text": "Container tự sửa được mọi bug logic của app."
+      },
+      {
+        "key": "C",
+        "text": "Copy cả thư mục home vào image là yêu cầu bắt buộc."
+      },
+      {
+        "key": "D",
+        "text": "Dùng latest cho tất cả package là cách tái lập chính xác nhất."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "case_scenario"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hai máy cài dependency khác phiên bản cho kết quả chạy khác nhau.\n\nKhi xử lý tình huống này theo Container reproducibility, hướng nào phù hợp nhất?",
+    "id": "D12-Q011"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy.",
+          "weight": 0.45
+        },
+        {
+          "text": "Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "explain"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Container reproducibility bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Container tự sửa được mọi bug logic của app.” là một hiểu lầm.",
+    "id": "D12-Q012"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Benchmark & deterministic replay",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả."
+      },
+      {
+        "key": "B",
+        "text": "Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy."
+      },
+      {
+        "key": "C",
+        "text": "Đổi seed và máy mà không ghi chú vẫn là cùng thí nghiệm."
+      },
+      {
+        "key": "D",
+        "text": "Mock số benchmark vào báo cáo để thay lượt chạy thiếu."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & deterministic replay”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả. Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "CHANGELOG.md"
+      }
+    },
+    "tags": [
+      "Benchmark & deterministic replay",
+      "day12",
+      "multi_lab"
+    ],
+    "learning_unit": "D12-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "FPS được báo nhưng không có seed, thời lượng hoặc thông tin môi trường.\n\nChọn tất cả nhận định đúng về Benchmark & deterministic replay trong tình huống này.",
+    "id": "D12-Q013"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Release artifact & kiểm chứng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Release artifact & kiểm chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.",
+    "model_answer": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới. Khi nối với Deploy khác localhost: Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              1,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Release artifact & kiểm chứng",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bản build được sửa nhưng video và báo cáo vẫn từ phiên bản trước.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Release artifact & kiểm chứng, đồng thời xét Deploy khác localhost. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q014"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Release artifact & kiểm chứng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Release artifact & kiểm chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.",
+    "model_answer": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành.",
+          "weight": 0.45
+        },
+        {
+          "text": "Evidence cũ không chứng minh behavior của bản code mới.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Release artifact & kiểm chứng",
+      "day12",
+      "explain"
+    ],
+    "learning_unit": "D12-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Release artifact & kiểm chứng bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Git push đồng nghĩa đã hoàn thành mọi kênh nộp bài.” là một hiểu lầm.",
+    "id": "D12-Q015"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Release artifact & kiểm chứng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành."
+      },
+      {
+        "key": "B",
+        "text": "File demo tồn tại nghĩa là đã xác nhận mọi chức năng hiện tại."
+      },
+      {
+        "key": "C",
+        "text": "Không cần kiểm assets vì chúng luôn có trong cache máy tác giả."
+      },
+      {
+        "key": "D",
+        "text": "Git push đồng nghĩa đã hoàn thành mọi kênh nộp bài."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Release artifact & kiểm chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Release artifact & kiểm chứng",
+      "day12",
+      "case_scenario"
+    ],
+    "learning_unit": "D12-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Bản build được sửa nhưng video và báo cáo vẫn từ phiên bản trước.\n\nKhi xử lý tình huống này theo Release artifact & kiểm chứng, hướng nào phù hợp nhất?",
+    "id": "D12-Q016"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Benchmark & deterministic replay",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi seed và máy mà không ghi chú vẫn là cùng thí nghiệm."
+      },
+      {
+        "key": "B",
+        "text": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả."
+      },
+      {
+        "key": "C",
+        "text": "Mock số benchmark vào báo cáo để thay lượt chạy thiếu."
+      },
+      {
+        "key": "D",
+        "text": "Một frame nhanh nhất đại diện được độ ổn định của game."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & deterministic replay”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Lưu cấu hình đo và dùng seed/replay để đối chiếu kết quả. Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Benchmark cần điều kiện đủ rõ để phân biệt thay đổi code với dao động chạy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "CHANGELOG.md"
+      }
+    },
+    "tags": [
+      "Benchmark & deterministic replay",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi seed và máy mà không ghi chú vẫn là cùng thí nghiệm.”\n\nVề Benchmark & deterministic replay, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q017"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Environment & secrets",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Environment & secrets”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.",
+    "model_answer": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Secret không được trở thành nội dung image, repository hoặc log.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Environment & secrets",
+      "day12",
+      "explain"
+    ],
+    "learning_unit": "D12-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Environment & secrets bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Commit key rồi xóa ở commit sau là đã thu hồi key.” là một hiểu lầm.",
+    "id": "D12-Q018"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Environment & secrets",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi tên biến API key làm key hết nhạy cảm."
+      },
+      {
+        "key": "B",
+        "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Environment & secrets với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Secret không được trở thành nội dung image, repository hoặc log."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Environment & secrets”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Đổi tên biến API key làm key hết nhạy cảm.” sai. Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Secret không được trở thành nội dung image, repository hoặc log.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Environment & secrets",
+      "day12",
+      "critique"
+    ],
+    "learning_unit": "D12-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Đội muốn đặt API key thật vào source để container dễ chạy.\n\nTrong bản review về Environment & secrets, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D12-Q019"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Copy cả thư mục home vào image là yêu cầu bắt buộc."
+      },
+      {
+        "key": "B",
+        "text": "Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình."
+      },
+      {
+        "key": "C",
+        "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy."
+      },
+      {
+        "key": "D",
+        "text": "Container tự sửa được mọi bug logic của app."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "multi_compare"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Hai máy cài dependency khác phiên bản cho kết quả chạy khác nhau.\n\nChọn tất cả nhận định đúng về Container reproducibility trong tình huống này.",
+    "id": "D12-Q020"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Health & readiness",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Health & readiness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic. Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.",
+    "model_answer": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic. Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic.",
+          "weight": 0.45
+        },
+        {
+          "text": "Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Health & readiness",
+      "day12",
+      "explain"
+    ],
+    "learning_unit": "D12-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Health & readiness bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Dùng lỗi upstream làm liveness failure để restart vô hạn.” là một hiểu lầm.",
+    "id": "D12-Q021"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Latency from FPS",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nGame ổn định ở 50 frame/s. Thời gian trung bình mỗi frame xấp xỉ bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1.000/50 = 20 ms/frame; trung bình không thay p95.",
+    "model_answer": "20 ms. 1.000/50 = 20 ms/frame; trung bình không thay p95.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 20 ms",
+          "weight": 0.45
+        },
+        {
+          "text": "1.000/50 = 20 ms/frame; trung bình không thay p95.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "docs/notes/phase4-spec.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Latency from FPS",
+      "hypothetical"
+    ],
+    "learning_unit": "D12-C01",
+    "task": "calculate",
+    "id": "D12-Q022"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Environment & secrets",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Environment & secrets”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.",
+    "model_answer": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log. Đối chiếu `README.md` của lab Day12 và trang PDF 4, 5. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Environment & secrets",
+      "day12",
+      "method"
+    ],
+    "learning_unit": "D12-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội muốn đặt API key thật vào source để container dễ chạy.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Environment & secrets: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D12-Q023"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Environment & secrets",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Environment & secrets”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log.",
+    "model_answer": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log. Khi nối với Health & readiness: Phân biệt process sống với trạng thái sẵn sàng nhận traffic. Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              8,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Environment & secrets",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội muốn đặt API key thật vào source để container dễ chạy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Environment & secrets, đồng thời xét Health & readiness. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q024"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "AI SDLC & contract",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một lời mô tả của AI là bằng chứng đã chơi và đo game."
+      },
+      {
+        "key": "B",
+        "text": "Sửa contract sau mỗi lỗi để mọi behavior đều hợp lệ."
+      },
+      {
+        "key": "C",
+        "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế."
+      },
+      {
+        "key": "D",
+        "text": "Có code được sinh ra thì mọi acceptance test mặc nhiên pass."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI SDLC & contract”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI SDLC & contract",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một lời mô tả của AI là bằng chứng đã chơi và đo game.”\n\nVề AI SDLC & contract, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q025"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Deploy khác localhost",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Deploy khác localhost”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.",
+    "model_answer": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được. Khi nối với Environment & secrets: Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp. Secret không được trở thành nội dung image, repository hoặc log. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách cấu hình khỏi code và cấp secret qua cơ chế runtime phù hợp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Deploy khác localhost",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Ứng dụng chạy trên máy tác giả nhưng người khác không truy cập được.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Deploy khác localhost, đồng thời xét Environment & secrets. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q026"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "AI SDLC & contract",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một lời mô tả của AI là bằng chứng đã chơi và đo game."
+      },
+      {
+        "key": "B",
+        "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế."
+      },
+      {
+        "key": "C",
+        "text": "AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Sửa contract sau mỗi lỗi để mọi behavior đều hợp lệ."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI SDLC & contract”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI SDLC & contract",
+      "day12",
+      "multi_compare"
+    ],
+    "learning_unit": "D12-U05",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "AI sinh gameplay code nhưng behavior không khớp game contract.\n\nChọn tất cả nhận định đúng về AI SDLC & contract trong tình huống này.",
+    "id": "D12-Q027"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Container reproducibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Container reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình.",
+    "model_answer": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy. Image tái lập giúp giảm sai khác môi trường nhưng vẫn cần kiểm cấu hình. Khi nối với AI SDLC & contract: Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế. AI hỗ trợ viết code không thay bước review, kiểm chứng và kiểm soát thay đổi. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim phiên bản và đóng gói các dependency cần thiết cùng hướng dẫn chạy.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đối chiếu yêu cầu, contract, test và evidence của bản build thực tế.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day12.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day12.pdf",
+            "pages": [
+              3,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Container reproducibility",
+      "day12",
+      "design"
+    ],
+    "learning_unit": "D12-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai máy cài dependency khác phiên bản cho kết quả chạy khác nhau.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Container reproducibility, đồng thời xét AI SDLC & contract. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D12-Q028"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Deploy khác localhost",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Deploy khác localhost”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.",
+    "model_answer": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được. Đối chiếu `README.md` của lab Day12 và trang PDF 1, 3. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Deploy khác localhost",
+      "day12",
+      "method"
+    ],
+    "learning_unit": "D12-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Ứng dụng chạy trên máy tác giả nhưng người khác không truy cập được.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Deploy khác localhost: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D12-Q029"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Deploy khác localhost",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ gửi screenshot là đủ thay package chạy được."
+      },
+      {
+        "key": "B",
+        "text": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành."
+      },
+      {
+        "key": "C",
+        "text": "Hard-code đường dẫn máy cá nhân để deploy nhất quán."
+      },
+      {
+        "key": "D",
+        "text": "Đẩy source lên GitHub tự động đồng nghĩa đã deploy ứng dụng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Deploy khác localhost”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đóng gói dependency, cấu hình runtime, endpoint và cách vận hành. Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Khả năng chạy cục bộ chưa chứng minh môi trường production tái lập được.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Deploy khác localhost",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đẩy source lên GitHub tự động đồng nghĩa đã deploy ứng dụng.”\n\nVề Deploy khác localhost, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q030"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Health & readiness",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần health endpoint nếu ứng dụng có trang chủ."
+      },
+      {
+        "key": "B",
+        "text": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic."
+      },
+      {
+        "key": "C",
+        "text": "Bất kỳ response 200 nào cũng chứng minh output đúng nghiệp vụ."
+      },
+      {
+        "key": "D",
+        "text": "Dùng lỗi upstream làm liveness failure để restart vô hạn."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Health & readiness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic. Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Health & readiness",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần health endpoint nếu ứng dụng có trang chủ.”\n\nVề Health & readiness, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q031"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Health & readiness",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bất kỳ response 200 nào cũng chứng minh output đúng nghiệp vụ."
+      },
+      {
+        "key": "B",
+        "text": "Không cần health endpoint nếu ứng dụng có trang chủ."
+      },
+      {
+        "key": "C",
+        "text": "Dùng lỗi upstream làm liveness failure để restart vô hạn."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Health & readiness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt process sống với trạng thái sẵn sàng nhận traffic. Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Readiness cần phản ánh khả năng phục vụ, không chỉ HTTP process tồn tại.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Health & readiness",
+      "day12",
+      "case_scenario"
+    ],
+    "learning_unit": "D12-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Process đang chạy nhưng model chưa tải xong để nhận request.\n\nKhi xử lý tình huống này theo Health & readiness, hướng nào phù hợp nhất?",
+    "id": "D12-Q032"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Release artifact & kiểm chứng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần kiểm assets vì chúng luôn có trong cache máy tác giả."
+      },
+      {
+        "key": "B",
+        "text": "File demo tồn tại nghĩa là đã xác nhận mọi chức năng hiện tại."
+      },
+      {
+        "key": "C",
+        "text": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành."
+      },
+      {
+        "key": "D",
+        "text": "Git push đồng nghĩa đã hoàn thành mọi kênh nộp bài."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Release artifact & kiểm chứng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn source, build, test và bằng chứng với đúng revision đã phát hành. Evidence cũ không chứng minh behavior của bản code mới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Evidence cũ không chứng minh behavior của bản code mới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Release artifact & kiểm chứng",
+      "day12",
+      "define"
+    ],
+    "learning_unit": "D12-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần kiểm assets vì chúng luôn có trong cache máy tác giả.”\n\nVề Release artifact & kiểm chứng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D12-Q033"
+  },
+  {
+    "day": 12,
+    "phase": "GD1",
+    "topic": "Benchmark duration",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHeadless replay chạy 1.800 tick ở 60 tick/s. Nó mô phỏng bao nhiêu giây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "60 giây"
+      },
+      {
+        "key": "B",
+        "text": "108 giây"
+      },
+      {
+        "key": "C",
+        "text": "30 giây"
+      },
+      {
+        "key": "D",
+        "text": "1.800 giây"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1.800/60=30 giây; đây là simulated duration.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day12.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day12.pdf",
+        "pages": [
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY12-NguyenBinhAn-2A202603606-AI-SDLC-Dao-Den-Long",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Benchmark duration",
+      "hypothetical"
+    ],
+    "learning_unit": "D12-C02",
+    "task": "calculate",
+    "id": "D12-Q034"
+  }
+]

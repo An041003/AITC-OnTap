@@ -1,0 +1,2095 @@
+[
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Integrity & slice regression",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Integrity & slice regression với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Tăng điểm nhóm dễ đủ cho phép bỏ qua lỗi chuyển tiền."
+      },
+      {
+        "key": "C",
+        "text": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric."
+      },
+      {
+        "key": "D",
+        "text": "Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Integrity & slice regression”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tăng điểm nhóm dễ đủ cho phép bỏ qua lỗi chuyển tiền.” sai. Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Integrity & slice regression",
+      "day09",
+      "critique"
+    ],
+    "learning_unit": "D09-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Điểm tổng tăng nhưng money_movement và adversarial giảm rõ.\n\nTrong bản review về Integrity & slice regression, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D09-Q001"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": [
+      {
+        "key": "A",
+        "text": "Judge mạnh hơn agent thì không cần nhãn người."
+      },
+      {
+        "key": "B",
+        "text": "Bất đồng phải được xóa khỏi tập đánh giá."
+      },
+      {
+        "key": "C",
+        "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng."
+      },
+      {
+        "key": "D",
+        "text": "Judge và agent dùng cùng prompt nên độ đồng ý đủ chứng minh đúng."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Bất đồng phải được xóa khỏi tập đánh giá.”\n\nVề Judge-the-judge, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q002"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Trajectory assertions",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Trajectory assertions”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.",
+    "model_answer": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy. Đối chiếu `README.md` của lab Day09 và trang PDF 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Trajectory assertions",
+      "day09",
+      "method"
+    ],
+    "learning_unit": "D09-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Final answer đúng nhưng trace cho thấy refund đã bỏ qua approval.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Trajectory assertions: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D09-Q003"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Paired delta",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nChênh candidate−baseline theo ba case là 0,2; −0,1; 0,2. Delta trung bình bằng bao nhiêu?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,3"
+      },
+      {
+        "key": "B",
+        "text": "0,1"
+      },
+      {
+        "key": "C",
+        "text": "(0,2−0,1+0,2)/3=0,1; giữ cả ca âm."
+      },
+      {
+        "key": "D",
+        "text": "0,2"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(0,2−0,1+0,2)/3=0,1; giữ cả ca âm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Paired delta",
+      "hypothetical"
+    ],
+    "learning_unit": "D09-C02",
+    "task": "calculate",
+    "id": "D09-Q004"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Supervisor-worker & shared state",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Supervisor-worker & shared state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.",
+    "model_answer": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng. Đối chiếu `src/README.md` của lab Day09 và trang PDF 4, 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab src/README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "src/README.md"
+      }
+    },
+    "tags": [
+      "Supervisor-worker & shared state",
+      "day09",
+      "method"
+    ],
+    "learning_unit": "D09-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai worker sửa cùng trường kết quả mà không có quy tắc hợp nhất.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Supervisor-worker & shared state: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D09-Q005"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Integrity & slice regression",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho evaluator đọc expected làm input để tăng accuracy."
+      },
+      {
+        "key": "B",
+        "text": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric."
+      },
+      {
+        "key": "C",
+        "text": "Sửa trace sau chạy rồi báo đó là evidence nguyên gốc."
+      },
+      {
+        "key": "D",
+        "text": "Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Integrity & slice regression”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Integrity & slice regression",
+      "day09",
+      "multi_lab"
+    ],
+    "learning_unit": "D09-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Điểm tổng tăng nhưng money_movement và adversarial giảm rõ.\n\nChọn tất cả nhận định đúng về Integrity & slice regression trong tình huống này.",
+    "id": "D09-Q006"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Failure taxonomy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân loại failure mode từ trace để thiết kế case và metric riêng."
+      },
+      {
+        "key": "B",
+        "text": "Xóa các ca tiền tệ nguy hiểm để tăng pass rate chung."
+      },
+      {
+        "key": "C",
+        "text": "Gắn nhãn failure theo tên model thay vì hành vi quan sát được."
+      },
+      {
+        "key": "D",
+        "text": "Một điểm trung bình đủ thay mọi phân tích nguyên nhân."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure taxonomy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure taxonomy",
+      "day09",
+      "case_scenario"
+    ],
+    "learning_unit": "D09-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Một bản agent sai ở nhiều cách nhưng báo cáo chỉ ghi fail chung chung.\n\nKhi xử lý tình huống này theo Failure taxonomy, hướng nào phù hợp nhất?",
+    "id": "D09-Q007"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng."
+      },
+      {
+        "key": "B",
+        "text": "Bất đồng phải được xóa khỏi tập đánh giá."
+      },
+      {
+        "key": "C",
+        "text": "Judge và agent dùng cùng prompt nên độ đồng ý đủ chứng minh đúng."
+      },
+      {
+        "key": "D",
+        "text": "Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "multi_lab"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "LLM judge có thể đồng ý với output sai của agent.\n\nChọn tất cả nhận định đúng về Judge-the-judge trong tình huống này.",
+    "id": "D09-Q008"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Trajectory assertions",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Trajectory assertions”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.",
+    "model_answer": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy. Khi nối với Paired bootstrap & CI gate: So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect.",
+          "weight": 0.35
+        },
+        {
+          "text": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day09.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day09.pdf",
+            "pages": [
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Trajectory assertions",
+      "day09",
+      "design"
+    ],
+    "learning_unit": "D09-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Final answer đúng nhưng trace cho thấy refund đã bỏ qua approval.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Trajectory assertions, đồng thời xét Paired bootstrap & CI gate. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D09-Q009"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Rogan–Gladen",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nObserved positive 0,7; sensitivity 0,9, specificity 0,8. Tỷ lệ hiệu chỉnh xấp xỉ bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(0,7+0,8−1)/(0,9+0,8−1)=0,5/0,7≈0,7143.",
+    "model_answer": "0,7143. (0,7+0,8−1)/(0,9+0,8−1)=0,5/0,7≈0,7143.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,7143",
+          "weight": 0.45
+        },
+        {
+          "text": "(0,7+0,8−1)/(0,9+0,8−1)=0,5/0,7≈0,7143.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Rogan–Gladen",
+      "hypothetical"
+    ],
+    "learning_unit": "D09-C04",
+    "task": "calculate",
+    "id": "D09-Q010"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Failure taxonomy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân loại failure mode từ trace để thiết kế case và metric riêng."
+      },
+      {
+        "key": "B",
+        "text": "Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng."
+      },
+      {
+        "key": "C",
+        "text": "Gắn nhãn failure theo tên model thay vì hành vi quan sát được."
+      },
+      {
+        "key": "D",
+        "text": "Xóa các ca tiền tệ nguy hiểm để tăng pass rate chung."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure taxonomy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure taxonomy",
+      "day09",
+      "multi_compare"
+    ],
+    "learning_unit": "D09-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Một bản agent sai ở nhiều cách nhưng báo cáo chỉ ghi fail chung chung.\n\nChọn tất cả nhận định đúng về Failure taxonomy trong tình huống này.",
+    "id": "D09-Q011"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "model_answer": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "explain"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Judge-the-judge bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Judge và agent dùng cùng prompt nên độ đồng ý đủ chứng minh đúng.” là một hiểu lầm.",
+    "id": "D09-Q012"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Paired bootstrap & CI gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Paired bootstrap & CI gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.",
+    "model_answer": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo. Khi nối với Integrity & slice regression: Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day09.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day09.pdf",
+            "pages": [
+              14,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Paired bootstrap & CI gate",
+      "day09",
+      "design"
+    ],
+    "learning_unit": "D09-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Candidate tăng trung bình nhẹ nhưng khoảng tin cậy còn chạm vùng không chắc.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Paired bootstrap & CI gate, đồng thời xét Integrity & slice regression. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D09-Q013"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "MCP và A2A",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu MCP và A2A với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent."
+      },
+      {
+        "key": "C",
+        "text": "Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc."
+      },
+      {
+        "key": "D",
+        "text": "MCP chính là thuật toán chọn model tối ưu."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MCP và A2A”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “MCP chính là thuật toán chọn model tối ưu.” sai. MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "MCP và A2A",
+      "day09",
+      "critique"
+    ],
+    "learning_unit": "D09-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent vừa cần gọi dịch vụ dữ liệu vừa cần giao task cho agent chuyên biệt.\n\nTrong bản review về MCP và A2A, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D09-Q014"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Supervisor-worker & shared state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách thành nhiều prompt tự bảo đảm không xung đột state."
+      },
+      {
+        "key": "B",
+        "text": "Supervisor không cần biết worker thất bại hay timeout."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi worker ghi đè mọi trường để luôn có dữ liệu mới."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Supervisor-worker & shared state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "src/README.md"
+      }
+    },
+    "tags": [
+      "Supervisor-worker & shared state",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Supervisor không cần biết worker thất bại hay timeout.”\n\nVề Supervisor-worker & shared state, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q015"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge precision",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nJudge gắn positive 50 case; 40 đúng positive theo gold. Precision của judge bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "40%"
+      },
+      {
+        "key": "B",
+        "text": "50%"
+      },
+      {
+        "key": "C",
+        "text": "80%"
+      },
+      {
+        "key": "D",
+        "text": "20%"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "TP/(TP+FP)=40/50; chưa đủ suy recall nếu thiếu số actual positive.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Judge precision",
+      "hypothetical"
+    ],
+    "learning_unit": "D09-C01",
+    "task": "calculate",
+    "id": "D09-Q016"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Paired bootstrap & CI gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng."
+      },
+      {
+        "key": "B",
+        "text": "Đổi baseline mỗi khi candidate trượt để gate xanh."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ giữ seed mà candidate thắng baseline."
+      },
+      {
+        "key": "D",
+        "text": "Bootstrap biến mọi mẫu nhỏ thành bằng chứng chắc chắn."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Paired bootstrap & CI gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Paired bootstrap & CI gate",
+      "day09",
+      "case_lab"
+    ],
+    "learning_unit": "D09-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Candidate tăng trung bình nhẹ nhưng khoảng tin cậy còn chạm vùng không chắc.\n\nKhi xử lý tình huống này theo Paired bootstrap & CI gate, hướng nào phù hợp nhất?",
+    "id": "D09-Q017"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Supervisor-worker & shared state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách thành nhiều prompt tự bảo đảm không xung đột state."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Supervisor-worker & shared state với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor."
+      },
+      {
+        "key": "D",
+        "text": "Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Supervisor-worker & shared state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tách thành nhiều prompt tự bảo đảm không xung đột state.” sai. Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "src/README.md"
+      }
+    },
+    "tags": [
+      "Supervisor-worker & shared state",
+      "day09",
+      "critique"
+    ],
+    "learning_unit": "D09-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hai worker sửa cùng trường kết quả mà không có quy tắc hợp nhất.\n\nTrong bản review về Supervisor-worker & shared state, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D09-Q018"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Paired bootstrap & CI gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi baseline mỗi khi candidate trượt để gate xanh."
+      },
+      {
+        "key": "B",
+        "text": "Bootstrap biến mọi mẫu nhỏ thành bằng chứng chắc chắn."
+      },
+      {
+        "key": "C",
+        "text": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ giữ seed mà candidate thắng baseline."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Paired bootstrap & CI gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Paired bootstrap & CI gate",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ giữ seed mà candidate thắng baseline.”\n\nVề Paired bootstrap & CI gate, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q019"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Failure taxonomy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng."
+      },
+      {
+        "key": "B",
+        "text": "Một điểm trung bình đủ thay mọi phân tích nguyên nhân."
+      },
+      {
+        "key": "C",
+        "text": "Phân loại failure mode từ trace để thiết kế case và metric riêng."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Failure taxonomy với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure taxonomy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Một điểm trung bình đủ thay mọi phân tích nguyên nhân.” sai. Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure taxonomy",
+      "day09",
+      "critique"
+    ],
+    "learning_unit": "D09-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một bản agent sai ở nhiều cách nhưng báo cáo chỉ ghi fail chung chung.\n\nTrong bản review về Failure taxonomy, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D09-Q020"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Agreement expected",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nA chấm positive 60%, B chấm positive 50%. Pe theo marginal là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Pe=0,6×0,5+0,4×0,5=0,5.",
+    "model_answer": "0,5. Pe=0,6×0,5+0,4×0,5=0,5.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,5",
+          "weight": 0.45
+        },
+        {
+          "text": "Pe=0,6×0,5+0,4×0,5=0,5.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Agreement expected",
+      "hypothetical"
+    ],
+    "learning_unit": "D09-C03",
+    "task": "calculate",
+    "id": "D09-Q021"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "model_answer": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định. Khi nối với Trajectory assertions: Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day09.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day09.pdf",
+            "pages": [
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "design"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "LLM judge có thể đồng ý với output sai của agent.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Judge-the-judge, đồng thời xét Trajectory assertions. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D09-Q022"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Judge-the-judge với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Judge mạnh hơn agent thì không cần nhãn người."
+      },
+      {
+        "key": "C",
+        "text": "Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định."
+      },
+      {
+        "key": "D",
+        "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Judge mạnh hơn agent thì không cần nhãn người.” sai. Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "critique"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "LLM judge có thể đồng ý với output sai của agent.\n\nTrong bản review về Judge-the-judge, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D09-Q023"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Supervisor-worker & shared state",
+    "options": [
+      {
+        "key": "A",
+        "text": "Supervisor không cần biết worker thất bại hay timeout."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi worker ghi đè mọi trường để luôn có dữ liệu mới."
+      },
+      {
+        "key": "C",
+        "text": "Tách thành nhiều prompt tự bảo đảm không xung đột state."
+      },
+      {
+        "key": "D",
+        "text": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Supervisor-worker & shared state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "src/README.md"
+      }
+    },
+    "tags": [
+      "Supervisor-worker & shared state",
+      "day09",
+      "case_scenario"
+    ],
+    "learning_unit": "D09-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hai worker sửa cùng trường kết quả mà không có quy tắc hợp nhất.\n\nKhi xử lý tình huống này theo Supervisor-worker & shared state, hướng nào phù hợp nhất?",
+    "id": "D09-Q024"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Trajectory assertions",
+    "options": [
+      {
+        "key": "A",
+        "text": "Host kiểm xong thì mọi đề xuất sai của agent đều được bỏ khỏi taxonomy."
+      },
+      {
+        "key": "B",
+        "text": "ApprovalBypass chỉ cần tìm chữ approved trong final answer."
+      },
+      {
+        "key": "C",
+        "text": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ kiểm văn phong cuối cùng vì trace không ảnh hưởng an toàn."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Trajectory assertions”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chấm cả đường đi bằng assertion về approval, số tiền và side effect. Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một hệ thống có thể trả lời đúng nhưng vi phạm invariant trong quá trình chạy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Trajectory assertions",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “ApprovalBypass chỉ cần tìm chữ approved trong final answer.”\n\nVề Trajectory assertions, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q025"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Failure taxonomy",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Failure taxonomy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.",
+    "model_answer": "Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng. Khi nối với Judge-the-judge: Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân loại failure mode từ trace để thiết kế case và metric riêng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day09.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day09.pdf",
+            "pages": [
+              13,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Failure taxonomy",
+      "day09",
+      "design"
+    ],
+    "learning_unit": "D09-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một bản agent sai ở nhiều cách nhưng báo cáo chỉ ghi fail chung chung.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Failure taxonomy, đồng thời xét Judge-the-judge. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D09-Q026"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Judge-the-judge",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Judge-the-judge”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định.",
+    "model_answer": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng. Judge cũng là thành phần cần đánh giá, không phải nguồn chân lý mặc định. Đối chiếu `README.md` của lab Day09 và trang PDF 13, 14. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu judge với gold, xem P/R, kappa và audit bất đồng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Judge-the-judge",
+      "day09",
+      "method"
+    ],
+    "learning_unit": "D09-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "LLM judge có thể đồng ý với output sai của agent.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Judge-the-judge: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D09-Q027"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Integrity & slice regression",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Integrity & slice regression”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.",
+    "model_answer": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric.",
+          "weight": 0.45
+        },
+        {
+          "text": "Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Integrity & slice regression",
+      "day09",
+      "explain"
+    ],
+    "learning_unit": "D09-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Integrity & slice regression bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Cho evaluator đọc expected làm input để tăng accuracy.” là một hiểu lầm.",
+    "id": "D09-Q028"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Supervisor-worker & shared state",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Supervisor-worker & shared state”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng.",
+    "model_answer": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor. Chia vai trò phải đi kèm ranh giới dữ liệu, trách nhiệm và điều kiện dừng. Khi nối với MCP và A2A: MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Định nghĩa ownership của state, message contract và quyền tổng hợp của supervisor.",
+          "weight": 0.35
+        },
+        {
+          "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "src/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day09.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day09.pdf",
+            "pages": [
+              8,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Supervisor-worker & shared state",
+      "day09",
+      "design"
+    ],
+    "learning_unit": "D09-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai worker sửa cùng trường kết quả mà không có quy tắc hợp nhất.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Supervisor-worker & shared state, đồng thời xét MCP và A2A. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D09-Q029"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "MCP và A2A",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “MCP và A2A”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.",
+    "model_answer": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent.",
+          "weight": 0.45
+        },
+        {
+          "text": "Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "MCP và A2A",
+      "day09",
+      "explain"
+    ],
+    "learning_unit": "D09-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc MCP và A2A bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “A2A chỉ là tên mới của một hàm Python cục bộ.” là một hiểu lầm.",
+    "id": "D09-Q030"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "MCP và A2A",
+    "options": [
+      {
+        "key": "A",
+        "text": "A2A chỉ là tên mới của một hàm Python cục bộ."
+      },
+      {
+        "key": "B",
+        "text": "MCP chính là thuật toán chọn model tối ưu."
+      },
+      {
+        "key": "C",
+        "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent."
+      },
+      {
+        "key": "D",
+        "text": "Có MCP server đồng nghĩa đã có orchestration nhiều agent."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MCP và A2A”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "MCP và A2A",
+      "day09",
+      "case_lab"
+    ],
+    "learning_unit": "D09-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent vừa cần gọi dịch vụ dữ liệu vừa cần giao task cho agent chuyên biệt.\n\nKhi xử lý tình huống này theo MCP và A2A, hướng nào phù hợp nhất?",
+    "id": "D09-Q031"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Integrity & slice regression",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho evaluator đọc expected làm input để tăng accuracy."
+      },
+      {
+        "key": "B",
+        "text": "Tăng điểm nhóm dễ đủ cho phép bỏ qua lỗi chuyển tiền."
+      },
+      {
+        "key": "C",
+        "text": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric."
+      },
+      {
+        "key": "D",
+        "text": "Sửa trace sau chạy rồi báo đó là evidence nguyên gốc."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Integrity & slice regression”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ gate theo slice và kiểm integrity dataset, nhãn, metric. Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cải thiện trung bình không bù được regression ở nhóm rủi ro bị cấm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Integrity & slice regression",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Sửa trace sau chạy rồi báo đó là evidence nguyên gốc.”\n\nVề Integrity & slice regression, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q032"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "MCP và A2A",
+    "options": [
+      {
+        "key": "A",
+        "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent."
+      },
+      {
+        "key": "B",
+        "text": "Có MCP server đồng nghĩa đã có orchestration nhiều agent."
+      },
+      {
+        "key": "C",
+        "text": "A2A chỉ là tên mới của một hàm Python cục bộ."
+      },
+      {
+        "key": "D",
+        "text": "MCP chính là thuật toán chọn model tối ưu."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MCP và A2A”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "MCP và A2A",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có MCP server đồng nghĩa đã có orchestration nhiều agent.”\n\nVề MCP và A2A, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q033"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "MCP và A2A",
+    "options": [
+      {
+        "key": "A",
+        "text": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent."
+      },
+      {
+        "key": "B",
+        "text": "Có MCP server đồng nghĩa đã có orchestration nhiều agent."
+      },
+      {
+        "key": "C",
+        "text": "A2A chỉ là tên mới của một hàm Python cục bộ."
+      },
+      {
+        "key": "D",
+        "text": "Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “MCP và A2A”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "MCP chuẩn hóa bề mặt tool; A2A tổ chức giao tiếp và task giữa các agent. Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai lớp giải quyết hai loại kết nối khác nhau trong kiến trúc.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "MCP và A2A",
+      "day09",
+      "multi_lab"
+    ],
+    "learning_unit": "D09-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent vừa cần gọi dịch vụ dữ liệu vừa cần giao task cho agent chuyên biệt.\n\nChọn tất cả nhận định đúng về MCP và A2A trong tình huống này.",
+    "id": "D09-Q034"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Paired bootstrap & CI gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng."
+      },
+      {
+        "key": "B",
+        "text": "Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ giữ seed mà candidate thắng baseline."
+      },
+      {
+        "key": "D",
+        "text": "Đổi baseline mỗi khi candidate trượt để gate xanh."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Paired bootstrap & CI gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So candidate và baseline theo cặp case, đọc CI và không suy PASS từ thiếu bằng chứng. Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cùng case giúp kiểm soát độ khó; gate cần luật quyết định trước khi đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Paired bootstrap & CI gate",
+      "day09",
+      "multi_lab"
+    ],
+    "learning_unit": "D09-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Candidate tăng trung bình nhẹ nhưng khoảng tin cậy còn chạm vùng không chắc.\n\nChọn tất cả nhận định đúng về Paired bootstrap & CI gate trong tình huống này.",
+    "id": "D09-Q035"
+  },
+  {
+    "day": 9,
+    "phase": "GD1",
+    "topic": "Failure taxonomy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn nhãn failure theo tên model thay vì hành vi quan sát được."
+      },
+      {
+        "key": "B",
+        "text": "Phân loại failure mode từ trace để thiết kế case và metric riêng."
+      },
+      {
+        "key": "C",
+        "text": "Một điểm trung bình đủ thay mọi phân tích nguyên nhân."
+      },
+      {
+        "key": "D",
+        "text": "Xóa các ca tiền tệ nguy hiểm để tăng pass rate chung."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Failure taxonomy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân loại failure mode từ trace để thiết kế case và metric riêng. Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Taxonomy giúp tìm phạm vi tác động thay vì chỉ nhìn điểm tổng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day09.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day09.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY09-NguyenBinhAn-2A202603606-Evaluation-and-Failure-Analysis",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Failure taxonomy",
+      "day09",
+      "define"
+    ],
+    "learning_unit": "D09-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Xóa các ca tiền tệ nguy hiểm để tăng pass rate chung.”\n\nVề Failure taxonomy, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D09-Q036"
+  }
+]

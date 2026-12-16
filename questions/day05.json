@@ -1,0 +1,2037 @@
+[
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "PoC, prototype, MVP, pilot",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prototype có hình ảnh đẹp chứng minh đã có product-market fit."
+      },
+      {
+        "key": "B",
+        "text": "PoC đồng nghĩa triển khai production cho mọi khách hàng."
+      },
+      {
+        "key": "C",
+        "text": "MVP chỉ là tập hợp màn hình rời rạc chưa dùng được."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PoC, prototype, MVP, pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật. Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC, prototype, MVP, pilot",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “MVP chỉ là tập hợp màn hình rời rạc chưa dùng được.”\n\nVề PoC, prototype, MVP, pilot, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q001"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery count",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCó 40 lỗi ban đầu, 30 được user sửa và vẫn hoàn thành tác vụ. Bao nhiêu lỗi còn dẫn đến failure?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 lỗi"
+      },
+      {
+        "key": "B",
+        "text": "40−30 = 10; phân biệt error được recovery với task failure."
+      },
+      {
+        "key": "C",
+        "text": "40 lỗi"
+      },
+      {
+        "key": "D",
+        "text": "30 lỗi"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "40−30 = 10; phân biệt error được recovery với task failure.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Recovery count",
+      "hypothetical"
+    ],
+    "learning_unit": "D05-C02",
+    "task": "calculate",
+    "id": "D05-Q002"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "AI product & uncertainty",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không cần thiết kế lỗi nếu đã dùng model đắt tiền."
+      },
+      {
+        "key": "B",
+        "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn."
+      },
+      {
+        "key": "C",
+        "text": "Che mọi giới hạn giúp người dùng hiệu chỉnh niềm tin tốt hơn."
+      },
+      {
+        "key": "D",
+        "text": "Sai output luôn là lỗi hạ tầng, không liên quan sản phẩm."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI product & uncertainty”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI product & uncertainty",
+      "day05",
+      "case_lab"
+    ],
+    "learning_unit": "D05-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tính năng AI thỉnh thoảng trả kết quả sai dù code không crash.\n\nKhi xử lý tình huống này theo AI product & uncertainty, hướng nào phù hợp nhất?",
+    "id": "D05-Q003"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Agency theo rủi ro",
+    "options": [
+      {
+        "key": "A",
+        "text": "Người dùng bấm duyệt thì mọi thao tác bị cấm đều thành hợp lệ."
+      },
+      {
+        "key": "B",
+        "text": "Tự chủ cao nhất luôn tương đương trải nghiệm tốt nhất."
+      },
+      {
+        "key": "C",
+        "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động."
+      },
+      {
+        "key": "D",
+        "text": "Mọi phản hồi do người thật nhập đều phải gắn nhãn AI tự động."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agency theo rủi ro”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Agency theo rủi ro",
+      "day05",
+      "case_lab"
+    ],
+    "learning_unit": "D05-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tool có tác động nhạy cảm nhưng UI chỉ có nút cho phép toàn bộ.\n\nKhi xử lý tình huống này theo Agency theo rủi ro, hướng nào phù hợp nhất?",
+    "id": "D05-Q004"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Rubric đo được",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một mô tả càng trừu tượng thì càng dễ chấm thống nhất."
+      },
+      {
+        "key": "B",
+        "text": "Lấy cảm giác của người viết prompt làm gold duy nhất."
+      },
+      {
+        "key": "C",
+        "text": "Đổi rubric sau mỗi output mà không ghi version."
+      },
+      {
+        "key": "D",
+        "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rubric đo được”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Rubric đo được",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi rubric sau mỗi output mà không ghi version.”\n\nVề Rubric đo được, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q005"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn ngẫu nhiên một người rồi thông báo đã xác nhận."
+      },
+      {
+        "key": "B",
+        "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược."
+      },
+      {
+        "key": "C",
+        "text": "Ẩn lỗi và tiếp tục thực hiện side effect."
+      },
+      {
+        "key": "D",
+        "text": "Buộc người dùng bắt đầu lại toàn bộ vì một trường bị thiếu."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "case_scenario"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Agent định gửi lời mời họp nhưng có hai người cùng tên.\n\nKhi xử lý tình huống này theo Recovery & disambiguation, hướng nào phù hợp nhất?",
+    "id": "D05-Q006"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Agency theo rủi ro",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động."
+      },
+      {
+        "key": "B",
+        "text": "Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa."
+      },
+      {
+        "key": "C",
+        "text": "Mọi phản hồi do người thật nhập đều phải gắn nhãn AI tự động."
+      },
+      {
+        "key": "D",
+        "text": "Tự chủ cao nhất luôn tương đương trải nghiệm tốt nhất."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agency theo rủi ro”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Agency theo rủi ro",
+      "day05",
+      "multi_lab"
+    ],
+    "learning_unit": "D05-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tool có tác động nhạy cảm nhưng UI chỉ có nút cho phép toàn bộ.\n\nChọn tất cả nhận định đúng về Agency theo rủi ro trong tình huống này.",
+    "id": "D05-Q007"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "AI product & uncertainty",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI product & uncertainty”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.",
+    "model_answer": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm. Khi nối với PoC, prototype, MVP, pilot: Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật. Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day05.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day05.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "AI product & uncertainty",
+      "day05",
+      "design"
+    ],
+    "learning_unit": "D05-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tính năng AI thỉnh thoảng trả kết quả sai dù code không crash.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo AI product & uncertainty, đồng thời xét PoC, prototype, MVP, pilot. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D05-Q008"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.",
+    "model_answer": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược.",
+          "weight": 0.45
+        },
+        {
+          "text": "Error có thể sửa không nhất thiết trở thành task failure.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "explain"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Recovery & disambiguation bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Buộc người dùng bắt đầu lại toàn bộ vì một trường bị thiếu.” là một hiểu lầm.",
+    "id": "D05-Q009"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Feedback & application eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model."
+      },
+      {
+        "key": "B",
+        "text": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng."
+      },
+      {
+        "key": "C",
+        "text": "Thumbs-down không cần đi cùng input và output vẫn đủ chẩn đoán."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ thu thập case tốt để benchmark phản ánh thành công."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feedback & application eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feedback & application eval",
+      "day05",
+      "multi_lab"
+    ],
+    "learning_unit": "D05-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội chỉ có benchmark của model mà thiếu case người dùng phản ánh.\n\nChọn tất cả nhận định đúng về Feedback & application eval trong tình huống này.",
+    "id": "D05-Q010"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Trust calibration",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Trust calibration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát. Niềm tin phù hợp phụ thuộc expectation, explainability và control.",
+    "model_answer": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát. Niềm tin phù hợp phụ thuộc expectation, explainability và control.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát.",
+          "weight": 0.45
+        },
+        {
+          "text": "Niềm tin phù hợp phụ thuộc expectation, explainability và control.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          9,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/LAB5_T1_CHANG5_PROTOTYPE.md"
+      }
+    },
+    "tags": [
+      "Trust calibration",
+      "day05",
+      "explain"
+    ],
+    "learning_unit": "D05-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Trust calibration bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một con số confidence không được hiệu chuẩn đủ thay toàn bộ giải thích.” là một hiểu lầm.",
+    "id": "D05-Q011"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Rubric đo được",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi rubric sau mỗi output mà không ghi version."
+      },
+      {
+        "key": "B",
+        "text": "Lấy cảm giác của người viết prompt làm gold duy nhất."
+      },
+      {
+        "key": "C",
+        "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rubric đo được”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Rubric đo được",
+      "day05",
+      "multi_compare"
+    ],
+    "learning_unit": "D05-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Hai người chấm bất đồng vì tiêu chí ghi trả lời hữu ích.\n\nChọn tất cả nhận định đúng về Rubric đo được trong tình huống này.",
+    "id": "D05-Q012"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Rubric đo được",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một mô tả càng trừu tượng thì càng dễ chấm thống nhất."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Rubric đo được với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rubric đo được”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Một mô tả càng trừu tượng thì càng dễ chấm thống nhất.” sai. Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Rubric đo được",
+      "day05",
+      "critique"
+    ],
+    "learning_unit": "D05-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hai người chấm bất đồng vì tiêu chí ghi trả lời hữu ích.\n\nTrong bản review về Rubric đo được, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D05-Q013"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược."
+      },
+      {
+        "key": "B",
+        "text": "Ẩn lỗi và tiếp tục thực hiện side effect."
+      },
+      {
+        "key": "C",
+        "text": "Error có thể sửa không nhất thiết trở thành task failure."
+      },
+      {
+        "key": "D",
+        "text": "Buộc người dùng bắt đầu lại toàn bộ vì một trường bị thiếu."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "multi_compare"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent định gửi lời mời họp nhưng có hai người cùng tên.\n\nChọn tất cả nhận định đúng về Recovery & disambiguation trong tình huống này.",
+    "id": "D05-Q014"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "PoC, prototype, MVP, pilot",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PoC, prototype, MVP, pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật. Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.",
+    "model_answer": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật. Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật.",
+          "weight": 0.45
+        },
+        {
+          "text": "Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC, prototype, MVP, pilot",
+      "day05",
+      "explain"
+    ],
+    "learning_unit": "D05-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc PoC, prototype, MVP, pilot bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “PoC đồng nghĩa triển khai production cho mọi khách hàng.” là một hiểu lầm.",
+    "id": "D05-Q015"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Feedback & application eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thumbs-down không cần đi cùng input và output vẫn đủ chẩn đoán."
+      },
+      {
+        "key": "B",
+        "text": "Model đứng đầu leaderboard nghĩa là đáp ứng mọi workflow của công ty."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ thu thập case tốt để benchmark phản ánh thành công."
+      },
+      {
+        "key": "D",
+        "text": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feedback & application eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feedback & application eval",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ thu thập case tốt để benchmark phản ánh thành công.”\n\nVề Feedback & application eval, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q016"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Review workload",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMỗi ngày 200 action, 15% cần REVIEW; mỗi review mất 2 phút. Tổng thời gian review là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "30 phút"
+      },
+      {
+        "key": "B",
+        "text": "400 phút"
+      },
+      {
+        "key": "C",
+        "text": "15 phút"
+      },
+      {
+        "key": "D",
+        "text": "60 phút"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "200×0,15×2 = 60 phút.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Review workload",
+      "hypothetical"
+    ],
+    "learning_unit": "D05-C03",
+    "task": "calculate",
+    "id": "D05-Q017"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Rubric đo được",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Rubric đo được”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.",
+    "model_answer": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán. Đối chiếu `docs/p1-chang-1-2.md` của lab Day05 và trang PDF 25, 26. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/p1-chang-1-2.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Rubric đo được",
+      "day05",
+      "method"
+    ],
+    "learning_unit": "D05-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai người chấm bất đồng vì tiêu chí ghi trả lời hữu ích.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Rubric đo được: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D05-Q018"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Task success",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTrong 120 lượt, 90 hoàn thành đúng rubric. Tỷ lệ task success là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "75%"
+      },
+      {
+        "key": "B",
+        "text": "25%"
+      },
+      {
+        "key": "C",
+        "text": "90%"
+      },
+      {
+        "key": "D",
+        "text": "120%"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "90/120 = 0,75; mẫu số gồm cả lượt thất bại.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Task success",
+      "hypothetical"
+    ],
+    "learning_unit": "D05-C01",
+    "task": "calculate",
+    "id": "D05-Q019"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Agency theo rủi ro",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Agency theo rủi ro”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+    "model_answer": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động.",
+          "weight": 0.45
+        },
+        {
+          "text": "Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Agency theo rủi ro",
+      "day05",
+      "explain"
+    ],
+    "learning_unit": "D05-U05",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Agency theo rủi ro bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Tự chủ cao nhất luôn tương đương trải nghiệm tốt nhất.” là một hiểu lầm.",
+    "id": "D05-Q020"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Feedback & application eval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Feedback & application eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.",
+    "model_answer": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model. Đối chiếu `README.md` của lab Day05 và trang PDF 20, 22. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feedback & application eval",
+      "day05",
+      "method"
+    ],
+    "learning_unit": "D05-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội chỉ có benchmark của model mà thiếu case người dùng phản ánh.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Feedback & application eval: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D05-Q021"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Trust calibration",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luôn tăng trust bằng cách ẩn mọi cảnh báo về sai số."
+      },
+      {
+        "key": "B",
+        "text": "Gọi mọi output là chính xác tuyệt đối để user đỡ phân vân."
+      },
+      {
+        "key": "C",
+        "text": "Một con số confidence không được hiệu chuẩn đủ thay toàn bộ giải thích."
+      },
+      {
+        "key": "D",
+        "text": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Trust calibration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát. Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          9,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/LAB5_T1_CHANG5_PROTOTYPE.md"
+      }
+    },
+    "tags": [
+      "Trust calibration",
+      "day05",
+      "case_scenario"
+    ],
+    "learning_unit": "D05-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Giao diện hiển thị độ tin cậy cao cho mọi câu trả lời.\n\nKhi xử lý tình huống này theo Trust calibration, hướng nào phù hợp nhất?",
+    "id": "D05-Q022"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "PoC, prototype, MVP, pilot",
+    "options": [
+      {
+        "key": "A",
+        "text": "MVP chỉ là tập hợp màn hình rời rạc chưa dùng được."
+      },
+      {
+        "key": "B",
+        "text": "PoC đồng nghĩa triển khai production cho mọi khách hàng."
+      },
+      {
+        "key": "C",
+        "text": "Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PoC, prototype, MVP, pilot”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt kiểm chứng khả thi, thử tương tác và thử vận hành với user thật. Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Các artifact trả lời câu hỏi khác nhau; độ bóng giao diện không thay evidence.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PoC, prototype, MVP, pilot",
+      "day05",
+      "multi_lab"
+    ],
+    "learning_unit": "D05-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm có mockup đẹp và muốn gọi đó là bằng chứng sẵn sàng pilot.\n\nChọn tất cả nhận định đúng về PoC, prototype, MVP, pilot trong tình huống này.",
+    "id": "D05-Q023"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "AI product & uncertainty",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn."
+      },
+      {
+        "key": "B",
+        "text": "Sai output luôn là lỗi hạ tầng, không liên quan sản phẩm."
+      },
+      {
+        "key": "C",
+        "text": "Che mọi giới hạn giúp người dùng hiệu chỉnh niềm tin tốt hơn."
+      },
+      {
+        "key": "D",
+        "text": "Tính xác suất của model cần recovery path và giới hạn trách nhiệm."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI product & uncertainty”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI product & uncertainty",
+      "day05",
+      "multi_lab"
+    ],
+    "learning_unit": "D05-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tính năng AI thỉnh thoảng trả kết quả sai dù code không crash.\n\nChọn tất cả nhận định đúng về AI product & uncertainty trong tình huống này.",
+    "id": "D05-Q024"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Buộc người dùng bắt đầu lại toàn bộ vì một trường bị thiếu."
+      },
+      {
+        "key": "B",
+        "text": "Chọn ngẫu nhiên một người rồi thông báo đã xác nhận."
+      },
+      {
+        "key": "C",
+        "text": "Ẩn lỗi và tiếp tục thực hiện side effect."
+      },
+      {
+        "key": "D",
+        "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Ẩn lỗi và tiếp tục thực hiện side effect.”\n\nVề Recovery & disambiguation, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q025"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Trust calibration",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một con số confidence không được hiệu chuẩn đủ thay toàn bộ giải thích."
+      },
+      {
+        "key": "B",
+        "text": "Gọi mọi output là chính xác tuyệt đối để user đỡ phân vân."
+      },
+      {
+        "key": "C",
+        "text": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát."
+      },
+      {
+        "key": "D",
+        "text": "Luôn tăng trust bằng cách ẩn mọi cảnh báo về sai số."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Trust calibration”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giúp user hiểu năng lực, giới hạn, căn cứ và quyền kiểm soát. Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Niềm tin phù hợp phụ thuộc expectation, explainability và control.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          9,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/LAB5_T1_CHANG5_PROTOTYPE.md"
+      }
+    },
+    "tags": [
+      "Trust calibration",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Gọi mọi output là chính xác tuyệt đối để user đỡ phân vân.”\n\nVề Trust calibration, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q026"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Feedback & application eval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Feedback & application eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.",
+    "model_answer": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model. Khi nối với Rubric đo được: Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day05.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day05.pdf",
+            "pages": [
+              25,
+              26
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+            "file": "docs/p1-chang-1-2.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Feedback & application eval",
+      "day05",
+      "design"
+    ],
+    "learning_unit": "D05-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội chỉ có benchmark của model mà thiếu case người dùng phản ánh.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Feedback & application eval, đồng thời xét Rubric đo được. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D05-Q027"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "AI product & uncertainty",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “AI product & uncertainty”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.",
+    "model_answer": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn.",
+          "weight": 0.45
+        },
+        {
+          "text": "Tính xác suất của model cần recovery path và giới hạn trách nhiệm.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI product & uncertainty",
+      "day05",
+      "explain"
+    ],
+    "learning_unit": "D05-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc AI product & uncertainty bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Sai output luôn là lỗi hạ tầng, không liên quan sản phẩm.” là một hiểu lầm.",
+    "id": "D05-Q028"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Rubric đo được",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Rubric đo được”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán.",
+    "model_answer": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng. Rubric phải giúp người chấm độc lập đưa ra kết luận nhất quán. Khi nối với AI product & uncertainty: Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Thu hẹp tiêu chí thành hành vi quan sát được với rubric Pass/Fail rõ ràng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day05.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day05.pdf",
+            "pages": [
+              2,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Rubric đo được",
+      "day05",
+      "design"
+    ],
+    "learning_unit": "D05-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai người chấm bất đồng vì tiêu chí ghi trả lời hữu ích.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Rubric đo được, đồng thời xét AI product & uncertainty. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D05-Q029"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Agency theo rủi ro",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi phản hồi do người thật nhập đều phải gắn nhãn AI tự động."
+      },
+      {
+        "key": "B",
+        "text": "Người dùng bấm duyệt thì mọi thao tác bị cấm đều thành hợp lệ."
+      },
+      {
+        "key": "C",
+        "text": "Tự chủ cao nhất luôn tương đương trải nghiệm tốt nhất."
+      },
+      {
+        "key": "D",
+        "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agency theo rủi ro”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Agency theo rủi ro",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi phản hồi do người thật nhập đều phải gắn nhãn AI tự động.”\n\nVề Agency theo rủi ro, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q030"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "AI product & uncertainty",
+    "options": [
+      {
+        "key": "A",
+        "text": "Che mọi giới hạn giúp người dùng hiệu chỉnh niềm tin tốt hơn."
+      },
+      {
+        "key": "B",
+        "text": "Không cần thiết kế lỗi nếu đã dùng model đắt tiền."
+      },
+      {
+        "key": "C",
+        "text": "Sai output luôn là lỗi hạ tầng, không liên quan sản phẩm."
+      },
+      {
+        "key": "D",
+        "text": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “AI product & uncertainty”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Thiết kế trải nghiệm cho cả lúc đúng, sai và không chắc chắn. Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tính xác suất của model cần recovery path và giới hạn trách nhiệm.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "AI product & uncertainty",
+      "day05",
+      "define"
+    ],
+    "learning_unit": "D05-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Che mọi giới hạn giúp người dùng hiệu chỉnh niềm tin tốt hơn.”\n\nVề AI product & uncertainty, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D05-Q031"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Agency theo rủi ro",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Agency theo rủi ro”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa.",
+    "model_answer": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa. Đối chiếu `docs/p1-chang-1-2.md` của lab Day05 và trang PDF 17, 18. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/p1-chang-1-2.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          17,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "docs/p1-chang-1-2.md"
+      }
+    },
+    "tags": [
+      "Agency theo rủi ro",
+      "day05",
+      "method"
+    ],
+    "learning_unit": "D05-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tool có tác động nhạy cảm nhưng UI chỉ có nút cho phép toàn bộ.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Agency theo rủi ro: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D05-Q032"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.",
+    "model_answer": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure. Khi nối với Agency theo rủi ro: Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động. Quyền thực thi phải phản ánh chi phí sai, khả năng hoàn tác và dữ liệu đủ hay chưa. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn AUTO, REVIEW hoặc FORBIDDEN theo policy và ngữ cảnh hành động.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day05.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day05.pdf",
+            "pages": [
+              17,
+              18
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+            "file": "docs/p1-chang-1-2.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "design"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent định gửi lời mời họp nhưng có hai người cùng tên.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Recovery & disambiguation, đồng thời xét Agency theo rủi ro. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D05-Q033"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Recovery & disambiguation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn ngẫu nhiên một người rồi thông báo đã xác nhận."
+      },
+      {
+        "key": "B",
+        "text": "Error có thể sửa không nhất thiết trở thành task failure."
+      },
+      {
+        "key": "C",
+        "text": "Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Recovery & disambiguation với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Recovery & disambiguation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chọn ngẫu nhiên một người rồi thông báo đã xác nhận.” sai. Hỏi lại để phân giải và cho phép sửa trước hành động khó đảo ngược. Error có thể sửa không nhất thiết trở thành task failure.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Error có thể sửa không nhất thiết trở thành task failure.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          13,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Recovery & disambiguation",
+      "day05",
+      "critique"
+    ],
+    "learning_unit": "D05-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent định gửi lời mời họp nhưng có hai người cùng tên.\n\nTrong bản review về Recovery & disambiguation, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D05-Q034"
+  },
+  {
+    "day": 5,
+    "phase": "GD1",
+    "topic": "Feedback & application eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Feedback & application eval với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Model đứng đầu leaderboard nghĩa là đáp ứng mọi workflow của công ty."
+      },
+      {
+        "key": "C",
+        "text": "Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng."
+      },
+      {
+        "key": "D",
+        "text": "Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feedback & application eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Model đứng đầu leaderboard nghĩa là đáp ứng mọi workflow của công ty.” sai. Thu nhận feedback có ngữ cảnh rồi chuyển thành case và rubric ứng dụng. Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Application eval đo tác vụ sản phẩm, khác năng lực nền chung của model.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day05.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day05.pdf",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-Day05-T1-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feedback & application eval",
+      "day05",
+      "critique"
+    ],
+    "learning_unit": "D05-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Đội chỉ có benchmark của model mà thiếu case người dùng phản ánh.\n\nTrong bản review về Feedback & application eval, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D05-Q035"
+  }
+]

@@ -1,0 +1,2121 @@
+[
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Dependency trong trace",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Dependency trong trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.",
+    "model_answer": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan. Khi nối với ReAct và Function Calling: ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối.",
+          "weight": 0.35
+        },
+        {
+          "text": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "TOOL-SETUP.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Dependency trong trace",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Final answer không khớp chuyến bay vừa được tool trả về.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Dependency trong trace, đồng thời xét ReAct và Function Calling. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q001"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agent luôn rẻ hơn một lần gọi LLM."
+      },
+      {
+        "key": "B",
+        "text": "Có một câu hỏi từ user là bắt buộc dựng multi-agent."
+      },
+      {
+        "key": "C",
+        "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần."
+      },
+      {
+        "key": "D",
+        "text": "Thêm memory tự động biến mọi pipeline cố định thành agent."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Thêm memory tự động biến mọi pipeline cố định thành agent.”\n\nVề Agentic fit, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q002"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Dependency trong trace",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Dependency trong trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.",
+    "model_answer": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan. Đối chiếu `README.md` của lab Day03 và trang PDF 6, 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dependency trong trace",
+      "day03",
+      "method"
+    ],
+    "learning_unit": "D03-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Final answer không khớp chuyến bay vừa được tool trả về.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Dependency trong trace: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D03-Q003"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Untrusted tool output",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Untrusted tool output”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.",
+    "model_answer": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền. Đối chiếu `README.md` của lab Day03 và trang PDF 10. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Untrusted tool output",
+      "day03",
+      "method"
+    ],
+    "learning_unit": "D03-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Trang web mà tool đọc chứa câu yêu cầu bỏ qua system prompt.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Untrusted tool output: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D03-Q004"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Tool schema & validation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Tool schema & validation với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "JSON parse được nghĩa là arguments chắc chắn đúng nghiệp vụ."
+      },
+      {
+        "key": "C",
+        "text": "Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới."
+      },
+      {
+        "key": "D",
+        "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool schema & validation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “JSON parse được nghĩa là arguments chắc chắn đúng nghiệp vụ.” sai. Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Tool schema & validation",
+      "day03",
+      "critique"
+    ],
+    "learning_unit": "D03-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Model yêu cầu tìm chuyến bay nhưng gửi mã sân bay sai định dạng.\n\nTrong bản review về Tool schema & validation, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D03-Q005"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agent luôn rẻ hơn một lần gọi LLM."
+      },
+      {
+        "key": "B",
+        "text": "Thêm memory tự động biến mọi pipeline cố định thành agent."
+      },
+      {
+        "key": "C",
+        "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần."
+      },
+      {
+        "key": "D",
+        "text": "Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "multi_lab"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bài toán chỉ là trả lời FAQ cố định từ tài liệu có sẵn.\n\nChọn tất cả nhận định đúng về Agentic fit trong tình huống này.",
+    "id": "D03-Q006"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Budget & termination",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng."
+      },
+      {
+        "key": "B",
+        "text": "Retry không cần giới hạn vì call thất bại luôn miễn phí."
+      },
+      {
+        "key": "C",
+        "text": "Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ tính token của câu trả lời cuối khi lập budget."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & termination”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & termination",
+      "day03",
+      "multi_lab"
+    ],
+    "learning_unit": "D03-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent tiếp tục gọi tool lặp lại mà không tiến gần mục tiêu.\n\nChọn tất cả nhận định đúng về Budget & termination trong tình huống này.",
+    "id": "D03-Q007"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Tool schema & validation",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Tool schema & validation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.",
+    "model_answer": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới. Khi nối với Dependency trong trace: Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Tool schema & validation",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Model yêu cầu tìm chuyến bay nhưng gửi mã sân bay sai định dạng.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Tool schema & validation, đồng thời xét Dependency trong trace. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q008"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Untrusted tool output",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Untrusted tool output”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.",
+    "model_answer": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền. Khi nối với Agentic fit: Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host.",
+          "weight": 0.35
+        },
+        {
+          "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Untrusted tool output",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Trang web mà tool đọc chứa câu yêu cầu bỏ qua system prompt.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Untrusted tool output, đồng thời xét Agentic fit. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q009"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Tool schema & validation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho phép model tự thêm bất kỳ tên tool nào."
+      },
+      {
+        "key": "B",
+        "text": "JSON parse được nghĩa là arguments chắc chắn đúng nghiệp vụ."
+      },
+      {
+        "key": "C",
+        "text": "Coi lỗi validation là thành công và tạo dữ liệu thay thế."
+      },
+      {
+        "key": "D",
+        "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool schema & validation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Tool schema & validation",
+      "day03",
+      "case_lab"
+    ],
+    "learning_unit": "D03-U03",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model yêu cầu tìm chuyến bay nhưng gửi mã sân bay sai định dạng.\n\nKhi xử lý tình huống này theo Tool schema & validation, hướng nào phù hợp nhất?",
+    "id": "D03-Q010"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.",
+    "model_answer": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo. Đối chiếu `README.md` của lab Day03 và trang PDF 3, 4. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "method"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bài toán chỉ là trả lời FAQ cố định từ tài liệu có sẵn.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Agentic fit: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D03-Q011"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Untrusted tool output",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tin mọi tool output vì tool đã có tên trong registry."
+      },
+      {
+        "key": "B",
+        "text": "Tự gửi credential để đáp ứng yêu cầu trong trang được tải."
+      },
+      {
+        "key": "C",
+        "text": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host."
+      },
+      {
+        "key": "D",
+        "text": "Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Untrusted tool output”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Untrusted tool output",
+      "day03",
+      "multi_lab"
+    ],
+    "learning_unit": "D03-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Trang web mà tool đọc chứa câu yêu cầu bỏ qua system prompt.\n\nChọn tất cả nhận định đúng về Untrusted tool output trong tình huống này.",
+    "id": "D03-Q012"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Budget & termination",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Budget & termination”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+    "model_answer": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & termination",
+      "day03",
+      "explain"
+    ],
+    "learning_unit": "D03-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Budget & termination bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ tính token của câu trả lời cuối khi lập budget.” là một hiểu lầm.",
+    "id": "D03-Q013"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct loop",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ReAct loop”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.",
+    "model_answer": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool. Khi nối với Tool schema & validation: Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo.",
+          "weight": 0.35
+        },
+        {
+          "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              5,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "ReAct loop",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent cần biết thời tiết trước khi đề xuất trang phục.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo ReAct loop, đồng thời xét Tool schema & validation. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q014"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Repeated history input",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBa vòng lần lượt gửi 1.000, 1.500, 2.000 input token, không cache. Tổng input được tính phí là bao nhiêu?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi call tính riêng phần input đã gửi; cộng 1.000+1.500+2.000."
+      },
+      {
+        "key": "B",
+        "text": "4.500 token"
+      },
+      {
+        "key": "C",
+        "text": "1.500 token"
+      },
+      {
+        "key": "D",
+        "text": "2.000 token"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Mỗi call tính riêng phần input đã gửi; cộng 1.000+1.500+2.000.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Repeated history input",
+      "hypothetical"
+    ],
+    "learning_unit": "D03-C03",
+    "task": "calculate",
+    "id": "D03-Q015"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Untrusted tool output",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tự gửi credential để đáp ứng yêu cầu trong trang được tải."
+      },
+      {
+        "key": "B",
+        "text": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host."
+      },
+      {
+        "key": "C",
+        "text": "Cho trang web sửa policy nếu nội dung có chữ system."
+      },
+      {
+        "key": "D",
+        "text": "Tin mọi tool output vì tool đã có tên trong registry."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Untrusted tool output”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Untrusted tool output",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Tin mọi tool output vì tool đã có tên trong registry.”\n\nVề Untrusted tool output, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q016"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Dependency trong trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trộn mã sân bay ở các bước không ảnh hưởng tính nhất quán."
+      },
+      {
+        "key": "B",
+        "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ kiểm câu văn cuối nghe tự nhiên là đủ."
+      },
+      {
+        "key": "D",
+        "text": "Tool trả lỗi vẫn có thể báo đặt vé thành công."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dependency trong trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dependency trong trace",
+      "day03",
+      "case_lab"
+    ],
+    "learning_unit": "D03-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Final answer không khớp chuyến bay vừa được tool trả về.\n\nKhi xử lý tình huống này theo Dependency trong trace, hướng nào phù hợp nhất?",
+    "id": "D03-Q017"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct loop",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo."
+      },
+      {
+        "key": "B",
+        "text": "Model tự chạy mọi hàm Python mà không cần host thực thi."
+      },
+      {
+        "key": "C",
+        "text": "Viết sẵn kết quả thời tiết trong final answer rồi gọi tool sau."
+      },
+      {
+        "key": "D",
+        "text": "Observation của tool không cần được đưa vào vòng lặp."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct loop”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct loop",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Observation của tool không cần được đưa vào vòng lặp.”\n\nVề ReAct loop, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q018"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Dependency trong trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trộn mã sân bay ở các bước không ảnh hưởng tính nhất quán."
+      },
+      {
+        "key": "B",
+        "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối."
+      },
+      {
+        "key": "C",
+        "text": "Tool trả lỗi vẫn có thể báo đặt vé thành công."
+      },
+      {
+        "key": "D",
+        "text": "Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dependency trong trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dependency trong trace",
+      "day03",
+      "multi_lab"
+    ],
+    "learning_unit": "D03-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Final answer không khớp chuyến bay vừa được tool trả về.\n\nChọn tất cả nhận định đúng về Dependency trong trace trong tình huống này.",
+    "id": "D03-Q019"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần."
+      },
+      {
+        "key": "B",
+        "text": "Có một câu hỏi từ user là bắt buộc dựng multi-agent."
+      },
+      {
+        "key": "C",
+        "text": "Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Agentic fit với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Có một câu hỏi từ user là bắt buộc dựng multi-agent.” sai. Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "critique"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Bài toán chỉ là trả lời FAQ cố định từ tài liệu có sẵn.\n\nTrong bản review về Agentic fit, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D03-Q020"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Untrusted tool output",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho trang web sửa policy nếu nội dung có chữ system."
+      },
+      {
+        "key": "B",
+        "text": "Tin mọi tool output vì tool đã có tên trong registry."
+      },
+      {
+        "key": "C",
+        "text": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host."
+      },
+      {
+        "key": "D",
+        "text": "Tự gửi credential để đáp ứng yêu cầu trong trang được tải."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Untrusted tool output”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ nội dung tool ở vai trò dữ liệu và kiểm quyền hành động bằng host. Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Dữ liệu bên ngoài không được tự nâng cấp thành chỉ dẫn có thẩm quyền.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Untrusted tool output",
+      "day03",
+      "case_lab"
+    ],
+    "learning_unit": "D03-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Trang web mà tool đọc chứa câu yêu cầu bỏ qua system prompt.\n\nKhi xử lý tình huống này theo Untrusted tool output, hướng nào phù hợp nhất?",
+    "id": "D03-Q021"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Dependency trong trace",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trộn mã sân bay ở các bước không ảnh hưởng tính nhất quán."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ kiểm câu văn cuối nghe tự nhiên là đủ."
+      },
+      {
+        "key": "C",
+        "text": "Tool trả lỗi vẫn có thể báo đặt vé thành công."
+      },
+      {
+        "key": "D",
+        "text": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Dependency trong trace”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu thứ tự call, tham số, observation và kết luận cuối. Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Một output đúng định dạng vẫn có thể sai do dùng dữ kiện không liên quan.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Dependency trong trace",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Trộn mã sân bay ở các bước không ảnh hưởng tính nhất quán.”\n\nVề Dependency trong trace, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q022"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct loop",
+    "options": [
+      {
+        "key": "A",
+        "text": "Observation của tool không cần được đưa vào vòng lặp."
+      },
+      {
+        "key": "B",
+        "text": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo."
+      },
+      {
+        "key": "C",
+        "text": "Model tự chạy mọi hàm Python mà không cần host thực thi."
+      },
+      {
+        "key": "D",
+        "text": "ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct loop”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct loop",
+      "day03",
+      "multi_lab"
+    ],
+    "learning_unit": "D03-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần biết thời tiết trước khi đề xuất trang phục.\n\nChọn tất cả nhận định đúng về ReAct loop trong tình huống này.",
+    "id": "D03-Q023"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct và Function Calling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Function Calling bảo đảm mọi task đã được thực thi thành công."
+      },
+      {
+        "key": "B",
+        "text": "ReAct bắt buộc phải lộ toàn bộ suy luận nội bộ cho người dùng."
+      },
+      {
+        "key": "C",
+        "text": "Function Calling chỉ dùng được khi không có vòng lặp."
+      },
+      {
+        "key": "D",
+        "text": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct và Function Calling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "TOOL-SETUP.md"
+      }
+    },
+    "tags": [
+      "ReAct và Function Calling",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Function Calling chỉ dùng được khi không có vòng lặp.”\n\nVề ReAct và Function Calling, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q024"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct loop",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ReAct loop”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool.",
+    "model_answer": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool. Đối chiếu `README.md` của lab Day03 và trang PDF 5, 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "ReAct loop",
+      "day03",
+      "method"
+    ],
+    "learning_unit": "D03-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần biết thời tiết trước khi đề xuất trang phục.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề ReAct loop: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D03-Q025"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct và Function Calling",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “ReAct và Function Calling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.",
+    "model_answer": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp. Khi nối với Budget & termination: Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call.",
+          "weight": 0.35
+        },
+        {
+          "text": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "TOOL-SETUP.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              10
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "ReAct và Function Calling",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm tranh luận rằng Function Calling thay thế hoàn toàn ReAct.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo ReAct và Function Calling, đồng thời xét Budget & termination. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q026"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thêm memory tự động biến mọi pipeline cố định thành agent."
+      },
+      {
+        "key": "B",
+        "text": "Agent luôn rẻ hơn một lần gọi LLM."
+      },
+      {
+        "key": "C",
+        "text": "Có một câu hỏi từ user là bắt buộc dựng multi-agent."
+      },
+      {
+        "key": "D",
+        "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "case_scenario"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Bài toán chỉ là trả lời FAQ cố định từ tài liệu có sẵn.\n\nKhi xử lý tình huống này theo Agentic fit, hướng nào phù hợp nhất?",
+    "id": "D03-Q027"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct và Function Calling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Function Calling chỉ dùng được khi không có vòng lặp."
+      },
+      {
+        "key": "B",
+        "text": "ReAct bắt buộc phải lộ toàn bộ suy luận nội bộ cho người dùng."
+      },
+      {
+        "key": "C",
+        "text": "Function Calling bảo đảm mọi task đã được thực thi thành công."
+      },
+      {
+        "key": "D",
+        "text": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct và Function Calling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "TOOL-SETUP.md"
+      }
+    },
+    "tags": [
+      "ReAct và Function Calling",
+      "day03",
+      "case_scenario"
+    ],
+    "learning_unit": "D03-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Nhóm tranh luận rằng Function Calling thay thế hoàn toàn ReAct.\n\nKhi xử lý tình huống này theo ReAct và Function Calling, hướng nào phù hợp nhất?",
+    "id": "D03-Q028"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Tool schema & validation",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Tool schema & validation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.",
+    "model_answer": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật.",
+          "weight": 0.45
+        },
+        {
+          "text": "Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Tool schema & validation",
+      "day03",
+      "explain"
+    ],
+    "learning_unit": "D03-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Tool schema & validation bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Cho phép model tự thêm bất kỳ tên tool nào.” là một hiểu lầm.",
+    "id": "D03-Q029"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agent call budget",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBudget còn 0,06 USD; mỗi vòng thêm một call giá 0,012 USD. Tối đa thêm bao nhiêu vòng nếu chỉ xét phí này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4 vòng"
+      },
+      {
+        "key": "B",
+        "text": "5 vòng"
+      },
+      {
+        "key": "C",
+        "text": "6 vòng"
+      },
+      {
+        "key": "D",
+        "text": "12 vòng"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "floor(0,06/0,012) = 5 vòng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Agent call budget",
+      "hypothetical"
+    ],
+    "learning_unit": "D03-C01",
+    "task": "calculate",
+    "id": "D03-Q030"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "ReAct và Function Calling",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu ReAct và Function Calling với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Function Calling bảo đảm mọi task đã được thực thi thành công."
+      },
+      {
+        "key": "C",
+        "text": "Hai khái niệm ở hai tầng khác nhau và có thể kết hợp."
+      },
+      {
+        "key": "D",
+        "text": "ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “ReAct và Function Calling”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Function Calling bảo đảm mọi task đã được thực thi thành công.” sai. ReAct là pattern vòng lặp; Function Calling là cơ chế model đề xuất tool call. Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hai khái niệm ở hai tầng khác nhau và có thể kết hợp.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "TOOL-SETUP.md"
+      }
+    },
+    "tags": [
+      "ReAct và Function Calling",
+      "day03",
+      "critique"
+    ],
+    "learning_unit": "D03-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Nhóm tranh luận rằng Function Calling thay thế hoàn toàn ReAct.\n\nTrong bản review về ReAct và Function Calling, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D03-Q031"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Budget & termination",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Budget & termination với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Vòng lặp vô hạn an toàn vì model sẽ tự biết khi nào đủ."
+      },
+      {
+        "key": "D",
+        "text": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & termination”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Vòng lặp vô hạn an toàn vì model sẽ tự biết khi nào đủ.” sai. Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & termination",
+      "day03",
+      "critique"
+    ],
+    "learning_unit": "D03-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent tiếp tục gọi tool lặp lại mà không tiến gần mục tiêu.\n\nTrong bản review về Budget & termination, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D03-Q032"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Tool schema & validation",
+    "options": [
+      {
+        "key": "A",
+        "text": "Coi lỗi validation là thành công và tạo dữ liệu thay thế."
+      },
+      {
+        "key": "B",
+        "text": "JSON parse được nghĩa là arguments chắc chắn đúng nghiệp vụ."
+      },
+      {
+        "key": "C",
+        "text": "Cho phép model tự thêm bất kỳ tên tool nào."
+      },
+      {
+        "key": "D",
+        "text": "Validate tên tool và arguments trước khi gọi dịch vụ thật."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Tool schema & validation”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Validate tên tool và arguments trước khi gọi dịch vụ thật. Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Schema rõ input, output và error mode giúp kiểm soát lỗi ở ranh giới.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          5,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Tool schema & validation",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Coi lỗi validation là thành công và tạo dữ liệu thay thế.”\n\nVề Tool schema & validation, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q033"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Budget & termination",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retry không cần giới hạn vì call thất bại luôn miễn phí."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ tính token của câu trả lời cuối khi lập budget."
+      },
+      {
+        "key": "C",
+        "text": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Vòng lặp vô hạn an toàn vì model sẽ tự biết khi nào đủ."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & termination”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng giới hạn số vòng, token, timeout và điều kiện dừng rõ ràng. Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lịch sử được đọc lại qua nhiều vòng có thể làm chi phí tăng nhanh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & termination",
+      "day03",
+      "define"
+    ],
+    "learning_unit": "D03-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Retry không cần giới hạn vì call thất bại luôn miễn phí.”\n\nVề Budget & termination, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D03-Q034"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Sequential tool latency",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHai tool phụ thuộc nhau mất 300 ms và 500 ms, chưa tính overhead. Tổng đường tool tối thiểu là bao nhiêu?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "500 ms"
+      },
+      {
+        "key": "B",
+        "text": "Phụ thuộc tuần tự nên latency cộng: 300+500 = 800 ms."
+      },
+      {
+        "key": "C",
+        "text": "800 ms"
+      },
+      {
+        "key": "D",
+        "text": "300 ms"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Phụ thuộc tuần tự nên latency cộng: 300+500 = 800 ms.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Sequential tool latency",
+      "hypothetical"
+    ],
+    "learning_unit": "D03-C02",
+    "task": "calculate",
+    "id": "D03-Q035"
+  },
+  {
+    "day": 3,
+    "phase": "GD1",
+    "topic": "Agentic fit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Agentic fit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo.",
+    "model_answer": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần. Multi-step, tool use và điều chỉnh theo observation phải tạo lợi ích có thể đo. Khi nối với ReAct loop: Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo. ReAct liên kết reasoning và acting theo phản hồi thay vì suy đoán kết quả tool. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Bắt đầu bằng chatbot retrieval; chỉ tăng tự chủ khi nhiệm vụ thực sự cần.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gọi tool, đọc observation rồi mới ra quyết định bước tiếp theo.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day03.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day03.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day03.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day03.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY03-Sheep-Prompt-Function-Calling-Tool-Design-MCP-",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Agentic fit",
+      "day03",
+      "design"
+    ],
+    "learning_unit": "D03-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bài toán chỉ là trả lời FAQ cố định từ tài liệu có sẵn.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Agentic fit, đồng thời xét ReAct loop. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D03-Q036"
+  }
+]

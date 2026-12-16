@@ -1,0 +1,2248 @@
+[
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Probe & shutdown với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe."
+      },
+      {
+        "key": "C",
+        "text": "Gộp mọi dependency vào liveness rồi restart khi bất kỳ dependency nào lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Restart không sửa được lỗi upstream và có thể khuếch đại sự cố."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Gộp mọi dependency vào liveness rồi restart khi bất kỳ dependency nào lỗi.” sai. Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "critique"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "LLM provider chậm tạm thời làm liveness thất bại và container restart liên tục.\n\nTrong bản review về Probe & shutdown, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D14-Q001"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Container & stateless service",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Container & stateless service”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.",
+    "model_answer": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy. Khi nối với Probe & shutdown: Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "MISSION_ANSWERS.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Container & stateless service",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent giữ session trong RAM rồi scale sang nhiều replica.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Container & stateless service, đồng thời xét Probe & shutdown. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q002"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "model_answer": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị.",
+          "weight": 0.45
+        },
+        {
+          "text": "Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "explain"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Benchmark công bằng bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Thay tập câu benchmark khi so bản trước và sau.” là một hiểu lầm.",
+    "id": "D14-Q003"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "model_answer": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost. Đối chiếu `README.md` của lab Day14 và trang PDF 33, 34. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "method"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bản sửa latency nhanh hơn nhưng quality giảm mạnh.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Benchmark công bằng: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D14-Q004"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Correlation & privacy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Correlation & privacy với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập."
+      },
+      {
+        "key": "C",
+        "text": "In toàn bộ credential vào trace để dễ debug auth."
+      },
+      {
+        "key": "D",
+        "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Correlation & privacy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “In toàn bộ credential vào trace để dễ debug auth.” sai. Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Correlation & privacy",
+      "day14",
+      "critique"
+    ],
+    "learning_unit": "D14-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một request đi qua retrieval, model và tool nhưng log không nối được.\n\nTrong bản review về Correlation & privacy, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D14-Q005"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Nearest-rank p95",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCó 100 latency đã sắp tăng. Theo nearest-rank, p95 ở vị trí nào (đếm từ 1)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "99"
+      },
+      {
+        "key": "B",
+        "text": "50"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "95"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "ceil(0,95×100)=95; nêu rõ quy ước vì thư viện có thể nội suy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          29
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Nearest-rank p95",
+      "hypothetical"
+    ],
+    "learning_unit": "D14-C02",
+    "task": "calculate",
+    "id": "D14-Q006"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố. Đối chiếu `MISSION_ANSWERS.md` của lab Day14 và trang PDF 11. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab MISSION_ANSWERS.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "method"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "LLM provider chậm tạm thời làm liveness thất bại và container restart liên tục.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Probe & shutdown: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D14-Q007"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Availability SLI",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n10.000 request đủ điều kiện, 9.950 là good. Availability bằng bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "9.950/10.000=99,5%; cần định nghĩa good trước đo.",
+    "model_answer": "99,5%. 9.950/10.000=99,5%; cần định nghĩa good trước đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 99,5%",
+          "weight": 0.45
+        },
+        {
+          "text": "9.950/10.000=99,5%; cần định nghĩa good trước đo.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          31
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Availability SLI",
+      "hypothetical"
+    ],
+    "learning_unit": "D14-C01",
+    "task": "calculate",
+    "id": "D14-Q008"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": [
+      {
+        "key": "A",
+        "text": "Startup probe và quality eval là cùng một kiểm tra."
+      },
+      {
+        "key": "B",
+        "text": "Không cần drain request trước SIGTERM."
+      },
+      {
+        "key": "C",
+        "text": "Gộp mọi dependency vào liveness rồi restart khi bất kỳ dependency nào lỗi."
+      },
+      {
+        "key": "D",
+        "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "case_lab"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "LLM provider chậm tạm thời làm liveness thất bại và container restart liên tục.\n\nKhi xử lý tình huống này theo Probe & shutdown, hướng nào phù hợp nhất?",
+    "id": "D14-Q009"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Container & stateless service",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tắt process ngay lập tức không thể làm mất request đang chạy."
+      },
+      {
+        "key": "B",
+        "text": "Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy."
+      },
+      {
+        "key": "C",
+        "text": "Container bảo đảm mọi session RAM tự đồng bộ."
+      },
+      {
+        "key": "D",
+        "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container & stateless service”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Container & stateless service",
+      "day14",
+      "multi_compare"
+    ],
+    "learning_unit": "D14-U01",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent giữ session trong RAM rồi scale sang nhiều replica.\n\nChọn tất cả nhận định đúng về Container & stateless service trong tình huống này.",
+    "id": "D14-Q010"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Container & stateless service",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Container & stateless service”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.",
+    "model_answer": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown.",
+          "weight": 0.45
+        },
+        {
+          "text": "Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Container & stateless service",
+      "day14",
+      "explain"
+    ],
+    "learning_unit": "D14-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Container & stateless service bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Tắt process ngay lập tức không thể làm mất request đang chạy.” là một hiểu lầm.",
+    "id": "D14-Q011"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Latency percentiles & histogram",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Latency percentiles & histogram với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối."
+      },
+      {
+        "key": "D",
+        "text": "p95 toàn hệ thống bằng trung bình p95 của từng replica."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Latency percentiles & histogram”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “p95 toàn hệ thống bằng trung bình p95 của từng replica.” sai. Xem p95/p99 và dùng histogram phù hợp cho latency phân phối. Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          20,
+          29
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "06-lab-complete/benchmark-observability/README.md"
+      }
+    },
+    "tags": [
+      "Latency percentiles & histogram",
+      "day14",
+      "critique"
+    ],
+    "learning_unit": "D14-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "p50 thấp nhưng một nhóm user chờ rất lâu.\n\nTrong bản review về Latency percentiles & histogram, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D14-Q012"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Metrics, logs, traces, eval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Metrics, logs, traces, eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.",
+    "model_answer": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng. Khi nối với Correlation & privacy: Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces.",
+          "weight": 0.35
+        },
+        {
+          "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              23,
+              25
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Metrics, logs, traces, eval",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "API trả 200 nhưng câu trả lời sai chính sách ngày càng nhiều.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Metrics, logs, traces, eval, đồng thời xét Correlation & privacy. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q013"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "model_answer": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost. Khi nối với Container & stateless service: Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              2,
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "CODE_LAB.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bản sửa latency nhanh hơn nhưng quality giảm mạnh.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Benchmark công bằng, đồng thời xét Container & stateless service. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q014"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe."
+      },
+      {
+        "key": "B",
+        "text": "Restart không sửa được lỗi upstream và có thể khuếch đại sự cố."
+      },
+      {
+        "key": "C",
+        "text": "Không cần drain request trước SIGTERM."
+      },
+      {
+        "key": "D",
+        "text": "Startup probe và quality eval là cùng một kiểm tra."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "multi_lab"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "LLM provider chậm tạm thời làm liveness thất bại và container restart liên tục.\n\nChọn tất cả nhận định đúng về Probe & shutdown trong tình huống này.",
+    "id": "D14-Q015"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thay tập câu benchmark khi so bản trước và sau."
+      },
+      {
+        "key": "B",
+        "text": "Có đủ test unit nghĩa là đã đo throughput thật."
+      },
+      {
+        "key": "C",
+        "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị."
+      },
+      {
+        "key": "D",
+        "text": "Tối ưu vận hành phải đọc đồng thời quality, latency và cost."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "multi_lab"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bản sửa latency nhanh hơn nhưng quality giảm mạnh.\n\nChọn tất cả nhận định đúng về Benchmark công bằng trong tình huống này.",
+    "id": "D14-Q016"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Correlation & privacy",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Correlation & privacy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "model_answer": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log.",
+          "weight": 0.45
+        },
+        {
+          "text": "Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Correlation & privacy",
+      "day14",
+      "explain"
+    ],
+    "learning_unit": "D14-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Correlation & privacy bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Đặt mỗi span một trace ID độc lập để truy vết end-to-end.” là một hiểu lầm.",
+    "id": "D14-Q017"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Metrics, logs, traces, eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eval chỉ cần trước deploy rồi bỏ trong vận hành."
+      },
+      {
+        "key": "B",
+        "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi log line tự tạo thành một distributed trace đầy đủ."
+      },
+      {
+        "key": "D",
+        "text": "Uptime 100% bảo đảm agent trả lời đúng 100%."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metrics, logs, traces, eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Metrics, logs, traces, eval",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Eval chỉ cần trước deploy rồi bỏ trong vận hành.”\n\nVề Metrics, logs, traces, eval, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q018"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Metrics, logs, traces, eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uptime 100% bảo đảm agent trả lời đúng 100%."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi log line tự tạo thành một distributed trace đầy đủ."
+      },
+      {
+        "key": "C",
+        "text": "Eval chỉ cần trước deploy rồi bỏ trong vận hành."
+      },
+      {
+        "key": "D",
+        "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metrics, logs, traces, eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Metrics, logs, traces, eval",
+      "day14",
+      "case_lab"
+    ],
+    "learning_unit": "D14-U03",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "API trả 200 nhưng câu trả lời sai chính sách ngày càng nhiều.\n\nKhi xử lý tình huống này theo Metrics, logs, traces, eval, hướng nào phù hợp nhất?",
+    "id": "D14-Q019"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "SLI, SLO & alert",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO & alert”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate. Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.",
+    "model_answer": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate. Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể. Khi nối với Benchmark công bằng: Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          31,
+          32
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              33,
+              34
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "SLI, SLO & alert",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Alert chỉ nhìn lỗi một phút nên báo động liên tục rồi bỏ sót sự cố dài.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo SLI, SLO & alert, đồng thời xét Benchmark công bằng. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q020"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe."
+      },
+      {
+        "key": "B",
+        "text": "Startup probe và quality eval là cùng một kiểm tra."
+      },
+      {
+        "key": "C",
+        "text": "Không cần drain request trước SIGTERM."
+      },
+      {
+        "key": "D",
+        "text": "Gộp mọi dependency vào liveness rồi restart khi bất kỳ dependency nào lỗi."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Startup probe và quality eval là cùng một kiểm tra.”\n\nVề Probe & shutdown, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q021"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có đủ test unit nghĩa là đã đo throughput thật."
+      },
+      {
+        "key": "B",
+        "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ lấy latency nhỏ nhất rồi bỏ các lần timeout."
+      },
+      {
+        "key": "D",
+        "text": "Thay tập câu benchmark khi so bản trước và sau."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có đủ test unit nghĩa là đã đo throughput thật.”\n\nVề Benchmark công bằng, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q022"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố. Khi nối với Metrics, logs, traces, eval: Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe.",
+          "weight": 0.35
+        },
+        {
+          "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              18,
+              20
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "CODE_LAB.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "LLM provider chậm tạm thời làm liveness thất bại và container restart liên tục.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Probe & shutdown, đồng thời xét Metrics, logs, traces, eval. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q023"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Metrics, logs, traces, eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Metrics, logs, traces, eval với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Uptime 100% bảo đảm agent trả lời đúng 100%."
+      },
+      {
+        "key": "D",
+        "text": "Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metrics, logs, traces, eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Uptime 100% bảo đảm agent trả lời đúng 100%.” sai. Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Metrics, logs, traces, eval",
+      "day14",
+      "critique"
+    ],
+    "learning_unit": "D14-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "API trả 200 nhưng câu trả lời sai chính sách ngày càng nhiều.\n\nTrong bản review về Metrics, logs, traces, eval, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D14-Q024"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Probe & shutdown",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Probe & shutdown”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "model_answer": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe. Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách liveness, readiness và startup theo đúng ý nghĩa của từng probe.",
+          "weight": 0.45
+        },
+        {
+          "text": "Restart không sửa được lỗi upstream và có thể khuếch đại sự cố.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "MISSION_ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Probe & shutdown",
+      "day14",
+      "explain"
+    ],
+    "learning_unit": "D14-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Probe & shutdown bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không cần drain request trước SIGTERM.” là một hiểu lầm.",
+    "id": "D14-Q025"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "SLI, SLO & alert",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi spike ngắn đều phải page bất kể ảnh hưởng budget."
+      },
+      {
+        "key": "B",
+        "text": "SLO và SLA là cùng một loại cam kết có hệ quả như nhau."
+      },
+      {
+        "key": "C",
+        "text": "Một threshold CPU duy nhất đủ cho mọi lỗi chất lượng agent."
+      },
+      {
+        "key": "D",
+        "text": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO & alert”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate. Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          31,
+          32
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO & alert",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một threshold CPU duy nhất đủ cho mọi lỗi chất lượng agent.”\n\nVề SLI, SLO & alert, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q026"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "SLI, SLO & alert",
+    "options": [
+      {
+        "key": "A",
+        "text": "SLO và SLA là cùng một loại cam kết có hệ quả như nhau."
+      },
+      {
+        "key": "B",
+        "text": "Mỗi spike ngắn đều phải page bất kể ảnh hưởng budget."
+      },
+      {
+        "key": "C",
+        "text": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate."
+      },
+      {
+        "key": "D",
+        "text": "Một threshold CPU duy nhất đủ cho mọi lỗi chất lượng agent."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “SLI, SLO & alert”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate. Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          31,
+          32
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "SLI, SLO & alert",
+      "day14",
+      "case_lab"
+    ],
+    "learning_unit": "D14-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Alert chỉ nhìn lỗi một phút nên báo động liên tục rồi bỏ sót sự cố dài.\n\nKhi xử lý tình huống này theo SLI, SLO & alert, hướng nào phù hợp nhất?",
+    "id": "D14-Q027"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Metrics, logs, traces, eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces."
+      },
+      {
+        "key": "B",
+        "text": "Eval chỉ cần trước deploy rồi bỏ trong vận hành."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi log line tự tạo thành một distributed trace đầy đủ."
+      },
+      {
+        "key": "D",
+        "text": "Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metrics, logs, traces, eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi chất lượng đầu ra bên cạnh metrics, logs và traces. Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hạ tầng khỏe không đồng nghĩa tác vụ AI còn đúng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Metrics, logs, traces, eval",
+      "day14",
+      "multi_lab"
+    ],
+    "learning_unit": "D14-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "API trả 200 nhưng câu trả lời sai chính sách ngày càng nhiều.\n\nChọn tất cả nhận định đúng về Metrics, logs, traces, eval trong tình huống này.",
+    "id": "D14-Q028"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Latency percentiles & histogram",
+    "options": [
+      {
+        "key": "A",
+        "text": "p95 thấp nghĩa không có request nào vượt ngưỡng."
+      },
+      {
+        "key": "B",
+        "text": "Histogram chỉ dùng để đếm tổng request."
+      },
+      {
+        "key": "C",
+        "text": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối."
+      },
+      {
+        "key": "D",
+        "text": "p95 toàn hệ thống bằng trung bình p95 của từng replica."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Latency percentiles & histogram”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối. Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          20,
+          29
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "06-lab-complete/benchmark-observability/README.md"
+      }
+    },
+    "tags": [
+      "Latency percentiles & histogram",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “p95 thấp nghĩa không có request nào vượt ngưỡng.”\n\nVề Latency percentiles & histogram, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q029"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Correlation & privacy",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Correlation & privacy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "model_answer": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập. Khi nối với Latency percentiles & histogram: Xem p95/p99 và dùng histogram phù hợp cho latency phân phối. Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log.",
+          "weight": 0.35
+        },
+        {
+          "text": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              20,
+              29
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "06-lab-complete/benchmark-observability/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Correlation & privacy",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một request đi qua retrieval, model và tool nhưng log không nối được.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Correlation & privacy, đồng thời xét Latency percentiles & histogram. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q030"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Trace critical path",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nĐường tuần tự gồm retrieve 120 ms, LLM 800 ms, tool 80 ms. Bỏ overhead, tổng latency là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "120+800+80=1.000 ms; không cộng nhánh ngoài critical path.",
+    "model_answer": "1.000 ms. 120+800+80=1.000 ms; không cộng nhánh ngoài critical path.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 1.000 ms",
+          "weight": 0.45
+        },
+        {
+          "text": "120+800+80=1.000 ms; không cộng nhánh ngoài critical path.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "INSTRUCTOR_GUIDE.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Trace critical path",
+      "hypothetical"
+    ],
+    "learning_unit": "D14-C03",
+    "task": "calculate",
+    "id": "D14-Q031"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Container & stateless service",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown."
+      },
+      {
+        "key": "B",
+        "text": "Container bảo đảm mọi session RAM tự đồng bộ."
+      },
+      {
+        "key": "C",
+        "text": "Sticky session luôn giải quyết được mọi yêu cầu scale và recovery."
+      },
+      {
+        "key": "D",
+        "text": "Tắt process ngay lập tức không thể làm mất request đang chạy."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container & stateless service”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Container & stateless service",
+      "day14",
+      "case_scenario"
+    ],
+    "learning_unit": "D14-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Agent giữ session trong RAM rồi scale sang nhiều replica.\n\nKhi xử lý tình huống này theo Container & stateless service, hướng nào phù hợp nhất?",
+    "id": "D14-Q032"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Latency percentiles & histogram",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Latency percentiles & histogram”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối. Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính.",
+    "model_answer": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối. Trung bình hoặc p50 có thể che tail latency; percentile không cộng tuyến tính. Khi nối với SLI, SLO & alert: Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate. Cảnh báo phải liên hệ mục tiêu dịch vụ và hành động cụ thể. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Xem p95/p99 và dùng histogram phù hợp cho latency phân phối.",
+          "weight": 0.35
+        },
+        {
+          "text": "Định nghĩa good events, error budget và xem nhiều cửa sổ burn rate.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          20,
+          29
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "06-lab-complete/benchmark-observability/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day14.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day14.pdf",
+            "pages": [
+              31,
+              32
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+            "file": "CODE_LAB.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Latency percentiles & histogram",
+      "day14",
+      "design"
+    ],
+    "learning_unit": "D14-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "p50 thấp nhưng một nhóm user chờ rất lâu.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Latency percentiles & histogram, đồng thời xét SLI, SLO & alert. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D14-Q033"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Correlation & privacy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Log càng nhiều raw data luôn càng tốt bất kể quyền lưu trữ."
+      },
+      {
+        "key": "B",
+        "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log."
+      },
+      {
+        "key": "C",
+        "text": "In toàn bộ credential vào trace để dễ debug auth."
+      },
+      {
+        "key": "D",
+        "text": "Đặt mỗi span một trace ID độc lập để truy vết end-to-end."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Correlation & privacy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Correlation & privacy",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Log càng nhiều raw data luôn càng tốt bất kể quyền lưu trữ.”\n\nVề Correlation & privacy, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q034"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị."
+      },
+      {
+        "key": "B",
+        "text": "Tối ưu vận hành phải đọc đồng thời quality, latency và cost."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Benchmark công bằng với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ lấy latency nhỏ nhất rồi bỏ các lần timeout."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chỉ lấy latency nhỏ nhất rồi bỏ các lần timeout.” sai. Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "critique"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Bản sửa latency nhanh hơn nhưng quality giảm mạnh.\n\nTrong bản review về Benchmark công bằng, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D14-Q035"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Benchmark công bằng",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có đủ test unit nghĩa là đã đo throughput thật."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ lấy latency nhỏ nhất rồi bỏ các lần timeout."
+      },
+      {
+        "key": "C",
+        "text": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị."
+      },
+      {
+        "key": "D",
+        "text": "Thay tập câu benchmark khi so bản trước và sau."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark công bằng”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đo cùng workload, điều kiện và quality gate trước khuyến nghị. Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tối ưu vận hành phải đọc đồng thời quality, latency và cost.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Benchmark công bằng",
+      "day14",
+      "case_scenario"
+    ],
+    "learning_unit": "D14-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Bản sửa latency nhanh hơn nhưng quality giảm mạnh.\n\nKhi xử lý tình huống này theo Benchmark công bằng, hướng nào phù hợp nhất?",
+    "id": "D14-Q036"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Container & stateless service",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tắt process ngay lập tức không thể làm mất request đang chạy."
+      },
+      {
+        "key": "B",
+        "text": "Container bảo đảm mọi session RAM tự đồng bộ."
+      },
+      {
+        "key": "C",
+        "text": "Sticky session luôn giải quyết được mọi yêu cầu scale và recovery."
+      },
+      {
+        "key": "D",
+        "text": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Container & stateless service”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa state cần dùng chung ra kho ngoài và kiểm graceful shutdown. Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Replica khác không tự thấy state cục bộ; request dài cần được xử lý khi deploy.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "CODE_LAB.md"
+      }
+    },
+    "tags": [
+      "Container & stateless service",
+      "day14",
+      "define"
+    ],
+    "learning_unit": "D14-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Container bảo đảm mọi session RAM tự đồng bộ.”\n\nVề Container & stateless service, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D14-Q037"
+  },
+  {
+    "day": 14,
+    "phase": "GD1",
+    "topic": "Correlation & privacy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đặt mỗi span một trace ID độc lập để truy vết end-to-end."
+      },
+      {
+        "key": "B",
+        "text": "Log càng nhiều raw data luôn càng tốt bất kể quyền lưu trữ."
+      },
+      {
+        "key": "C",
+        "text": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log."
+      },
+      {
+        "key": "D",
+        "text": "In toàn bộ credential vào trace để dễ debug auth."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Correlation & privacy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền correlation/trace context và redact dữ liệu nhạy cảm trước ghi log. Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trace phải nối các bước, đồng thời giới hạn nội dung được thu thập.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day14.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day14.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY14-NguyenBinhAn-2A202603606-Deployment-Benchmark-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Correlation & privacy",
+      "day14",
+      "case_lab"
+    ],
+    "learning_unit": "D14-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một request đi qua retrieval, model và tool nhưng log không nối được.\n\nKhi xử lý tình huống này theo Correlation & privacy, hướng nào phù hợp nhất?",
+    "id": "D14-Q038"
+  }
+]

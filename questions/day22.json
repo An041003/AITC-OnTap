@@ -1,0 +1,2199 @@
+[
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefix caching",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sắp xếp lại prompt luôn không cần kiểm output và quyền dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Đổi một token đầu vẫn luôn giữ cache hit toàn bộ prefix."
+      },
+      {
+        "key": "C",
+        "text": "Prompt caching và semantic caching là cùng một cơ chế."
+      },
+      {
+        "key": "D",
+        "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prefix caching”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefix caching",
+      "day22",
+      "case_lab"
+    ],
+    "learning_unit": "D22-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Mỗi prompt đặt timestamp thay đổi ở đầu trước đoạn system dài giống nhau.\n\nKhi xử lý tình huống này theo Prefix caching, hướng nào phù hợp nhất?",
+    "id": "D22-Q001"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "TPOT",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nToken đầu lúc 0,5s, token thứ 101 lúc 2,5s; các token đều nhịp. TPOT trung bình là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 ms"
+      },
+      {
+        "key": "B",
+        "text": "25 ms"
+      },
+      {
+        "key": "C",
+        "text": "20 ms"
+      },
+      {
+        "key": "D",
+        "text": "2.000 ms"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(2,5−0,5)/(101−1)=0,02s=20 ms.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "TPOT",
+      "hypothetical"
+    ],
+    "learning_unit": "D22-C02",
+    "task": "calculate",
+    "id": "D22-Q002"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefill, decode, TTFT, TPOT",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prefill, decode, TTFT, TPOT”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+    "model_answer": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau. Khi nối với Quantization & quality gate: Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế. Nén weights, activations hay KV tác động các tài nguyên khác nhau. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              11,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Prefill, decode, TTFT, TPOT",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Token đầu chậm nhưng nhịp token sau đều và nhanh.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Prefill, decode, TTFT, TPOT, đồng thời xét Quantization & quality gate. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q003"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefill, decode, TTFT, TPOT",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau."
+      },
+      {
+        "key": "B",
+        "text": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ đo end-to-end là biết chính xác bottleneck nằm ở đâu."
+      },
+      {
+        "key": "D",
+        "text": "Giảm weights luôn làm prefill và decode nhanh cùng tỷ lệ."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prefill, decode, TTFT, TPOT”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefill, decode, TTFT, TPOT",
+      "day22",
+      "multi_compare"
+    ],
+    "learning_unit": "D22-U02",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Token đầu chậm nhưng nhịp token sau đều và nhanh.\n\nChọn tất cả nhận định đúng về Prefill, decode, TTFT, TPOT trong tình huống này.",
+    "id": "D22-Q004"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Quantization & quality gate",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Quantization & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế. Nén weights, activations hay KV tác động các tài nguyên khác nhau.",
+    "model_answer": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế. Nén weights, activations hay KV tác động các tài nguyên khác nhau. Khi nối với KV cache sizing: Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          11,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              7,
+              14
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Quantization & quality gate",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Q4 nhỏ hơn Q8 nhưng một nhóm câu trả lời chất lượng giảm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Quantization & quality gate, đồng thời xét KV cache sizing. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q005"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Goodput dưới SLO",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput."
+      },
+      {
+        "key": "B",
+        "text": "Tăng request/s luôn đồng nghĩa goodput tăng."
+      },
+      {
+        "key": "C",
+        "text": "Không cần tính timeout vì nó không tạo output token."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ số tokens/s tự đủ xác nhận chất lượng câu trả lời."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Goodput dưới SLO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Goodput dưới SLO",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ số tokens/s tự đủ xác nhận chất lượng câu trả lời.”\n\nVề Goodput dưới SLO, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q006"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Concurrency & knee",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Concurrency & knee”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "model_answer": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần. Khi nối với Engine & architecture support: Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              10,
+              19
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Concurrency & knee",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tăng slot lúc đầu tăng goodput, sau đó p95 vượt SLO.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Concurrency & knee, đồng thời xét Engine & architecture support. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q007"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Goodput",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTrong 10 giây, 100 request hoàn tất; 80 vừa đúng chất lượng vừa trong SLO. Goodput theo định nghĩa này bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80 req/s"
+      },
+      {
+        "key": "B",
+        "text": "10 req/s"
+      },
+      {
+        "key": "C",
+        "text": "0,8 req/s"
+      },
+      {
+        "key": "D",
+        "text": "8 req/s"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "80/10=8; raw completion throughput=100/10=10 req/s.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Goodput",
+      "hypothetical"
+    ],
+    "learning_unit": "D22-C03",
+    "task": "calculate",
+    "id": "D22-Q008"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Quantization & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Model file giảm một nửa bảo đảm latency giảm một nửa."
+      },
+      {
+        "key": "B",
+        "text": "Ít bit hơn luôn không thay đổi output distribution."
+      },
+      {
+        "key": "C",
+        "text": "Có KLD thấp trên một mẫu là đủ bỏ mọi đánh giá tác vụ."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quantization & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế. Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          11,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quantization & quality gate",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có KLD thấp trên một mẫu là đủ bỏ mọi đánh giá tác vụ.”\n\nVề Quantization & quality gate, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q009"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Concurrency & knee",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa."
+      },
+      {
+        "key": "B",
+        "text": "Request timeout nên bị bỏ khỏi workload khi chọn cấu hình."
+      },
+      {
+        "key": "C",
+        "text": "Tăng slot vô hạn luôn tăng số task đạt SLO."
+      },
+      {
+        "key": "D",
+        "text": "Knee của máy khác áp dụng chính xác cho máy mình."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Concurrency & knee”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Concurrency & knee",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Request timeout nên bị bỏ khỏi workload khi chọn cấu hình.”\n\nVề Concurrency & knee, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q010"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc."
+      },
+      {
+        "key": "C",
+        "text": "Mọi engine đều hỗ trợ mọi model có cùng số chiều embedding."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Engine & architecture support với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi engine đều hỗ trợ mọi model có cùng số chiều embedding.” sai. Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "critique"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một model có định dạng tương thích nhưng engine chưa hỗ trợ cơ chế attention của nó.\n\nTrong bản review về Engine & architecture support, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D22-Q011"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefix caching",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prefix caching”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.",
+    "model_answer": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit. Đối chiếu `README.md` của lab Day22 và trang PDF 15. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefix caching",
+      "day22",
+      "method"
+    ],
+    "learning_unit": "D22-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Mỗi prompt đặt timestamp thay đổi ở đầu trước đoạn system dài giống nhau.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Prefix caching: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D22-Q012"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Goodput dưới SLO",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tăng request/s luôn đồng nghĩa goodput tăng."
+      },
+      {
+        "key": "B",
+        "text": "Không cần tính timeout vì nó không tạo output token."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ số tokens/s tự đủ xác nhận chất lượng câu trả lời."
+      },
+      {
+        "key": "D",
+        "text": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Goodput dưới SLO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Goodput dưới SLO",
+      "day22",
+      "case_scenario"
+    ],
+    "learning_unit": "D22-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Cấu hình có tokens/s cao nhưng nhiều request vượt ngưỡng TTFT.\n\nKhi xử lý tình huống này theo Goodput dưới SLO, hướng nào phù hợp nhất?",
+    "id": "D22-Q013"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Goodput dưới SLO",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Goodput dưới SLO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém.",
+    "model_answer": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém. Khi nối với Prefill, decode, TTFT, TPOT: Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              4,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Goodput dưới SLO",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Cấu hình có tokens/s cao nhưng nhiều request vượt ngưỡng TTFT.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Goodput dưới SLO, đồng thời xét Prefill, decode, TTFT, TPOT. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q014"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Goodput dưới SLO",
+    "options": [
+      {
+        "key": "A",
+        "text": "Throughput cao có thể kèm queue dài và user experience kém."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Goodput dưới SLO với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput."
+      },
+      {
+        "key": "D",
+        "text": "Tăng request/s luôn đồng nghĩa goodput tăng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Goodput dưới SLO”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tăng request/s luôn đồng nghĩa goodput tăng.” sai. Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Throughput cao có thể kèm queue dài và user experience kém.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Goodput dưới SLO",
+      "day22",
+      "critique"
+    ],
+    "learning_unit": "D22-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Cấu hình có tokens/s cao nhưng nhiều request vượt ngưỡng TTFT.\n\nTrong bản review về Goodput dưới SLO, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D22-Q015"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefill, decode, TTFT, TPOT",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng."
+      },
+      {
+        "key": "B",
+        "text": "Giảm weights luôn làm prefill và decode nhanh cùng tỷ lệ."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ đo end-to-end là biết chính xác bottleneck nằm ở đâu."
+      },
+      {
+        "key": "D",
+        "text": "TTFT chính là thời gian giữa mọi cặp token output."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prefill, decode, TTFT, TPOT”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefill, decode, TTFT, TPOT",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ đo end-to-end là biết chính xác bottleneck nằm ở đâu.”\n\nVề Prefill, decode, TTFT, TPOT, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q016"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefix caching",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prompt caching và semantic caching là cùng một cơ chế."
+      },
+      {
+        "key": "B",
+        "text": "Sắp xếp lại prompt luôn không cần kiểm output và quyền dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp."
+      },
+      {
+        "key": "D",
+        "text": "Đổi một token đầu vẫn luôn giữ cache hit toàn bộ prefix."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prefix caching”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefix caching",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Sắp xếp lại prompt luôn không cần kiểm output và quyền dữ liệu.”\n\nVề Prefix caching, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q017"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Memory slots",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nVRAM 24 GiB; weights 8 GiB, overhead 4 GiB; mỗi slot cần 2 GiB KV. Tối đa bao nhiêu slot theo budget thô?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 slot"
+      },
+      {
+        "key": "B",
+        "text": "floor((24−8−4)/2)=6; chưa chứng minh cấu hình đạt SLO."
+      },
+      {
+        "key": "C",
+        "text": "6 slot"
+      },
+      {
+        "key": "D",
+        "text": "12 slot"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "floor((24−8−4)/2)=6; chưa chứng minh cấu hình đạt SLO.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Memory slots",
+      "hypothetical"
+    ],
+    "learning_unit": "D22-C04",
+    "task": "calculate",
+    "id": "D22-Q018"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV total slots",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nKV 128 KiB/token, 8.192 token/slot và 4 slot đầy. Tổng KV là bao nhiêu GiB?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,5 GiB"
+      },
+      {
+        "key": "B",
+        "text": "1 GiB"
+      },
+      {
+        "key": "C",
+        "text": "8 GiB"
+      },
+      {
+        "key": "D",
+        "text": "4 GiB"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "128 KiB×8.192×4=4 GiB; không tính thêm weights vào kết quả này.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "KV total slots",
+      "hypothetical"
+    ],
+    "learning_unit": "D22-C01",
+    "task": "calculate",
+    "id": "D22-Q019"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV cache sizing",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “KV cache sizing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.",
+    "model_answer": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot.",
+          "weight": 0.45
+        },
+        {
+          "text": "KV của mỗi session tăng theo token; weights thường được chia sẻ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          7,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "KV cache sizing",
+      "day22",
+      "explain"
+    ],
+    "learning_unit": "D22-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc KV cache sizing bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “GQA có cùng số KV head với mọi kiến trúc MHA.” là một hiểu lầm.",
+    "id": "D22-Q020"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV cache sizing",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi slot tăng không ảnh hưởng tổng KV đang dùng."
+      },
+      {
+        "key": "B",
+        "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot."
+      },
+      {
+        "key": "C",
+        "text": "GQA có cùng số KV head với mọi kiến trúc MHA."
+      },
+      {
+        "key": "D",
+        "text": "KV của mỗi session tăng theo token; weights thường được chia sẻ."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “KV cache sizing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          7,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "KV cache sizing",
+      "day22",
+      "multi_lab"
+    ],
+    "learning_unit": "D22-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tăng context hoặc số slot làm server hết bộ nhớ dù weights không đổi.\n\nChọn tất cả nhận định đúng về KV cache sizing trong tình huống này.",
+    "id": "D22-Q021"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefill, decode, TTFT, TPOT",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prefill, decode, TTFT, TPOT”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+    "model_answer": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng. Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân tách prefill/queue khỏi decode; đo TTFT và TPOT riêng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Hai pha có đặc tính compute/memory và biểu hiện latency khác nhau.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          4,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefill, decode, TTFT, TPOT",
+      "day22",
+      "explain"
+    ],
+    "learning_unit": "D22-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Prefill, decode, TTFT, TPOT bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Giảm weights luôn làm prefill và decode nhanh cùng tỷ lệ.” là một hiểu lầm.",
+    "id": "D22-Q022"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV cache sizing",
+    "options": [
+      {
+        "key": "A",
+        "text": "KV chỉ phụ thuộc số tham số model file."
+      },
+      {
+        "key": "B",
+        "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot."
+      },
+      {
+        "key": "C",
+        "text": "GQA có cùng số KV head với mọi kiến trúc MHA."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi slot tăng không ảnh hưởng tổng KV đang dùng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “KV cache sizing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          7,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "KV cache sizing",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mỗi slot tăng không ảnh hưởng tổng KV đang dùng.”\n\nVề KV cache sizing, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q023"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Thông số TFLOPS đủ quyết định engine tối ưu cho decode."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần test một prompt ngắn để chứng minh mọi context length."
+      },
+      {
+        "key": "D",
+        "text": "Mọi engine đều hỗ trợ mọi model có cùng số chiều embedding."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "case_lab"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một model có định dạng tương thích nhưng engine chưa hỗ trợ cơ chế attention của nó.\n\nKhi xử lý tình huống này theo Engine & architecture support, hướng nào phù hợp nhất?",
+    "id": "D22-Q024"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV cache sizing",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “KV cache sizing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.",
+    "model_answer": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ. Khi nối với Prefix caching: Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          7,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "KV cache sizing",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tăng context hoặc số slot làm server hết bộ nhớ dù weights không đổi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo KV cache sizing, đồng thời xét Prefix caching. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q025"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Concurrency & knee",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Concurrency & knee”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "model_answer": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa.",
+          "weight": 0.45
+        },
+        {
+          "text": "Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Concurrency & knee",
+      "day22",
+      "explain"
+    ],
+    "learning_unit": "D22-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Concurrency & knee bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Tăng slot vô hạn luôn tăng số task đạt SLO.” là một hiểu lầm.",
+    "id": "D22-Q026"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc. Đối chiếu `README.md` của lab Day22 và trang PDF 10, 19. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "method"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một model có định dạng tương thích nhưng engine chưa hỗ trợ cơ chế attention của nó.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Engine & architecture support: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D22-Q027"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Concurrency & knee",
+    "options": [
+      {
+        "key": "A",
+        "text": "Request timeout nên bị bỏ khỏi workload khi chọn cấu hình."
+      },
+      {
+        "key": "B",
+        "text": "Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần."
+      },
+      {
+        "key": "C",
+        "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa."
+      },
+      {
+        "key": "D",
+        "text": "Tăng slot vô hạn luôn tăng số task đạt SLO."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Concurrency & knee”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Concurrency & knee",
+      "day22",
+      "multi_compare"
+    ],
+    "learning_unit": "D22-U06",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Tăng slot lúc đầu tăng goodput, sau đó p95 vượt SLO.\n\nChọn tất cả nhận định đúng về Concurrency & knee trong tình huống này.",
+    "id": "D22-Q028"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc."
+      },
+      {
+        "key": "B",
+        "text": "Thông số TFLOPS đủ quyết định engine tối ưu cho decode."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần test một prompt ngắn để chứng minh mọi context length."
+      },
+      {
+        "key": "D",
+        "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "multi_compare"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Một model có định dạng tương thích nhưng engine chưa hỗ trợ cơ chế attention của nó.\n\nChọn tất cả nhận định đúng về Engine & architecture support trong tình huống này.",
+    "id": "D22-Q029"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefix caching",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prompt caching và semantic caching là cùng một cơ chế."
+      },
+      {
+        "key": "B",
+        "text": "Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit."
+      },
+      {
+        "key": "C",
+        "text": "Sắp xếp lại prompt luôn không cần kiểm output và quyền dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prefix caching”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prefix caching",
+      "day22",
+      "multi_lab"
+    ],
+    "learning_unit": "D22-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Mỗi prompt đặt timestamp thay đổi ở đầu trước đoạn system dài giống nhau.\n\nChọn tất cả nhận định đúng về Prefix caching trong tình huống này.",
+    "id": "D22-Q030"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc. Khi nối với Goodput dưới SLO: Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput. Throughput cao có thể kèm queue dài và user experience kém. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn lượng request thành công đáp ứng SLO thay vì chỉ tối đa raw throughput.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              2,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một model có định dạng tương thích nhưng engine chưa hỗ trợ cơ chế attention của nó.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Engine & architecture support, đồng thời xét Goodput dưới SLO. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q031"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Quantization & quality gate",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Nén weights, activations hay KV tác động các tài nguyên khác nhau."
+      },
+      {
+        "key": "C",
+        "text": "Có KLD thấp trên một mẫu là đủ bỏ mọi đánh giá tác vụ."
+      },
+      {
+        "key": "D",
+        "text": "Model file giảm một nửa bảo đảm latency giảm một nửa."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Quantization & quality gate”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ ship quant khi qua gate chất lượng và có lợi trên máy/workload thực tế. Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Nén weights, activations hay KV tác động các tài nguyên khác nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Nén weights, activations hay KV tác động các tài nguyên khác nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          11,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Quantization & quality gate",
+      "day22",
+      "multi_compare"
+    ],
+    "learning_unit": "D22-U03",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Q4 nhỏ hơn Q8 nhưng một nhóm câu trả lời chất lượng giảm.\n\nChọn tất cả nhận định đúng về Quantization & quality gate trong tình huống này.",
+    "id": "D22-Q032"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Prefix caching",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prefix caching”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit.",
+    "model_answer": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp. Cache reuse cần prefix token phù hợp; tương đương ngữ nghĩa chưa đủ exact hit. Khi nối với Concurrency & knee: Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đưa prefix ổn định lên đầu và phần biến động xuống sau khi phù hợp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day22.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day22.pdf",
+            "pages": [
+              3,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Prefix caching",
+      "day22",
+      "design"
+    ],
+    "learning_unit": "D22-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Mỗi prompt đặt timestamp thay đổi ở đầu trước đoạn system dài giống nhau.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Prefix caching, đồng thời xét Concurrency & knee. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D22-Q033"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Concurrency & knee",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Concurrency & knee”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần.",
+    "model_answer": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa. Nhiều concurrency hơn có thể chỉ kéo dài queue khi tài nguyên đã chạm trần. Đối chiếu `README.md` của lab Day22 và trang PDF 3, 16. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét tải, xác định knee và chọn cấu hình có headroom trước bão hòa.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          3,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Concurrency & knee",
+      "day22",
+      "method"
+    ],
+    "learning_unit": "D22-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tăng slot lúc đầu tăng goodput, sau đó p95 vượt SLO.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Concurrency & knee: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D22-Q034"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể.",
+          "weight": 0.45
+        },
+        {
+          "text": "Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "explain"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Engine & architecture support bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Thông số TFLOPS đủ quyết định engine tối ưu cho decode.” là một hiểu lầm.",
+    "id": "D22-Q035"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "KV cache sizing",
+    "options": [
+      {
+        "key": "A",
+        "text": "KV chỉ phụ thuộc số tham số model file."
+      },
+      {
+        "key": "B",
+        "text": "GQA có cùng số KV head với mọi kiến trúc MHA."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi slot tăng không ảnh hưởng tổng KV đang dùng."
+      },
+      {
+        "key": "D",
+        "text": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “KV cache sizing”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính KV theo layer, KV head, head dimension, bytes, token và số slot. KV của mỗi session tăng theo token; weights thường được chia sẻ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: KV của mỗi session tăng theo token; weights thường được chia sẻ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          7,
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "KV cache sizing",
+      "day22",
+      "case_lab"
+    ],
+    "learning_unit": "D22-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tăng context hoặc số slot làm server hết bộ nhớ dù weights không đổi.\n\nKhi xử lý tình huống này theo KV cache sizing, hướng nào phù hợp nhất?",
+    "id": "D22-Q036"
+  },
+  {
+    "day": 22,
+    "phase": "GD2-T2",
+    "topic": "Engine & architecture support",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Mọi engine đều hỗ trợ mọi model có cùng số chiều embedding."
+      },
+      {
+        "key": "C",
+        "text": "Thông số TFLOPS đủ quyết định engine tối ưu cho decode."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần test một prompt ngắn để chứng minh mọi context length."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Engine & architecture support”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghim engine/model/config và kiểm thực thi, context, quant, cache trên bản cụ thể. Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đọc được weights chưa chứng minh tối ưu hay đúng toàn bộ kiến trúc.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day22.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day22.pdf",
+        "pages": [
+          10,
+          19
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-DAY22-NguyenBinhAn-2A202603606-Model-Serving",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Engine & architecture support",
+      "day22",
+      "define"
+    ],
+    "learning_unit": "D22-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ cần test một prompt ngắn để chứng minh mọi context length.”\n\nVề Engine & architecture support, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D22-Q037"
+  }
+]

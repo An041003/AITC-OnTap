@@ -1,0 +1,20 @@
+# Local learning state and credentials
+submissions/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / editor / OS files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Generated validation metadata
+questions/bank_stats.json

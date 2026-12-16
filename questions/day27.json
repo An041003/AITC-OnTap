@@ -1,0 +1,2017 @@
+[
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Visibility & attribution",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Visibility & attribution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+    "model_answer": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model.",
+          "weight": 0.45
+        },
+        {
+          "text": "Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Visibility & attribution",
+      "day27",
+      "explain"
+    ],
+    "learning_unit": "D27-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Visibility & attribution bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Bỏ call thiếu tag ra khỏi ledger rồi báo tổng đã đối soát.” là một hiểu lầm.",
+    "id": "D27-Q001"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Unit economics cho agent",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Unit economics cho agent”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+    "model_answer": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ. Khi nối với Visibility & attribution: Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "exercises/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Unit economics cho agent",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent có cost/call thấp nhưng resolution thấp và review đắt.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Unit economics cho agent, đồng thời xét Visibility & attribution. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q002"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Capacity economics",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Capacity economics”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.",
+    "model_answer": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity.",
+          "weight": 0.45
+        },
+        {
+          "text": "Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Capacity economics",
+      "day27",
+      "explain"
+    ],
+    "learning_unit": "D27-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Capacity economics bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Giá giờ rẻ tự chứng minh chi phí mỗi việc thành công thấp hơn.” là một hiểu lầm.",
+    "id": "D27-Q003"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.",
+    "model_answer": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ. Khi nối với Unit economics cho agent: Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "exercises/README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một thay đổi giảm token nhưng chất lượng trên nhóm khó giảm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Budget & validated cost cuts, đồng thời xét Unit economics cho agent. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q004"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Unit economics cho agent",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Unit economics cho agent”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+    "model_answer": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ. Đối chiếu `exercises/README.md` của lab Day27 và trang PDF 3, 4. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab exercises/README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Unit economics cho agent",
+      "day27",
+      "method"
+    ],
+    "learning_unit": "D27-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent có cost/call thấp nhưng resolution thấp và review đắt.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Unit economics cho agent: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D27-Q005"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling & cost observability",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng."
+      },
+      {
+        "key": "B",
+        "text": "Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic."
+      },
+      {
+        "key": "C",
+        "text": "Sampling 0% mọi error vẫn đủ điều tra sự cố hiếm."
+      },
+      {
+        "key": "D",
+        "text": "Dùng user_id làm metric label luôn không có rủi ro cardinality."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sampling & cost observability”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Sampling & cost observability",
+      "day27",
+      "multi_lab"
+    ],
+    "learning_unit": "D27-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Log volume lớn nhưng lỗi hiếm cần được giữ để điều tra.\n\nChọn tất cả nhận định đúng về Sampling & cost observability trong tình huống này.",
+    "id": "D27-Q006"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Model cascade & Pareto",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Model cascade & Pareto”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.",
+    "model_answer": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality. Khi nối với Sampling & cost observability: Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate.",
+          "weight": 0.35
+        },
+        {
+          "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "exercises/ANSWERS.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Model cascade & Pareto",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Model nhỏ xử lý ca dễ, model lớn xử lý ca không chắc.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Model cascade & Pareto, đồng thời xét Sampling & cost observability. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q007"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Capacity economics",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity."
+      },
+      {
+        "key": "B",
+        "text": "Không cần recovery plan vì mọi batch có thể chạy lại miễn phí."
+      },
+      {
+        "key": "C",
+        "text": "Giá giờ rẻ tự chứng minh chi phí mỗi việc thành công thấp hơn."
+      },
+      {
+        "key": "D",
+        "text": "Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Capacity economics”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Capacity economics",
+      "day27",
+      "multi_lab"
+    ],
+    "learning_unit": "D27-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Đội chọn Spot để giảm tiền nhưng workload có thể bị ngắt.\n\nChọn tất cả nhận định đúng về Capacity economics trong tình huống này.",
+    "id": "D27-Q008"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Model cascade & Pareto",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate."
+      },
+      {
+        "key": "B",
+        "text": "Một điểm bị trội vẫn là Pareto chỉ vì tên model mới hơn."
+      },
+      {
+        "key": "C",
+        "text": "Cấu hình rẻ nhất luôn phải chọn dù resolution thấp hơn chuẩn."
+      },
+      {
+        "key": "D",
+        "text": "Ngưỡng confidence tự bảo đảm model không bao giờ tự tin sai."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Model cascade & Pareto”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Model cascade & Pareto",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một điểm bị trội vẫn là Pareto chỉ vì tên model mới hơn.”\n\nVề Model cascade & Pareto, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q009"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Prompt và semantic cache",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cache không cần invalidation vì mọi policy giữ nguyên vĩnh viễn."
+      },
+      {
+        "key": "B",
+        "text": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL."
+      },
+      {
+        "key": "C",
+        "text": "Similarity cao cho phép dùng cache của tenant khác."
+      },
+      {
+        "key": "D",
+        "text": "Prompt caching trả lại toàn bộ đáp án cũ mà không gọi model."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt và semantic cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL. Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt và semantic cache",
+      "day27",
+      "case_scenario"
+    ],
+    "learning_unit": "D27-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hai câu hỏi cùng ý nhưng token khác nhau cần cân nhắc reuse câu trả lời.\n\nKhi xử lý tình huống này theo Prompt và semantic cache, hướng nào phù hợp nhất?",
+    "id": "D27-Q010"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling & cost observability",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lấy 10% log rồi coi tổng sample là tổng chi phí thật."
+      },
+      {
+        "key": "B",
+        "text": "Dùng user_id làm metric label luôn không có rủi ro cardinality."
+      },
+      {
+        "key": "C",
+        "text": "Sampling 0% mọi error vẫn đủ điều tra sự cố hiếm."
+      },
+      {
+        "key": "D",
+        "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sampling & cost observability”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Sampling & cost observability",
+      "day27",
+      "case_lab"
+    ],
+    "learning_unit": "D27-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Log volume lớn nhưng lỗi hiếm cần được giữ để điều tra.\n\nKhi xử lý tình huống này theo Sampling & cost observability, hướng nào phù hợp nhất?",
+    "id": "D27-Q011"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling & cost observability",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Sampling & cost observability”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.",
+    "model_answer": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic. Đối chiếu `exercises/ANSWERS.md` của lab Day27 và trang PDF 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab exercises/ANSWERS.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Sampling & cost observability",
+      "day27",
+      "method"
+    ],
+    "learning_unit": "D27-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Log volume lớn nhưng lỗi hiếm cần được giữ để điều tra.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Sampling & cost observability: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D27-Q012"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Unit economics cho agent",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Unit economics cho agent”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+    "model_answer": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost.",
+          "weight": 0.45
+        },
+        {
+          "text": "Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Unit economics cho agent",
+      "day27",
+      "explain"
+    ],
+    "learning_unit": "D27-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Unit economics cho agent bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Ticket thất bại không đóng góp gì vào tổng chi phí.” là một hiểu lầm.",
+    "id": "D27-Q013"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling & cost observability",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Sampling & cost observability”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.",
+    "model_answer": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic. Khi nối với Capacity economics: Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              10
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Sampling & cost observability",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Log volume lớn nhưng lỗi hiếm cần được giữ để điều tra.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Sampling & cost observability, đồng thời xét Capacity economics. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q014"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budget trong slide tự chặn được call thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime."
+      },
+      {
+        "key": "C",
+        "text": "Cần đối chiếu Budget & validated cost cuts với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "D",
+        "text": "Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Budget trong slide tự chặn được call thực tế.” sai. Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "critique"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một thay đổi giảm token nhưng chất lượng trên nhóm khó giảm.\n\nTrong bản review về Budget & validated cost cuts, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D27-Q015"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Cost per resolved",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTổng ledger là 50 USD, 200 ticket resolved đúng rubric. Unit cost bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "250 USD/ticket"
+      },
+      {
+        "key": "B",
+        "text": "0,025 USD/ticket"
+      },
+      {
+        "key": "C",
+        "text": "0,25 USD/ticket"
+      },
+      {
+        "key": "D",
+        "text": "4 USD/ticket"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "50/200=0,25; mẫu số là resolved, không phải calls.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ex01_unit_economics/README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cost per resolved",
+      "hypothetical"
+    ],
+    "learning_unit": "D27-C03",
+    "task": "calculate",
+    "id": "D27-Q016"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Capacity economics",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity."
+      },
+      {
+        "key": "B",
+        "text": "Giá giờ rẻ tự chứng minh chi phí mỗi việc thành công thấp hơn."
+      },
+      {
+        "key": "C",
+        "text": "Không cần recovery plan vì mọi batch có thể chạy lại miễn phí."
+      },
+      {
+        "key": "D",
+        "text": "Spot luôn có cùng độ liên tục với capacity được giữ cố định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Capacity economics”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Capacity economics",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần recovery plan vì mọi batch có thể chạy lại miễn phí.”\n\nVề Capacity economics, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q017"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Cascade expected cost",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMọi request gọi model nhỏ phí 0,002 USD; 25% còn gọi model lớn phí 0,02 USD. Expected token cost là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,007 USD"
+      },
+      {
+        "key": "B",
+        "text": "0,0025 USD"
+      },
+      {
+        "key": "C",
+        "text": "0,022 USD"
+      },
+      {
+        "key": "D",
+        "text": "0,005 USD"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "0,002+0,25×0,02=0,007; chưa human/rework cost.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cascade expected cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D27-C02",
+    "task": "calculate",
+    "id": "D27-Q018"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Semantic cache expected cost",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHit 40% có phí lookup 0,001 USD; miss 60% tốn cả lookup 0,001 và LLM 0,02 USD. Expected cost/request là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "0,001+0,6×0,02=0,013; lookup áp dụng cả hit và miss.",
+    "model_answer": "0,013 USD. 0,001+0,6×0,02=0,013; lookup áp dụng cả hit và miss.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,013 USD",
+          "weight": 0.45
+        },
+        {
+          "text": "0,001+0,6×0,02=0,013; lookup áp dụng cả hit và miss.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Semantic cache expected cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D27-C01",
+    "task": "calculate",
+    "id": "D27-Q019"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Prompt và semantic cache",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Prompt và semantic cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL. Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.",
+    "model_answer": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL. Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity. Khi nối với Model cascade & Pareto: Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL.",
+          "weight": 0.35
+        },
+        {
+          "text": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              7,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Prompt và semantic cache",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai câu hỏi cùng ý nhưng token khác nhau cần cân nhắc reuse câu trả lời.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Prompt và semantic cache, đồng thời xét Model cascade & Pareto. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q020"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling & cost observability",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lấy 10% log rồi coi tổng sample là tổng chi phí thật."
+      },
+      {
+        "key": "B",
+        "text": "Dùng user_id làm metric label luôn không có rủi ro cardinality."
+      },
+      {
+        "key": "C",
+        "text": "Sampling 0% mọi error vẫn đủ điều tra sự cố hiếm."
+      },
+      {
+        "key": "D",
+        "text": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Sampling & cost observability”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Sampling có mục tiêu, giữ event quan trọng và biết cách ước lượng tổng. Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tổng raw của sample không mặc nhiên là tổng toàn bộ traffic.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      }
+    },
+    "tags": [
+      "Sampling & cost observability",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dùng user_id làm metric label luôn không có rủi ro cardinality.”\n\nVề Sampling & cost observability, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q021"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Model cascade & Pareto",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Model cascade & Pareto”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.",
+    "model_answer": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality. Đối chiếu `README.md` của lab Day27 và trang PDF 7, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Model cascade & Pareto",
+      "day27",
+      "method"
+    ],
+    "learning_unit": "D27-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model nhỏ xử lý ca dễ, model lớn xử lý ca không chắc.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Model cascade & Pareto: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D27-Q022"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.",
+    "model_answer": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ. Đối chiếu `README.md` của lab Day27 và trang PDF 11, 12. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "method"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một thay đổi giảm token nhưng chất lượng trên nhóm khó giảm.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Budget & validated cost cuts: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D27-Q023"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Visibility & attribution",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Visibility & attribution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+    "model_answer": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác. Khi nối với Prompt và semantic cache: Phân biệt exact prefix cache với semantic answer cache có scope và TTL. Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Visibility & attribution",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hóa đơn tổng tăng mà đội không biết tenant hay feature nào gây ra.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Visibility & attribution, đồng thời xét Prompt và semantic cache. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q024"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime."
+      },
+      {
+        "key": "B",
+        "text": "Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ."
+      },
+      {
+        "key": "C",
+        "text": "Mọi đề xuất tiết kiệm của agent được thực thi ngay không cần kiểm quyền."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ so hóa đơn trước/sau mà bỏ thay đổi workload và resolution."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "multi_lab"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một thay đổi giảm token nhưng chất lượng trên nhóm khó giảm.\n\nChọn tất cả nhận định đúng về Budget & validated cost cuts trong tình huống này.",
+    "id": "D27-Q025"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Capacity economics",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Capacity economics”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn.",
+    "model_answer": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity. Giảm giá tài nguyên chưa chắc giảm cost trên một outcome đúng hạn. Khi nối với Budget & validated cost cuts: Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính interruption, checkpoint, retry và ảnh hưởng SLO trong lựa chọn capacity.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day27.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day27.pdf",
+            "pages": [
+              11,
+              12
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Capacity economics",
+      "day27",
+      "design"
+    ],
+    "learning_unit": "D27-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đội chọn Spot để giảm tiền nhưng workload có thể bị ngắt.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Capacity economics, đồng thời xét Budget & validated cost cuts. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D27-Q026"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Prompt và semantic cache",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cache không cần invalidation vì mọi policy giữ nguyên vĩnh viễn."
+      },
+      {
+        "key": "B",
+        "text": "Prompt caching trả lại toàn bộ đáp án cũ mà không gọi model."
+      },
+      {
+        "key": "C",
+        "text": "Similarity cao cho phép dùng cache của tenant khác."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Prompt và semantic cache”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt exact prefix cache với semantic answer cache có scope và TTL. Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Semantic hit cần kiểm equivalence, freshness và quyền, không chỉ similarity.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Prompt và semantic cache",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Cache không cần invalidation vì mọi policy giữ nguyên vĩnh viễn.”\n\nVề Prompt và semantic cache, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q027"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Unit economics cho agent",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi định nghĩa resolved sau chạy để cost/resolved đẹp hơn."
+      },
+      {
+        "key": "B",
+        "text": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost."
+      },
+      {
+        "key": "C",
+        "text": "Ticket thất bại không đóng góp gì vào tổng chi phí."
+      },
+      {
+        "key": "D",
+        "text": "Cost/call thấp nhất luôn là cấu hình kinh tế tốt nhất."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Unit economics cho agent”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính chi phí trên ticket thực sự giải quyết, gồm cả retry và human cost. Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Token invoice không phản ánh đủ giá thành một outcome nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Unit economics cho agent",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi định nghĩa resolved sau chạy để cost/resolved đẹp hơn.”\n\nVề Unit economics cho agent, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q028"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budget trong slide tự chặn được call thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Mọi đề xuất tiết kiệm của agent được thực thi ngay không cần kiểm quyền."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ so hóa đơn trước/sau mà bỏ thay đổi workload và resolution."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ so hóa đơn trước/sau mà bỏ thay đổi workload và resolution.”\n\nVề Budget & validated cost cuts, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q029"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Model cascade & Pareto",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một điểm bị trội vẫn là Pareto chỉ vì tên model mới hơn."
+      },
+      {
+        "key": "B",
+        "text": "Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality."
+      },
+      {
+        "key": "C",
+        "text": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate."
+      },
+      {
+        "key": "D",
+        "text": "Cấu hình rẻ nhất luôn phải chọn dù resolution thấp hơn chuẩn."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Model cascade & Pareto”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Quét routing threshold rồi chọn điểm rẻ nhất còn qua quality gate. Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Confidence cần kiểm định; Pareto loại cấu hình bị trội cả cost và quality.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          7,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Model cascade & Pareto",
+      "day27",
+      "multi_lab"
+    ],
+    "learning_unit": "D27-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Model nhỏ xử lý ca dễ, model lớn xử lý ca không chắc.\n\nChọn tất cả nhận định đúng về Model cascade & Pareto trong tình huống này.",
+    "id": "D27-Q030"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Visibility & attribution",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ tag tên model là đủ quy trách nhiệm mọi chi phí."
+      },
+      {
+        "key": "C",
+        "text": "Bỏ call thiếu tag ra khỏi ledger rồi báo tổng đã đối soát."
+      },
+      {
+        "key": "D",
+        "text": "Không cần kiểm đơn vị per-token hay per-million-token."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Visibility & attribution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu attribution không thể showback hoặc kiểm budget chính xác.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu attribution không thể showback hoặc kiểm budget chính xác.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Visibility & attribution",
+      "day27",
+      "define"
+    ],
+    "learning_unit": "D27-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần kiểm đơn vị per-token hay per-million-token.”\n\nVề Visibility & attribution, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D27-Q031"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Visibility & attribution",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thiếu attribution không thể showback hoặc kiểm budget chính xác."
+      },
+      {
+        "key": "B",
+        "text": "Không cần kiểm đơn vị per-token hay per-million-token."
+      },
+      {
+        "key": "C",
+        "text": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ call thiếu tag ra khỏi ledger rồi báo tổng đã đối soát."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Visibility & attribution”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn tag bắt buộc và đối soát cost theo tenant, user, feature, model. Thiếu attribution không thể showback hoặc kiểm budget chính xác.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu attribution không thể showback hoặc kiểm budget chính xác.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu attribution không thể showback hoặc kiểm budget chính xác.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/README.md"
+      }
+    },
+    "tags": [
+      "Visibility & attribution",
+      "day27",
+      "multi_lab"
+    ],
+    "learning_unit": "D27-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hóa đơn tổng tăng mà đội không biết tenant hay feature nào gây ra.\n\nChọn tất cả nhận định đúng về Visibility & attribution trong tình huống này.",
+    "id": "D27-Q032"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Sampling estimate",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nMẫu ngẫu nhiên đơn giản độc lập 10% chứa tổng cost 12 USD. Ước lượng tổng cost bằng inverse probability là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1,2 USD"
+      },
+      {
+        "key": "B",
+        "text": "120 USD"
+      },
+      {
+        "key": "C",
+        "text": "22 USD"
+      },
+      {
+        "key": "D",
+        "text": "12 USD"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "12/0,1=120; là ước lượng cần phân biệt với tổng ledger thực.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "exercises/ANSWERS.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Sampling estimate",
+      "hypothetical"
+    ],
+    "learning_unit": "D27-C04",
+    "task": "calculate",
+    "id": "D27-Q033"
+  },
+  {
+    "day": 27,
+    "phase": "GD2-T2",
+    "topic": "Budget & validated cost cuts",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi đề xuất tiết kiệm của agent được thực thi ngay không cần kiểm quyền."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ so hóa đơn trước/sau mà bỏ thay đổi workload và resolution."
+      },
+      {
+        "key": "C",
+        "text": "Budget trong slide tự chặn được call thực tế."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Budget & validated cost cuts”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chỉ chấp nhận tiết kiệm khi qua quality/SLO gate và được enforce ở runtime. Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Forecast không thay hard limit; cắt cost phải kiểm cả tác động nghiệp vụ.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day27.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day27.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3L4-Track2-Day27-NguyenBinhAn-2A202603606-FinOps-Unit-Economics-For-Agents",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Budget & validated cost cuts",
+      "day27",
+      "case_lab"
+    ],
+    "learning_unit": "D27-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một thay đổi giảm token nhưng chất lượng trên nhóm khó giảm.\n\nKhi xử lý tình huống này theo Budget & validated cost cuts, hướng nào phù hợp nhất?",
+    "id": "D27-Q034"
+  }
+]

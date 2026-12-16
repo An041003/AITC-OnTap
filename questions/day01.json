@@ -1,0 +1,2038 @@
+[
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "BoW, MLP, encoder và LLM",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mô hình lớn nhất luôn là phương án Pareto tốt nhất."
+      },
+      {
+        "key": "B",
+        "text": "Encoder đóng băng đồng nghĩa mọi head đều không được huấn luyện."
+      },
+      {
+        "key": "C",
+        "text": "MLP dùng BoW tự động hiểu mọi từ đồng nghĩa chưa xuất hiện."
+      },
+      {
+        "key": "D",
+        "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “BoW, MLP, encoder và LLM”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "BoW, MLP, encoder và LLM",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mô hình lớn nhất luôn là phương án Pareto tốt nhất.”\n\nVề BoW, MLP, encoder và LLM, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q001"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Causal mask",
+    "options": [
+      {
+        "key": "A",
+        "text": "Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả."
+      },
+      {
+        "key": "B",
+        "text": "Mask là cơ chế quyết định quyền ghi file trên hệ điều hành."
+      },
+      {
+        "key": "C",
+        "text": "Mask xóa mọi token quá khứ khỏi context."
+      },
+      {
+        "key": "D",
+        "text": "Mask ngăn vị trí hiện tại nhìn các token tương lai."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Causal mask”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Causal mask",
+      "day01",
+      "multi_compare"
+    ],
+    "learning_unit": "D01-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Mô hình tự hồi quy đang dự đoán token ở vị trí hiện tại.\n\nChọn tất cả nhận định đúng về Causal mask trong tình huống này.",
+    "id": "D01-Q002"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Next-token prediction",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Next-token prediction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+    "model_answer": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context.",
+          "weight": 0.45
+        },
+        {
+          "text": "Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Next-token prediction",
+      "day01",
+      "explain"
+    ],
+    "learning_unit": "D01-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Next-token prediction bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Câu trả lời tự tin luôn có xác suất đúng bằng một.” là một hiểu lầm.",
+    "id": "D01-Q003"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Causal mask",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Causal mask”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.",
+    "model_answer": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả. Đối chiếu `README.md` của lab Day01 và trang PDF 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Mask ngăn vị trí hiện tại nhìn các token tương lai.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Causal mask",
+      "day01",
+      "method"
+    ],
+    "learning_unit": "D01-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Mô hình tự hồi quy đang dự đoán token ở vị trí hiện tại.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Causal mask: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D01-Q004"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Positional encoding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vị trí token chính là nhãn spam của tập huấn luyện."
+      },
+      {
+        "key": "B",
+        "text": "Xóa thông tin vị trí không ảnh hưởng quan hệ giữa các từ."
+      },
+      {
+        "key": "C",
+        "text": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần đếm tần suất là biết chính xác thứ tự mọi từ."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Positional encoding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding. Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Positional encoding",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Vị trí token chính là nhãn spam của tập huấn luyện.”\n\nVề Positional encoding, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q005"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token economy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token."
+      },
+      {
+        "key": "B",
+        "text": "Bỏ output token vì chỉ input được tính phí."
+      },
+      {
+        "key": "C",
+        "text": "Một từ tiếng Việt luôn đúng bằng một token ở mọi tokenizer."
+      },
+      {
+        "key": "D",
+        "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Token economy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token economy",
+      "day01",
+      "multi_lab"
+    ],
+    "learning_unit": "D01-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm so sánh hai API call có số input và output token khác nhau.\n\nChọn tất cả nhận định đúng về Token economy trong tình huống này.",
+    "id": "D01-Q006"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Precision, recall và leakage",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Precision, recall và leakage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.",
+    "model_answer": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam. Khi nối với BoW, MLP, encoder và LLM: So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ.",
+          "weight": 0.35
+        },
+        {
+          "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day01.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day01.pdf",
+            "pages": [
+              2,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Precision, recall và leakage",
+      "day01",
+      "design"
+    ],
+    "learning_unit": "D01-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Tập SMS chủ yếu là ham; mô hình luôn dự đoán ham có accuracy cao.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Precision, recall và leakage, đồng thời xét BoW, MLP, encoder và LLM. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D01-Q007"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Next-token prediction",
+    "options": [
+      {
+        "key": "A",
+        "text": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context."
+      },
+      {
+        "key": "B",
+        "text": "Mọi token được lấy nguyên từ một cơ sở dữ liệu đã kiểm chứng."
+      },
+      {
+        "key": "C",
+        "text": "Câu trả lời tự tin luôn có xác suất đúng bằng một."
+      },
+      {
+        "key": "D",
+        "text": "LLM tự kiểm tra nguồn thực tế trước mỗi token."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Next-token prediction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Next-token prediction",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “LLM tự kiểm tra nguồn thực tế trước mỗi token.”\n\nVề Next-token prediction, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q008"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Positional encoding",
+    "options": [
+      {
+        "key": "A",
+        "text": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding."
+      },
+      {
+        "key": "B",
+        "text": "Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi."
+      },
+      {
+        "key": "C",
+        "text": "Vị trí token chính là nhãn spam của tập huấn luyện."
+      },
+      {
+        "key": "D",
+        "text": "Xóa thông tin vị trí không ảnh hưởng quan hệ giữa các từ."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Positional encoding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding. Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Positional encoding",
+      "day01",
+      "multi_lab"
+    ],
+    "learning_unit": "D01-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Hai câu có cùng tập từ nhưng thứ tự chủ ngữ và tân ngữ khác nhau.\n\nChọn tất cả nhận định đúng về Positional encoding trong tình huống này.",
+    "id": "D01-Q009"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token economy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một từ tiếng Việt luôn đúng bằng một token ở mọi tokenizer."
+      },
+      {
+        "key": "B",
+        "text": "Bỏ output token vì chỉ input được tính phí."
+      },
+      {
+        "key": "C",
+        "text": "Tính tiền chỉ theo số ký tự hiển thị trong câu trả lời."
+      },
+      {
+        "key": "D",
+        "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Token economy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token economy",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một từ tiếng Việt luôn đúng bằng một token ở mọi tokenizer.”\n\nVề Token economy, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q010"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token cost",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nInput 2.000 token giá 1 USD/triệu, output 500 token giá 4 USD/triệu. Tổng phí token là bao nhiêu?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "2.000×1/1.000.000 + 500×4/1.000.000 = 0,004 USD.",
+    "model_answer": "0,004 USD. 2.000×1/1.000.000 + 500×4/1.000.000 = 0,004 USD.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,004 USD",
+          "weight": 0.45
+        },
+        {
+          "text": "2.000×1/1.000.000 + 500×4/1.000.000 = 0,004 USD.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Token cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D01-C02",
+    "task": "calculate",
+    "id": "D01-Q011"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Next-token prediction",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Next-token prediction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+    "model_answer": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới. Đối chiếu `README.md` của lab Day01 và trang PDF 3, 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Next-token prediction",
+      "day01",
+      "method"
+    ],
+    "learning_unit": "D01-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chatbot viết một câu nghe rất tự tin nhưng không có bằng chứng.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Next-token prediction: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D01-Q012"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled dot-product attention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thay toàn bộ trọng số attention bằng một hằng số bất kỳ."
+      },
+      {
+        "key": "B",
+        "text": "Chia ma trận V cho tổng số nhãn của tập test."
+      },
+      {
+        "key": "C",
+        "text": "Nhân điểm attention với d_k để softmax càng nhọn càng tốt."
+      },
+      {
+        "key": "D",
+        "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Scaled dot-product attention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Scaled dot-product attention",
+      "day01",
+      "case_scenario"
+    ],
+    "learning_unit": "D01-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Điểm tích vô hướng QK tăng mạnh khi kích thước head lớn.\n\nKhi xử lý tình huống này theo Scaled dot-product attention, hướng nào phù hợp nhất?",
+    "id": "D01-Q013"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "BoW, MLP, encoder và LLM",
+    "options": [
+      {
+        "key": "A",
+        "text": "MLP dùng BoW tự động hiểu mọi từ đồng nghĩa chưa xuất hiện."
+      },
+      {
+        "key": "B",
+        "text": "Mô hình lớn nhất luôn là phương án Pareto tốt nhất."
+      },
+      {
+        "key": "C",
+        "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí."
+      },
+      {
+        "key": "D",
+        "text": "Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “BoW, MLP, encoder và LLM”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "BoW, MLP, encoder và LLM",
+      "day01",
+      "multi_lab"
+    ],
+    "learning_unit": "D01-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Bạn cần so bốn cách lọc spam trong notebook trên một bài toán.\n\nChọn tất cả nhận định đúng về BoW, MLP, encoder và LLM trong tình huống này.",
+    "id": "D01-Q014"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token economy",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Token economy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.",
+    "model_answer": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token. Khi nối với Precision, recall và leakage: Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output.",
+          "weight": 0.35
+        },
+        {
+          "text": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day01.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day01.pdf",
+            "pages": [
+              2,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Token economy",
+      "day01",
+      "design"
+    ],
+    "learning_unit": "D01-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm so sánh hai API call có số input và output token khác nhau.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Token economy, đồng thời xét Precision, recall và leakage. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D01-Q015"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled attention",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nĐiểm QK là 16 và d_k=64. Điểm sau scaling trước softmax bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.024"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "128"
+      },
+      {
+        "key": "D",
+        "text": "0,25"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "16 / sqrt(64) = 2.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Scaled attention",
+      "hypothetical"
+    ],
+    "learning_unit": "D01-C01",
+    "task": "calculate",
+    "id": "D01-Q016"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Positional encoding",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Positional encoding”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding. Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi.",
+    "model_answer": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding. Embedding từ đơn thuần không xác định token đứng ở đâu trong chuỗi. Khi nối với Scaled dot-product attention: Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Biểu diễn vị trí bổ sung thông tin thứ tự cho token embedding.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          4
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day01.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day01.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Positional encoding",
+      "day01",
+      "design"
+    ],
+    "learning_unit": "D01-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hai câu có cùng tập từ nhưng thứ tự chủ ngữ và tân ngữ khác nhau.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Positional encoding, đồng thời xét Scaled dot-product attention. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D01-Q017"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled dot-product attention",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Scaled dot-product attention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.",
+    "model_answer": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng. Đối chiếu `README.md` của lab Day01 và trang PDF 5, 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Scaled dot-product attention",
+      "day01",
+      "method"
+    ],
+    "learning_unit": "D01-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Điểm tích vô hướng QK tăng mạnh khi kích thước head lớn.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Scaled dot-product attention: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D01-Q018"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "BoW, MLP, encoder và LLM",
+    "options": [
+      {
+        "key": "A",
+        "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí."
+      },
+      {
+        "key": "B",
+        "text": "Encoder đóng băng đồng nghĩa mọi head đều không được huấn luyện."
+      },
+      {
+        "key": "C",
+        "text": "Mô hình lớn nhất luôn là phương án Pareto tốt nhất."
+      },
+      {
+        "key": "D",
+        "text": "MLP dùng BoW tự động hiểu mọi từ đồng nghĩa chưa xuất hiện."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “BoW, MLP, encoder và LLM”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "BoW, MLP, encoder và LLM",
+      "day01",
+      "case_scenario"
+    ],
+    "learning_unit": "D01-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Bạn cần so bốn cách lọc spam trong notebook trên một bài toán.\n\nKhi xử lý tình huống này theo BoW, MLP, encoder và LLM, hướng nào phù hợp nhất?",
+    "id": "D01-Q019"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled dot-product attention",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Scaled dot-product attention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.",
+    "model_answer": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax.",
+          "weight": 0.45
+        },
+        {
+          "text": "Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Scaled dot-product attention",
+      "day01",
+      "explain"
+    ],
+    "learning_unit": "D01-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Scaled dot-product attention bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chia ma trận V cho tổng số nhãn của tập test.” là một hiểu lầm.",
+    "id": "D01-Q020"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Precision, recall và leakage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn mô hình bằng nhãn test rồi báo đó là chất lượng chưa thấy."
+      },
+      {
+        "key": "B",
+        "text": "Đưa cùng tin nhắn vào train và test làm đánh giá đáng tin hơn."
+      },
+      {
+        "key": "C",
+        "text": "Accuracy cao đủ chứng minh mô hình bắt spam tốt."
+      },
+      {
+        "key": "D",
+        "text": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Precision, recall và leakage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Precision, recall và leakage",
+      "day01",
+      "case_lab"
+    ],
+    "learning_unit": "D01-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tập SMS chủ yếu là ham; mô hình luôn dự đoán ham có accuracy cao.\n\nKhi xử lý tình huống này theo Precision, recall và leakage, hướng nào phù hợp nhất?",
+    "id": "D01-Q021"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Causal mask",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho phép nhìn token đích để giảm loss mà không gây leakage."
+      },
+      {
+        "key": "B",
+        "text": "Mask xóa mọi token quá khứ khỏi context."
+      },
+      {
+        "key": "C",
+        "text": "Mask ngăn vị trí hiện tại nhìn các token tương lai."
+      },
+      {
+        "key": "D",
+        "text": "Mask là cơ chế quyết định quyền ghi file trên hệ điều hành."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Causal mask”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Causal mask",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mask là cơ chế quyết định quyền ghi file trên hệ điều hành.”\n\nVề Causal mask, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q022"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Causal mask",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cho phép nhìn token đích để giảm loss mà không gây leakage."
+      },
+      {
+        "key": "B",
+        "text": "Mask là cơ chế quyết định quyền ghi file trên hệ điều hành."
+      },
+      {
+        "key": "C",
+        "text": "Mask xóa mọi token quá khứ khỏi context."
+      },
+      {
+        "key": "D",
+        "text": "Mask ngăn vị trí hiện tại nhìn các token tương lai."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Causal mask”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Causal mask",
+      "day01",
+      "case_scenario"
+    ],
+    "learning_unit": "D01-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Mô hình tự hồi quy đang dự đoán token ở vị trí hiện tại.\n\nKhi xử lý tình huống này theo Causal mask, hướng nào phù hợp nhất?",
+    "id": "D01-Q023"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "BoW, MLP, encoder và LLM",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “BoW, MLP, encoder và LLM”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.",
+    "model_answer": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí.",
+          "weight": 0.45
+        },
+        {
+          "text": "Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "BoW, MLP, encoder và LLM",
+      "day01",
+      "explain"
+    ],
+    "learning_unit": "D01-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc BoW, MLP, encoder và LLM bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “MLP dùng BoW tự động hiểu mọi từ đồng nghĩa chưa xuất hiện.” là một hiểu lầm.",
+    "id": "D01-Q024"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Causal mask",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Causal mask”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả.",
+    "model_answer": "Mask ngăn vị trí hiện tại nhìn các token tương lai. Huấn luyện và sinh văn bản phải giữ đúng ràng buộc nhân quả. Khi nối với Token economy: Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Mask ngăn vị trí hiện tại nhìn các token tương lai.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day01.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day01.pdf",
+            "pages": [
+              8,
+              10
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Causal mask",
+      "day01",
+      "design"
+    ],
+    "learning_unit": "D01-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Mô hình tự hồi quy đang dự đoán token ở vị trí hiện tại.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Causal mask, đồng thời xét Token economy. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D01-Q025"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "F1 spam",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nPrecision là 0,8 và recall là 0,6. F1 xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,7"
+      },
+      {
+        "key": "B",
+        "text": "0,48"
+      },
+      {
+        "key": "C",
+        "text": "0,686"
+      },
+      {
+        "key": "D",
+        "text": "1,4"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "F1 = 2PR/(P+R) = 0,96/1,4 ≈ 0,686.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "F1 spam",
+      "hypothetical"
+    ],
+    "learning_unit": "D01-C04",
+    "task": "calculate",
+    "id": "D01-Q026"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled dot-product attention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhân điểm attention với d_k để softmax càng nhọn càng tốt."
+      },
+      {
+        "key": "B",
+        "text": "Thay toàn bộ trọng số attention bằng một hằng số bất kỳ."
+      },
+      {
+        "key": "C",
+        "text": "Chia ma trận V cho tổng số nhãn của tập test."
+      },
+      {
+        "key": "D",
+        "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Scaled dot-product attention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Scaled dot-product attention",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Thay toàn bộ trọng số attention bằng một hằng số bất kỳ.”\n\nVề Scaled dot-product attention, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q027"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Precision, recall và leakage",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đưa cùng tin nhắn vào train và test làm đánh giá đáng tin hơn."
+      },
+      {
+        "key": "B",
+        "text": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ."
+      },
+      {
+        "key": "C",
+        "text": "Chọn mô hình bằng nhãn test rồi báo đó là chất lượng chưa thấy."
+      },
+      {
+        "key": "D",
+        "text": "Accuracy cao đủ chứng minh mô hình bắt spam tốt."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Precision, recall và leakage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Precision, recall và leakage",
+      "day01",
+      "define"
+    ],
+    "learning_unit": "D01-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chọn mô hình bằng nhãn test rồi báo đó là chất lượng chưa thấy.”\n\nVề Precision, recall và leakage, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D01-Q028"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Scaled dot-product attention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Scaled dot-product attention với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng."
+      },
+      {
+        "key": "C",
+        "text": "Chia điểm attention cho căn bậc hai của d_k trước softmax."
+      },
+      {
+        "key": "D",
+        "text": "Nhân điểm attention với d_k để softmax càng nhọn càng tốt."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Scaled dot-product attention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Nhân điểm attention với d_k để softmax càng nhọn càng tốt.” sai. Chia điểm attention cho căn bậc hai của d_k trước softmax. Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Scaling giúp tránh softmax quá bão hòa khi độ lớn điểm tăng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Scaled dot-product attention",
+      "day01",
+      "critique"
+    ],
+    "learning_unit": "D01-U03",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Điểm tích vô hướng QK tăng mạnh khi kích thước head lớn.\n\nTrong bản review về Scaled dot-product attention, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D01-Q029"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Precision spam",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBộ lọc báo spam cho 50 SMS, trong đó 40 thực sự là spam. Precision spam bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "40%"
+      },
+      {
+        "key": "B",
+        "text": "80%"
+      },
+      {
+        "key": "C",
+        "text": "90%"
+      },
+      {
+        "key": "D",
+        "text": "50%"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Precision = TP/(TP+FP) = 40/50 = 80%.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Precision spam",
+      "hypothetical"
+    ],
+    "learning_unit": "D01-C03",
+    "task": "calculate",
+    "id": "D01-Q030"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "BoW, MLP, encoder và LLM",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “BoW, MLP, encoder và LLM”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt.",
+    "model_answer": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí. Encoder tạo biểu diễn; head phân loại, còn LLM có thể phân loại bằng prompt. Khi nối với Next-token prediction: LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "So cùng tập đánh giá và kiểm tra cả chất lượng, độ trễ, chi phí.",
+          "weight": 0.35
+        },
+        {
+          "text": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day01.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day01.pdf",
+            "pages": [
+              3,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "BoW, MLP, encoder và LLM",
+      "day01",
+      "design"
+    ],
+    "learning_unit": "D01-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Bạn cần so bốn cách lọc spam trong notebook trên một bài toán.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo BoW, MLP, encoder và LLM, đồng thời xét Next-token prediction. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D01-Q031"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token economy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một từ tiếng Việt luôn đúng bằng một token ở mọi tokenizer."
+      },
+      {
+        "key": "B",
+        "text": "Bỏ output token vì chỉ input được tính phí."
+      },
+      {
+        "key": "C",
+        "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output."
+      },
+      {
+        "key": "D",
+        "text": "Tính tiền chỉ theo số ký tự hiển thị trong câu trả lời."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Token economy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token economy",
+      "day01",
+      "case_scenario"
+    ],
+    "learning_unit": "D01-U05",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Nhóm so sánh hai API call có số input và output token khác nhau.\n\nKhi xử lý tình huống này theo Token economy, hướng nào phù hợp nhất?",
+    "id": "D01-Q032"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Token economy",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Token economy”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token.",
+    "model_answer": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output. Phải thống nhất đơn vị tính giá, chẳng hạn giá trên một triệu token. Đối chiếu `README.md` của lab Day01 và trang PDF 8, 10. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chi phí token bằng input nhân đơn giá input cộng output nhân đơn giá output.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Token economy",
+      "day01",
+      "method"
+    ],
+    "learning_unit": "D01-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm so sánh hai API call có số input và output token khác nhau.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Token economy: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D01-Q033"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Precision, recall và leakage",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Precision, recall và leakage”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam.",
+    "model_answer": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ. Accuracy trên dữ liệu lệch lớp có thể che việc bỏ sót toàn bộ spam. Đối chiếu `README.md` của lab Day01 và trang PDF 2, 13. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Cần xem precision, recall, F1 của spam và tách train/test không rò rỉ.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          2,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Precision, recall và leakage",
+      "day01",
+      "method"
+    ],
+    "learning_unit": "D01-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Tập SMS chủ yếu là ham; mô hình luôn dự đoán ham có accuracy cao.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Precision, recall và leakage: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D01-Q034"
+  },
+  {
+    "day": 1,
+    "phase": "GD1",
+    "topic": "Next-token prediction",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Next-token prediction với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Mọi token được lấy nguyên từ một cơ sở dữ liệu đã kiểm chứng."
+      },
+      {
+        "key": "C",
+        "text": "Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới."
+      },
+      {
+        "key": "D",
+        "text": "LLM sinh token tiếp theo theo phân phối có điều kiện trên context."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Next-token prediction”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Mọi token được lấy nguyên từ một cơ sở dữ liệu đã kiểm chứng.” sai. LLM sinh token tiếp theo theo phân phối có điều kiện trên context. Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Xác suất ngôn ngữ cao không chứng minh nội dung đúng với thế giới.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day01.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day01.pdf",
+        "pages": [
+          3,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3a-DAY01-NguyenBinhAn-2A202603606-AIFoundation-Lab",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Next-token prediction",
+      "day01",
+      "critique"
+    ],
+    "learning_unit": "D01-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Chatbot viết một câu nghe rất tự tin nhưng không có bằng chứng.\n\nTrong bản review về Next-token prediction, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D01-Q035"
+  }
+]

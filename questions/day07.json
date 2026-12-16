@@ -1,0 +1,2256 @@
+[
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Chunking theo ngữ nghĩa",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chunking theo ngữ nghĩa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.",
+    "model_answer": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token. Khi nối với Cosine & embedding space: Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              9,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "docs/REPRODUCE_DAY07.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Chunking theo ngữ nghĩa",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Đoạn truy xuất tách điều kiện ngoại lệ khỏi quy tắc hoàn tiền.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Chunking theo ngữ nghĩa, đồng thời xét Cosine & embedding space. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q001"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Metadata filter & freshness",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả."
+      },
+      {
+        "key": "B",
+        "text": "Similarity không thay thế eligibility và governance của nguồn."
+      },
+      {
+        "key": "C",
+        "text": "Giữ mọi version cùng hiện hành để tăng recall có ích."
+      },
+      {
+        "key": "D",
+        "text": "Score cao cho phép bỏ qua quyền đọc tài liệu."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metadata filter & freshness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Similarity không thay thế eligibility và governance của nguồn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Similarity không thay thế eligibility và governance của nguồn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Metadata filter & freshness",
+      "day07",
+      "multi_lab"
+    ],
+    "learning_unit": "D07-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Kết quả gần nghĩa nhất thuộc tài liệu cũ hoặc tenant khác.\n\nChọn tất cả nhận định đúng về Metadata filter & freshness trong tình huống này.",
+    "id": "D07-Q002"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chuyển toàn bộ memory của mọi user vào một namespace chung."
+      },
+      {
+        "key": "B",
+        "text": "Memory thay thế được quyền truy cập và thời hạn lưu dữ liệu."
+      },
+      {
+        "key": "C",
+        "text": "Mở session mới tự bảo toàn toàn bộ context cũ của model."
+      },
+      {
+        "key": "D",
+        "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mở session mới tự bảo toàn toàn bộ context cũ của model.”\n\nVề Retrieval và memory, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q003"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "In-context, RAG, fine-tuning",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus."
+      },
+      {
+        "key": "B",
+        "text": "RAG bảo đảm mọi câu trả lời đều đúng mà không cần eval."
+      },
+      {
+        "key": "C",
+        "text": "Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật."
+      },
+      {
+        "key": "D",
+        "text": "Mọi tài liệu phải được đưa vào từng prompt dù không liên quan."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “In-context, RAG, fine-tuning”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "In-context, RAG, fine-tuning",
+      "day07",
+      "multi_lab"
+    ],
+    "learning_unit": "D07-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Công ty có hàng trăm policy thường xuyên thay đổi.\n\nChọn tất cả nhận định đúng về In-context, RAG, fine-tuning trong tình huống này.",
+    "id": "D07-Q004"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Chunking theo ngữ nghĩa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark."
+      },
+      {
+        "key": "B",
+        "text": "Tăng overlap vô hạn không có chi phí lưu trữ hoặc truy xuất."
+      },
+      {
+        "key": "C",
+        "text": "Một kích thước chunk tối ưu cho mọi tài liệu."
+      },
+      {
+        "key": "D",
+        "text": "Cắt đúng số ký tự luôn giữ được cấu trúc bảng và điều khoản."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunking theo ngữ nghĩa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunking theo ngữ nghĩa",
+      "day07",
+      "case_scenario"
+    ],
+    "learning_unit": "D07-U02",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Đoạn truy xuất tách điều kiện ngoại lệ khỏi quy tắc hoàn tiền.\n\nKhi xử lý tình huống này theo Chunking theo ngữ nghĩa, hướng nào phù hợp nhất?",
+    "id": "D07-Q005"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Grounding & abstention",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Grounding & abstention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.",
+    "model_answer": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả.",
+          "weight": 0.45
+        },
+        {
+          "text": "Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Grounding & abstention",
+      "day07",
+      "explain"
+    ],
+    "learning_unit": "D07-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Grounding & abstention bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Cite một trang bất kỳ là đủ để gọi là grounded.” là một hiểu lầm.",
+    "id": "D07-Q006"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mở session mới tự bảo toàn toàn bộ context cũ của model."
+      },
+      {
+        "key": "B",
+        "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user."
+      },
+      {
+        "key": "C",
+        "text": "Chuyển toàn bộ memory của mọi user vào một namespace chung."
+      },
+      {
+        "key": "D",
+        "text": "Memory thay thế được quyền truy cập và thời hạn lưu dữ liệu."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "case_lab"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Agent cần vừa biết policy chung vừa nhớ lựa chọn của user qua phiên.\n\nKhi xử lý tình huống này theo Retrieval và memory, hướng nào phù hợp nhất?",
+    "id": "D07-Q007"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Hybrid & reranking",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điểm raw của BM25 và cosine luôn cộng trực tiếp được mà không cân nhắc."
+      },
+      {
+        "key": "B",
+        "text": "Chọn R4 vì tên nâng cao dù dev không có bằng chứng."
+      },
+      {
+        "key": "C",
+        "text": "Reranking luôn giảm cả latency và chi phí."
+      },
+      {
+        "key": "D",
+        "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hybrid & reranking”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Hybrid & reranking",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chọn R4 vì tên nâng cao dù dev không có bằng chứng.”\n\nVề Hybrid & reranking, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q008"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "In-context, RAG, fine-tuning",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mọi tài liệu phải được đưa vào từng prompt dù không liên quan."
+      },
+      {
+        "key": "B",
+        "text": "Fine-tuning là cách duy nhất để model đọc tài liệu riêng."
+      },
+      {
+        "key": "C",
+        "text": "RAG bảo đảm mọi câu trả lời đều đúng mà không cần eval."
+      },
+      {
+        "key": "D",
+        "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “In-context, RAG, fine-tuning”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "In-context, RAG, fine-tuning",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “RAG bảo đảm mọi câu trả lời đều đúng mà không cần eval.”\n\nVề In-context, RAG, fine-tuning, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q009"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine & embedding space",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cosine & embedding space”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.",
+    "model_answer": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions. Đối chiếu `docs/REPRODUCE_DAY07.md` của lab Day07 và trang PDF 9, 11. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/REPRODUCE_DAY07.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Cosine & embedding space",
+      "day07",
+      "method"
+    ],
+    "learning_unit": "D07-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một query tiếng Việt cần khớp đoạn policy diễn đạt khác từ.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Cosine & embedding space: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D07-Q010"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Recall@k",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nGold có 4 đoạn liên quan; top-5 chứa 3 đoạn gold. Recall@5 bằng bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "60%"
+      },
+      {
+        "key": "B",
+        "text": "75%"
+      },
+      {
+        "key": "C",
+        "text": "125%"
+      },
+      {
+        "key": "D",
+        "text": "80%"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Recall=3/4; 3/5 là precision@5, không phải recall.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Recall@k",
+      "hypothetical"
+    ],
+    "learning_unit": "D07-C02",
+    "task": "calculate",
+    "id": "D07-Q011"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Metadata filter & freshness",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Metadata filter & freshness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn.",
+    "model_answer": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả.",
+          "weight": 0.45
+        },
+        {
+          "text": "Similarity không thay thế eligibility và governance của nguồn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Metadata filter & freshness",
+      "day07",
+      "explain"
+    ],
+    "learning_unit": "D07-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Metadata filter & freshness bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Score cao cho phép bỏ qua quyền đọc tài liệu.” là một hiểu lầm.",
+    "id": "D07-Q012"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "In-context, RAG, fine-tuning",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “In-context, RAG, fine-tuning”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+    "model_answer": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật. Khi nối với Chunking theo ngữ nghĩa: Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              5,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "In-context, RAG, fine-tuning",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Công ty có hàng trăm policy thường xuyên thay đổi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo In-context, RAG, fine-tuning, đồng thời xét Chunking theo ngữ nghĩa. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q013"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+    "model_answer": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất. Khi nối với In-context, RAG, fine-tuning: Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Agent cần vừa biết policy chung vừa nhớ lựa chọn của user qua phiên.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Retrieval và memory, đồng thời xét In-context, RAG, fine-tuning. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q014"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+    "model_answer": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user.",
+          "weight": 0.45
+        },
+        {
+          "text": "Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "explain"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Retrieval và memory bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Memory thay thế được quyền truy cập và thời hạn lưu dữ liệu.” là một hiểu lầm.",
+    "id": "D07-Q015"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Metadata filter & freshness",
+    "options": [
+      {
+        "key": "A",
+        "text": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả."
+      },
+      {
+        "key": "B",
+        "text": "Lấy top-k toàn hệ thống rồi để model tự đoán tenant."
+      },
+      {
+        "key": "C",
+        "text": "Score cao cho phép bỏ qua quyền đọc tài liệu."
+      },
+      {
+        "key": "D",
+        "text": "Giữ mọi version cùng hiện hành để tăng recall có ích."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Metadata filter & freshness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Similarity không thay thế eligibility và governance của nguồn.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Similarity không thay thế eligibility và governance của nguồn.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Similarity không thay thế eligibility và governance của nguồn.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "Metadata filter & freshness",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Giữ mọi version cùng hiện hành để tăng recall có ích.”\n\nVề Metadata filter & freshness, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q016"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Hybrid & reranking",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Hybrid & reranking”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.",
+    "model_answer": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích. Khi nối với Grounding & abstention: Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              16,
+              17
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "docs/REPRODUCE_DAY07.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Hybrid & reranking",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Dense retrieval bỏ lỡ mã sản phẩm chính xác trong một câu hỏi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Hybrid & reranking, đồng thời xét Grounding & abstention. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q017"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "In-context, RAG, fine-tuning",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “In-context, RAG, fine-tuning”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+    "model_answer": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus.",
+          "weight": 0.45
+        },
+        {
+          "text": "Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "In-context, RAG, fine-tuning",
+      "day07",
+      "explain"
+    ],
+    "learning_unit": "D07-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc In-context, RAG, fine-tuning bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Mọi tài liệu phải được đưa vào từng prompt dù không liên quan.” là một hiểu lầm.",
+    "id": "D07-Q018"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine similarity",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHai vector a=(1,0), b=(1,1). Cosine xấp xỉ bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "a·b=1; norm(a)=1, norm(b)=sqrt(2); cosine=1/sqrt(2).",
+    "model_answer": "0,707. a·b=1; norm(a)=1, norm(b)=sqrt(2); cosine=1/sqrt(2).",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 0,707",
+          "weight": 0.45
+        },
+        {
+          "text": "a·b=1; norm(a)=1, norm(b)=sqrt(2); cosine=1/sqrt(2).",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cosine similarity",
+      "hypothetical"
+    ],
+    "learning_unit": "D07-C01",
+    "task": "calculate",
+    "id": "D07-Q019"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "In-context, RAG, fine-tuning",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fine-tuning là cách duy nhất để model đọc tài liệu riêng."
+      },
+      {
+        "key": "B",
+        "text": "Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật."
+      },
+      {
+        "key": "C",
+        "text": "Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu In-context, RAG, fine-tuning với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “In-context, RAG, fine-tuning”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Fine-tuning là cách duy nhất để model đọc tài liệu riêng.” sai. Dùng retrieval để đưa bằng chứng liên quan vào context thay vì nhét cả corpus. Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Fine-tuning không thay thế mặc nhiên việc truy cập tri thức cập nhật.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      }
+    },
+    "tags": [
+      "In-context, RAG, fine-tuning",
+      "day07",
+      "critique"
+    ],
+    "learning_unit": "D07-U01",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Công ty có hàng trăm policy thường xuyên thay đổi.\n\nTrong bản review về In-context, RAG, fine-tuning, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D07-Q020"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Metadata filter & freshness",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Metadata filter & freshness”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn.",
+    "model_answer": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn. Khi nối với Hybrid & reranking: Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả.",
+          "weight": 0.35
+        },
+        {
+          "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "GUIDE.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              13,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Metadata filter & freshness",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Kết quả gần nghĩa nhất thuộc tài liệu cũ hoặc tenant khác.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Metadata filter & freshness, đồng thời xét Hybrid & reranking. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q021"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Chunking theo ngữ nghĩa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark."
+      },
+      {
+        "key": "B",
+        "text": "Một kích thước chunk tối ưu cho mọi tài liệu."
+      },
+      {
+        "key": "C",
+        "text": "Tăng overlap vô hạn không có chi phí lưu trữ hoặc truy xuất."
+      },
+      {
+        "key": "D",
+        "text": "Cắt đúng số ký tự luôn giữ được cấu trúc bảng và điều khoản."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunking theo ngữ nghĩa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunking theo ngữ nghĩa",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Một kích thước chunk tối ưu cho mọi tài liệu.”\n\nVề Chunking theo ngữ nghĩa, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q022"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine & embedding space",
+    "options": [
+      {
+        "key": "A",
+        "text": "Embedding chính là bản sao nguyên văn nhãn đúng của query."
+      },
+      {
+        "key": "B",
+        "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn."
+      },
+      {
+        "key": "C",
+        "text": "Mọi vector cùng số chiều đều so được dù từ model khác nhau."
+      },
+      {
+        "key": "D",
+        "text": "Cosine cao là bằng chứng quyền truy cập đã được cấp."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cosine & embedding space”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Cosine & embedding space",
+      "day07",
+      "case_scenario"
+    ],
+    "learning_unit": "D07-U03",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Một query tiếng Việt cần khớp đoạn policy diễn đạt khác từ.\n\nKhi xử lý tình huống này theo Cosine & embedding space, hướng nào phù hợp nhất?",
+    "id": "D07-Q023"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Hybrid & reranking",
+    "options": [
+      {
+        "key": "A",
+        "text": "Điểm raw của BM25 và cosine luôn cộng trực tiếp được mà không cân nhắc."
+      },
+      {
+        "key": "B",
+        "text": "Chọn R4 vì tên nâng cao dù dev không có bằng chứng."
+      },
+      {
+        "key": "C",
+        "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev."
+      },
+      {
+        "key": "D",
+        "text": "Reranking luôn giảm cả latency và chi phí."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hybrid & reranking”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Hybrid & reranking",
+      "day07",
+      "case_lab"
+    ],
+    "learning_unit": "D07-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Dense retrieval bỏ lỡ mã sản phẩm chính xác trong một câu hỏi.\n\nKhi xử lý tình huống này theo Hybrid & reranking, hướng nào phù hợp nhất?",
+    "id": "D07-Q024"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Chunking theo ngữ nghĩa",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark."
+      },
+      {
+        "key": "B",
+        "text": "Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token."
+      },
+      {
+        "key": "C",
+        "text": "Một kích thước chunk tối ưu cho mọi tài liệu."
+      },
+      {
+        "key": "D",
+        "text": "Tăng overlap vô hạn không có chi phí lưu trữ hoặc truy xuất."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chunking theo ngữ nghĩa”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ đơn vị ý nghĩa và metadata, rồi kiểm tác động bằng benchmark. Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Chunk quá nhỏ mất context; quá lớn gây nhiễu và tốn token.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Chunking theo ngữ nghĩa",
+      "day07",
+      "multi_compare"
+    ],
+    "learning_unit": "D07-U02",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Đoạn truy xuất tách điều kiện ngoại lệ khỏi quy tắc hoàn tiền.\n\nChọn tất cả nhận định đúng về Chunking theo ngữ nghĩa trong tình huống này.",
+    "id": "D07-Q025"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Grounding & abstention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cite một trang bất kỳ là đủ để gọi là grounded."
+      },
+      {
+        "key": "B",
+        "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả."
+      },
+      {
+        "key": "C",
+        "text": "Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện."
+      },
+      {
+        "key": "D",
+        "text": "Mọi câu từ chối đều là lỗi, kể cả ngoài phạm vi corpus."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Grounding & abstention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Grounding & abstention",
+      "day07",
+      "multi_lab"
+    ],
+    "learning_unit": "D07-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Không có chunk đủ bằng chứng nhưng agent vẫn có thể viết đáp án trôi chảy.\n\nChọn tất cả nhận định đúng về Grounding & abstention trong tình huống này.",
+    "id": "D07-Q026"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Grounding & abstention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không có bằng chứng thì chỉ cần tăng temperature."
+      },
+      {
+        "key": "B",
+        "text": "Mọi câu từ chối đều là lỗi, kể cả ngoài phạm vi corpus."
+      },
+      {
+        "key": "C",
+        "text": "Cite một trang bất kỳ là đủ để gọi là grounded."
+      },
+      {
+        "key": "D",
+        "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Grounding & abstention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Grounding & abstention",
+      "day07",
+      "case_scenario"
+    ],
+    "learning_unit": "D07-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Không có chunk đủ bằng chứng nhưng agent vẫn có thể viết đáp án trôi chảy.\n\nKhi xử lý tình huống này theo Grounding & abstention, hướng nào phù hợp nhất?",
+    "id": "D07-Q027"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Hybrid & reranking",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích."
+      },
+      {
+        "key": "B",
+        "text": "Cần đối chiếu Hybrid & reranking với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev."
+      },
+      {
+        "key": "D",
+        "text": "Reranking luôn giảm cả latency và chi phí."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hybrid & reranking”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Reranking luôn giảm cả latency và chi phí.” sai. Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Hybrid & reranking",
+      "day07",
+      "critique"
+    ],
+    "learning_unit": "D07-U05",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Dense retrieval bỏ lỡ mã sản phẩm chính xác trong một câu hỏi.\n\nTrong bản review về Hybrid & reranking, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D07-Q028"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Grounding & abstention",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cite một trang bất kỳ là đủ để gọi là grounded."
+      },
+      {
+        "key": "B",
+        "text": "Không có bằng chứng thì chỉ cần tăng temperature."
+      },
+      {
+        "key": "C",
+        "text": "Mọi câu từ chối đều là lỗi, kể cả ngoài phạm vi corpus."
+      },
+      {
+        "key": "D",
+        "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Grounding & abstention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Grounding & abstention",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Mọi câu từ chối đều là lỗi, kể cả ngoài phạm vi corpus.”\n\nVề Grounding & abstention, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q029"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "RRF score",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nDùng RRF với hằng số k=60; tài liệu đứng hạng 1 và 4 ở hai danh sách. Điểm tổng xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,25"
+      },
+      {
+        "key": "B",
+        "text": "0,03333"
+      },
+      {
+        "key": "C",
+        "text": "0,5"
+      },
+      {
+        "key": "D",
+        "text": "0,03202"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1/(60+1)+1/(60+4)≈0,032018; rank bắt đầu từ 1.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "RRF score",
+      "hypothetical"
+    ],
+    "learning_unit": "D07-C03",
+    "task": "calculate",
+    "id": "D07-Q030"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Grounding & abstention",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Grounding & abstention”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện.",
+    "model_answer": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả. Đánh giá cả câu có đáp án lẫn câu không đủ dữ kiện. Khi nối với Retrieval và memory: Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Nêu thiếu bằng chứng hoặc hỏi lại thay vì tạo câu trả lời và nguồn giả.",
+          "weight": 0.35
+        },
+        {
+          "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16,
+          17
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              5,
+              16
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Grounding & abstention",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Không có chunk đủ bằng chứng nhưng agent vẫn có thể viết đáp án trôi chảy.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Grounding & abstention, đồng thời xét Retrieval và memory. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q031"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine & embedding space",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cosine cao là bằng chứng quyền truy cập đã được cấp."
+      },
+      {
+        "key": "B",
+        "text": "Embedding chính là bản sao nguyên văn nhãn đúng của query."
+      },
+      {
+        "key": "C",
+        "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn."
+      },
+      {
+        "key": "D",
+        "text": "Cosine đo gần hướng vector; query và document phải tương thích model/dimensions."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cosine & embedding space”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Cosine & embedding space",
+      "day07",
+      "multi_lab"
+    ],
+    "learning_unit": "D07-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một query tiếng Việt cần khớp đoạn policy diễn đạt khác từ.\n\nChọn tất cả nhận định đúng về Cosine & embedding space trong tình huống này.",
+    "id": "D07-Q032"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memory thay thế được quyền truy cập và thời hạn lưu dữ liệu."
+      },
+      {
+        "key": "B",
+        "text": "Mở session mới tự bảo toàn toàn bộ context cũ của model."
+      },
+      {
+        "key": "C",
+        "text": "Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất."
+      },
+      {
+        "key": "D",
+        "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "multi_compare"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Agent cần vừa biết policy chung vừa nhớ lựa chọn của user qua phiên.\n\nChọn tất cả nhận định đúng về Retrieval và memory trong tình huống này.",
+    "id": "D07-Q033"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Hybrid & reranking",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích."
+      },
+      {
+        "key": "B",
+        "text": "Chọn R4 vì tên nâng cao dù dev không có bằng chứng."
+      },
+      {
+        "key": "C",
+        "text": "Điểm raw của BM25 và cosine luôn cộng trực tiếp được mà không cân nhắc."
+      },
+      {
+        "key": "D",
+        "text": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Hybrid & reranking”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kết hợp keyword và dense, rồi đánh giá reranking trên dev. Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Hybrid có thể bổ sung tín hiệu; rerank tăng chi phí và cần kiểm lợi ích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          13,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Hybrid & reranking",
+      "day07",
+      "multi_compare"
+    ],
+    "learning_unit": "D07-U05",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Dense retrieval bỏ lỡ mã sản phẩm chính xác trong một câu hỏi.\n\nChọn tất cả nhận định đúng về Hybrid & reranking trong tình huống này.",
+    "id": "D07-Q034"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Context selection",
+    "format": "essay_case",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBudget tài liệu 1.200 token, mỗi chunk đúng 350 token, không overhead. Có thể nhét nguyên tối đa bao nhiêu chunk?\n\nTrình bày kết quả, công thức, thay số và đơn vị. Nêu một giả định khiến phép tính này chưa đủ để ra quyết định vận hành.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "floor(1.200/350)=3, còn 150 token; không cắt giả sử nguyên chunk.",
+    "model_answer": "3 chunk. floor(1.200/350)=3, còn 150 token; không cắt giả sử nguyên chunk.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 3 chunk",
+          "weight": 0.45
+        },
+        {
+          "text": "floor(1.200/350)=3, còn 150 token; không cắt giả sử nguyên chunk.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Context selection",
+      "hypothetical"
+    ],
+    "learning_unit": "D07-C04",
+    "task": "calculate",
+    "id": "D07-Q035"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine & embedding space",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cosine cao là bằng chứng quyền truy cập đã được cấp."
+      },
+      {
+        "key": "B",
+        "text": "Embedding chính là bản sao nguyên văn nhãn đúng của query."
+      },
+      {
+        "key": "C",
+        "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn."
+      },
+      {
+        "key": "D",
+        "text": "Mọi vector cùng số chiều đều so được dù từ model khác nhau."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cosine & embedding space”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      }
+    },
+    "tags": [
+      "Cosine & embedding space",
+      "day07",
+      "define"
+    ],
+    "learning_unit": "D07-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Embedding chính là bản sao nguyên văn nhãn đúng của query.”\n\nVề Cosine & embedding space, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D07-Q036"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Retrieval và memory",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user."
+      },
+      {
+        "key": "B",
+        "text": "Chuyển toàn bộ memory của mọi user vào một namespace chung."
+      },
+      {
+        "key": "C",
+        "text": "Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Retrieval và memory với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retrieval và memory”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Chuyển toàn bộ memory của mọi user vào một namespace chung.” sai. Tách retrieval tri thức khỏi memory lịch sử và hồ sơ user. Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Context window không tự tạo long-term memory nếu thiếu cơ chế lưu/truy xuất.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          5,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Retrieval và memory",
+      "day07",
+      "critique"
+    ],
+    "learning_unit": "D07-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Agent cần vừa biết policy chung vừa nhớ lựa chọn của user qua phiên.\n\nTrong bản review về Retrieval và memory, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D07-Q037"
+  },
+  {
+    "day": 7,
+    "phase": "GD1",
+    "topic": "Cosine & embedding space",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cosine & embedding space”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions.",
+    "model_answer": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn. Cosine đo gần hướng vector; query và document phải tương thích model/dimensions. Khi nối với Metadata filter & freshness: Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả. Similarity không thay thế eligibility và governance của nguồn. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dùng embedding phù hợp và so độ gần trong cùng không gian biểu diễn.",
+          "weight": 0.35
+        },
+        {
+          "text": "Áp dụng filter đúng phạm vi, quyền và hiệu lực trước khi dùng kết quả.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day07.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day07.pdf",
+        "pages": [
+          9,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+        "file": "docs/REPRODUCE_DAY07.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day07.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day07.pdf",
+            "pages": [
+              12,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY07-NguyenBinhAn-2A202603606-Retrieval-Context-Engineering",
+            "file": "GUIDE.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Cosine & embedding space",
+      "day07",
+      "design"
+    ],
+    "learning_unit": "D07-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một query tiếng Việt cần khớp đoạn policy diễn đạt khác từ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Cosine & embedding space, đồng thời xét Metadata filter & freshness. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D07-Q038"
+  }
+]

@@ -1,0 +1,2065 @@
+[
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Baseline reduction",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nThời gian xử lý giảm từ 10 phút xuống 7 phút. Tỷ lệ giảm so baseline là bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "(10−7)/10 = 30%; mẫu số là baseline.",
+    "model_answer": "30%. (10−7)/10 = 30%; mẫu số là baseline.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 30%",
+          "weight": 0.45
+        },
+        {
+          "text": "(10−7)/10 = 30%; mẫu số là baseline.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Baseline reduction",
+      "hypothetical"
+    ],
+    "learning_unit": "D02-C02",
+    "task": "calculate",
+    "id": "D02-Q001"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Feasibility & stakeholder",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro."
+      },
+      {
+        "key": "B",
+        "text": "Có API key đồng nghĩa đã đủ tính khả thi vận hành."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ technical lead có liên quan; người duyệt và người chịu rủi ro không cần tham gia."
+      },
+      {
+        "key": "D",
+        "text": "Không có dữ liệu vẫn có thể xác nhận chắc chất lượng production."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feasibility & stakeholder”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feasibility & stakeholder",
+      "day02",
+      "case_lab"
+    ],
+    "learning_unit": "D02-U06",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Giải pháp có demo đẹp nhưng chưa ai nhận trách nhiệm dữ liệu và vận hành.\n\nKhi xử lý tình huống này theo Feasibility & stakeholder, hướng nào phù hợp nhất?",
+    "id": "D02-Q002"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Kiểm chứng hành vi",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Kiểm chứng hành vi”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+    "model_answer": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất. Đối chiếu `README.md` của lab Day02 và trang PDF 8, 11. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          8,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Kiểm chứng hành vi",
+      "day02",
+      "method"
+    ],
+    "learning_unit": "D02-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Người được hỏi nói rằng họ chắc chắn sẽ dùng công cụ trong tương lai.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Kiểm chứng hành vi: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D02-Q003"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "model_answer": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu. Khi nối với Problem first & Double Diamond: Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              7,
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Nhóm muốn đi tiếp mặc dù giả thuyết giá trị còn thiếu bằng chứng.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Gate 0 & acceptance tests, đồng thời xét Problem first & Double Diamond. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q004"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Problem first & Double Diamond",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Problem first & Double Diamond”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+    "model_answer": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng. Khi nối với Automate hay augment: Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "docs/02-deliverable-example.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Problem first & Double Diamond",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Brief yêu cầu làm chatbot nhưng chưa chỉ ra bước công việc bị nghẽn.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Problem first & Double Diamond, đồng thời xét Automate hay augment. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q005"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Cost-sensitive threshold",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nXác suất đã hiệu chuẩn; FP mất 80 đơn vị, FN mất 20; correct prediction không tốn phí. Ngưỡng Bayes chọn positive là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,5"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "0,2"
+      },
+      {
+        "key": "D",
+        "text": "0,8"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Chọn positive khi 80(1−p) ≤ 20p, tức p ≥ 0,8.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Cost-sensitive threshold",
+      "hypothetical"
+    ],
+    "learning_unit": "D02-C03",
+    "task": "calculate",
+    "id": "D02-Q006"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Problem first & Double Diamond",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ý kiến đồng ý của nhóm thay thế được hành vi người dùng thật."
+      },
+      {
+        "key": "B",
+        "text": "Chọn model trước rồi tìm một vấn đề để dùng model đó."
+      },
+      {
+        "key": "C",
+        "text": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ qua quy trình vì tên chatbot đã mô tả đủ nhu cầu."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Problem first & Double Diamond”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Problem first & Double Diamond",
+      "day02",
+      "case_lab"
+    ],
+    "learning_unit": "D02-U01",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Brief yêu cầu làm chatbot nhưng chưa chỉ ra bước công việc bị nghẽn.\n\nKhi xử lý tình huống này theo Problem first & Double Diamond, hướng nào phù hợp nhất?",
+    "id": "D02-Q007"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Success metric & baseline",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đo xong mới đặt ngưỡng bằng đúng kết quả vừa đạt."
+      },
+      {
+        "key": "B",
+        "text": "Số lượt mở ứng dụng tự chứng minh giá trị nghiệp vụ."
+      },
+      {
+        "key": "C",
+        "text": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline."
+      },
+      {
+        "key": "D",
+        "text": "Thiếu định nghĩa đo sẽ không có acceptance test nhất quán."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Success metric & baseline”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          13,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Success metric & baseline",
+      "day02",
+      "multi_lab"
+    ],
+    "learning_unit": "D02-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "PRD ghi cải thiện trải nghiệm nhưng không có ngưỡng hay dữ liệu đo.\n\nChọn tất cả nhận định đúng về Success metric & baseline trong tình huống này.",
+    "id": "D02-Q008"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Kiểm chứng hành vi",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dùng AI đóng người dùng thay phỏng vấn rồi gọi đó là dữ liệu thật."
+      },
+      {
+        "key": "B",
+        "text": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra."
+      },
+      {
+        "key": "C",
+        "text": "Bỏ mọi phản hồi trái với giả thuyết của nhóm."
+      },
+      {
+        "key": "D",
+        "text": "Coi lời khen giao diện là số đo thời gian được tiết kiệm."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Kiểm chứng hành vi”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          8,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Kiểm chứng hành vi",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Bỏ mọi phản hồi trái với giả thuyết của nhóm.”\n\nVề Kiểm chứng hành vi, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q009"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acceptance test chỉ được viết sau khi sản phẩm đã hoàn thành."
+      },
+      {
+        "key": "B",
+        "text": "Go là phần thưởng bắt buộc cho mọi nhóm làm đủ slide."
+      },
+      {
+        "key": "C",
+        "text": "No-Go có nghĩa mọi dữ liệu khảo sát đều vô ích."
+      },
+      {
+        "key": "D",
+        "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "case_scenario"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Nhóm muốn đi tiếp mặc dù giả thuyết giá trị còn thiếu bằng chứng.\n\nKhi xử lý tình huống này theo Gate 0 & acceptance tests, hướng nào phù hợp nhất?",
+    "id": "D02-Q010"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Automate hay augment",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Automate hay augment”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.",
+    "model_answer": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai. Khi nối với Kiểm chứng hành vi: Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro.",
+          "weight": 0.35
+        },
+        {
+          "text": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              8,
+              11
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Automate hay augment",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một tác vụ quyết định có chi phí sai cao và cần người chịu trách nhiệm.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Automate hay augment, đồng thời xét Kiểm chứng hành vi. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q011"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Automate hay augment",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro."
+      },
+      {
+        "key": "B",
+        "text": "Đặt cùng mức tự chủ cho mọi bước bất kể rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Có người trong quy trình thì không cần tiêu chí chất lượng."
+      },
+      {
+        "key": "D",
+        "text": "Tự động hóa toàn bộ chỉ vì model có benchmark ngôn ngữ cao."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Automate hay augment”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Automate hay augment",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có người trong quy trình thì không cần tiêu chí chất lượng.”\n\nVề Automate hay augment, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q012"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Automate hay augment",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có người trong quy trình thì không cần tiêu chí chất lượng."
+      },
+      {
+        "key": "B",
+        "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Tự động hóa toàn bộ chỉ vì model có benchmark ngôn ngữ cao."
+      },
+      {
+        "key": "D",
+        "text": "Đặt cùng mức tự chủ cho mọi bước bất kể rủi ro."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Automate hay augment”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Automate hay augment",
+      "day02",
+      "case_lab"
+    ],
+    "learning_unit": "D02-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tác vụ quyết định có chi phí sai cao và cần người chịu trách nhiệm.\n\nKhi xử lý tình huống này theo Automate hay augment, hướng nào phù hợp nhất?",
+    "id": "D02-Q013"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Feasibility & stakeholder",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Feasibility & stakeholder”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.",
+    "model_answer": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng. Đối chiếu `README.md` của lab Day02 và trang PDF 12, 16. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feasibility & stakeholder",
+      "day02",
+      "method"
+    ],
+    "learning_unit": "D02-U06",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Giải pháp có demo đẹp nhưng chưa ai nhận trách nhiệm dữ liệu và vận hành.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Feasibility & stakeholder: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D02-Q014"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "model_answer": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu. Đối chiếu `README.md` của lab Day02 và trang PDF 18, 24. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "method"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm muốn đi tiếp mặc dù giả thuyết giá trị còn thiếu bằng chứng.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Gate 0 & acceptance tests: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D02-Q015"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Feasibility & stakeholder",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ technical lead có liên quan; người duyệt và người chịu rủi ro không cần tham gia."
+      },
+      {
+        "key": "B",
+        "text": "Không có dữ liệu vẫn có thể xác nhận chắc chất lượng production."
+      },
+      {
+        "key": "C",
+        "text": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro."
+      },
+      {
+        "key": "D",
+        "text": "Có API key đồng nghĩa đã đủ tính khả thi vận hành."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feasibility & stakeholder”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feasibility & stakeholder",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không có dữ liệu vẫn có thể xác nhận chắc chất lượng production.”\n\nVề Feasibility & stakeholder, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q016"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Automate hay augment",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có người trong quy trình thì không cần tiêu chí chất lượng."
+      },
+      {
+        "key": "B",
+        "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai."
+      },
+      {
+        "key": "D",
+        "text": "Đặt cùng mức tự chủ cho mọi bước bất kể rủi ro."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Automate hay augment”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Automate hay augment",
+      "day02",
+      "multi_lab"
+    ],
+    "learning_unit": "D02-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một tác vụ quyết định có chi phí sai cao và cần người chịu trách nhiệm.\n\nChọn tất cả nhận định đúng về Automate hay augment trong tình huống này.",
+    "id": "D02-Q017"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Acceptance test chỉ được viết sau khi sản phẩm đã hoàn thành."
+      },
+      {
+        "key": "D",
+        "text": "No-Go có nghĩa mọi dữ liệu khảo sát đều vô ích."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "multi_lab"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Nhóm muốn đi tiếp mặc dù giả thuyết giá trị còn thiếu bằng chứng.\n\nChọn tất cả nhận định đúng về Gate 0 & acceptance tests trong tình huống này.",
+    "id": "D02-Q018"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Chi phí FP và FN",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ đếm các ca dự đoán đúng rồi bỏ qua toàn bộ ca sai."
+      },
+      {
+        "key": "B",
+        "text": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5."
+      },
+      {
+        "key": "C",
+        "text": "Tăng recall luôn giảm mọi chi phí dù chặn nhầm tăng mạnh."
+      },
+      {
+        "key": "D",
+        "text": "Ngưỡng 0,5 luôn tối ưu với mọi phân bố và chi phí."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chi phí FP và FN”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/01-worksheet.md"
+      }
+    },
+    "tags": [
+      "Chi phí FP và FN",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ đếm các ca dự đoán đúng rồi bỏ qua toàn bộ ca sai.”\n\nVề Chi phí FP và FN, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q019"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Chi phí FP và FN",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chi phí FP và FN”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.",
+    "model_answer": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ. Đối chiếu `docs/01-worksheet.md` của lab Day02 và trang PDF 14, 15. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab docs/01-worksheet.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/01-worksheet.md"
+      }
+    },
+    "tags": [
+      "Chi phí FP và FN",
+      "day02",
+      "method"
+    ],
+    "learning_unit": "D02-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chặn nhầm đơn COD hợp lệ và bỏ sót đơn từ chối có thiệt hại khác nhau.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Chi phí FP và FN: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D02-Q020"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Success metric & baseline",
+    "options": [
+      {
+        "key": "A",
+        "text": "Số lượt mở ứng dụng tự chứng minh giá trị nghiệp vụ."
+      },
+      {
+        "key": "B",
+        "text": "Đo xong mới đặt ngưỡng bằng đúng kết quả vừa đạt."
+      },
+      {
+        "key": "C",
+        "text": "Chỉ cần ghi model mới có vẻ trả lời tốt hơn."
+      },
+      {
+        "key": "D",
+        "text": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Success metric & baseline”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          13,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Success metric & baseline",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Số lượt mở ứng dụng tự chứng minh giá trị nghiệp vụ.”\n\nVề Success metric & baseline, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q021"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Expected error cost",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nCó 10 FP, mỗi FP mất 20.000đ; 5 FN, mỗi FN mất 100.000đ. Tổng tổn thất là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.500.000đ"
+      },
+      {
+        "key": "B",
+        "text": "300.000đ"
+      },
+      {
+        "key": "C",
+        "text": "500.000đ"
+      },
+      {
+        "key": "D",
+        "text": "700.000đ"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "10×20.000 + 5×100.000 = 700.000đ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          14
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Expected error cost",
+      "hypothetical"
+    ],
+    "learning_unit": "D02-C01",
+    "task": "calculate",
+    "id": "D02-Q022"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Kiểm chứng hành vi",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Kiểm chứng hành vi”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+    "model_answer": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất. Khi nối với Success metric & baseline: Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          8,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              13,
+              18
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "docs/02-deliverable-example.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Kiểm chứng hành vi",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Người được hỏi nói rằng họ chắc chắn sẽ dùng công cụ trong tương lai.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Kiểm chứng hành vi, đồng thời xét Success metric & baseline. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q023"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Feasibility & stakeholder",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Feasibility & stakeholder”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.",
+    "model_answer": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng. Khi nối với Gate 0 & acceptance tests: Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro.",
+          "weight": 0.35
+        },
+        {
+          "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              18,
+              24
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Feasibility & stakeholder",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Giải pháp có demo đẹp nhưng chưa ai nhận trách nhiệm dữ liệu và vận hành.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Feasibility & stakeholder, đồng thời xét Gate 0 & acceptance tests. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q024"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Problem first & Double Diamond",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Problem first & Double Diamond”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+    "model_answer": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Problem first & Double Diamond",
+      "day02",
+      "explain"
+    ],
+    "learning_unit": "D02-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Problem first & Double Diamond bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Bỏ qua quy trình vì tên chatbot đã mô tả đủ nhu cầu.” là một hiểu lầm.",
+    "id": "D02-Q025"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Success metric & baseline",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Success metric & baseline”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.",
+    "model_answer": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán. Khi nối với Chi phí FP và FN: Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline.",
+          "weight": 0.35
+        },
+        {
+          "text": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          13,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day02.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day02.pdf",
+            "pages": [
+              14,
+              15
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+            "file": "docs/01-worksheet.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Success metric & baseline",
+      "day02",
+      "design"
+    ],
+    "learning_unit": "D02-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "PRD ghi cải thiện trải nghiệm nhưng không có ngưỡng hay dữ liệu đo.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Success metric & baseline, đồng thời xét Chi phí FP và FN. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D02-Q026"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Automate hay augment",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Automate hay augment với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai."
+      },
+      {
+        "key": "D",
+        "text": "Tự động hóa toàn bộ chỉ vì model có benchmark ngôn ngữ cao."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Automate hay augment”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Tự động hóa toàn bộ chỉ vì model có benchmark ngôn ngữ cao.” sai. Ưu tiên hỗ trợ con người và giữ quyền phê duyệt ở bước rủi ro. Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Mức tự chủ được chọn theo bản chất từng tác vụ và hậu quả khi sai.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Automate hay augment",
+      "day02",
+      "critique"
+    ],
+    "learning_unit": "D02-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Một tác vụ quyết định có chi phí sai cao và cần người chịu trách nhiệm.\n\nTrong bản review về Automate hay augment, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D02-Q027"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Problem first & Double Diamond",
+    "options": [
+      {
+        "key": "A",
+        "text": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp."
+      },
+      {
+        "key": "B",
+        "text": "Bỏ qua quy trình vì tên chatbot đã mô tả đủ nhu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Ý kiến đồng ý của nhóm thay thế được hành vi người dùng thật."
+      },
+      {
+        "key": "D",
+        "text": "Chọn model trước rồi tìm một vấn đề để dùng model đó."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Problem first & Double Diamond”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Khảo sát actor, quy trình và bottleneck trước khi chọn giải pháp. Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Discover mở rộng hiểu biết; Define hội tụ về vấn đề được kiểm chứng.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Problem first & Double Diamond",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Ý kiến đồng ý của nhóm thay thế được hành vi người dùng thật.”\n\nVề Problem first & Double Diamond, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q028"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Chi phí FP và FN",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ đếm các ca dự đoán đúng rồi bỏ qua toàn bộ ca sai."
+      },
+      {
+        "key": "B",
+        "text": "FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ."
+      },
+      {
+        "key": "C",
+        "text": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5."
+      },
+      {
+        "key": "D",
+        "text": "Tăng recall luôn giảm mọi chi phí dù chặn nhầm tăng mạnh."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chi phí FP và FN”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/01-worksheet.md"
+      }
+    },
+    "tags": [
+      "Chi phí FP và FN",
+      "day02",
+      "multi_lab"
+    ],
+    "learning_unit": "D02-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chặn nhầm đơn COD hợp lệ và bỏ sót đơn từ chối có thiệt hại khác nhau.\n\nChọn tất cả nhận định đúng về Chi phí FP và FN trong tình huống này.",
+    "id": "D02-Q029"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Success metric & baseline",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Success metric & baseline”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.",
+    "model_answer": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline. Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ghi hướng cải thiện, ngưỡng định lượng và cách đo so với baseline.",
+          "weight": 0.45
+        },
+        {
+          "text": "Thiếu định nghĩa đo sẽ không có acceptance test nhất quán.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          13,
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/02-deliverable-example.md"
+      }
+    },
+    "tags": [
+      "Success metric & baseline",
+      "day02",
+      "explain"
+    ],
+    "learning_unit": "D02-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Success metric & baseline bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Đo xong mới đặt ngưỡng bằng đúng kết quả vừa đạt.” là một hiểu lầm.",
+    "id": "D02-Q030"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Chi phí FP và FN",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5."
+      },
+      {
+        "key": "B",
+        "text": "Chỉ đếm các ca dự đoán đúng rồi bỏ qua toàn bộ ca sai."
+      },
+      {
+        "key": "C",
+        "text": "Ngưỡng 0,5 luôn tối ưu với mọi phân bố và chi phí."
+      },
+      {
+        "key": "D",
+        "text": "Tăng recall luôn giảm mọi chi phí dù chặn nhầm tăng mạnh."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chi phí FP và FN”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Chọn ngưỡng theo chi phí hai loại sai thay vì mặc định 0,5. FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: FP và FN có hậu quả kinh tế khác nhau nên một accuracy chung chưa đủ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "docs/01-worksheet.md"
+      }
+    },
+    "tags": [
+      "Chi phí FP và FN",
+      "day02",
+      "case_lab"
+    ],
+    "learning_unit": "D02-U05",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Chặn nhầm đơn COD hợp lệ và bỏ sót đơn từ chối có thiệt hại khác nhau.\n\nKhi xử lý tình huống này theo Chi phí FP và FN, hướng nào phù hợp nhất?",
+    "id": "D02-Q031"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": [
+      {
+        "key": "A",
+        "text": "Go là phần thưởng bắt buộc cho mọi nhóm làm đủ slide."
+      },
+      {
+        "key": "B",
+        "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Acceptance test chỉ được viết sau khi sản phẩm đã hoàn thành."
+      },
+      {
+        "key": "D",
+        "text": "No-Go có nghĩa mọi dữ liệu khảo sát đều vô ích."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "define"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Acceptance test chỉ được viết sau khi sản phẩm đã hoàn thành.”\n\nVề Gate 0 & acceptance tests, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D02-Q032"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Kiểm chứng hành vi",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Kiểm chứng hành vi”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+    "model_answer": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra. Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi về lần gần nhất họ gặp vấn đề và cách xử lý đã xảy ra.",
+          "weight": 0.45
+        },
+        {
+          "text": "Lời hứa sử dụng không tương đương bằng chứng về pain và tần suất.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          8,
+          11
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Kiểm chứng hành vi",
+      "day02",
+      "explain"
+    ],
+    "learning_unit": "D02-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Kiểm chứng hành vi bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Dùng AI đóng người dùng thay phỏng vấn rồi gọi đó là dữ liệu thật.” là một hiểu lầm.",
+    "id": "D02-Q033"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Feasibility & stakeholder",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có API key đồng nghĩa đã đủ tính khả thi vận hành."
+      },
+      {
+        "key": "B",
+        "text": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Không có dữ liệu vẫn có thể xác nhận chắc chất lượng production."
+      },
+      {
+        "key": "D",
+        "text": "Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Feasibility & stakeholder”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Kiểm dữ liệu, khả năng chịu lỗi, quy trình và người chịu rủi ro. Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Value, Usability, Feasibility và Viability là các chiều cần cân nhắc riêng.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          12,
+          16
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Feasibility & stakeholder",
+      "day02",
+      "multi_lab"
+    ],
+    "learning_unit": "D02-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Giải pháp có demo đẹp nhưng chưa ai nhận trách nhiệm dữ liệu và vận hành.\n\nChọn tất cả nhận định đúng về Feasibility & stakeholder trong tình huống này.",
+    "id": "D02-Q034"
+  },
+  {
+    "day": 2,
+    "phase": "GD1",
+    "topic": "Gate 0 & acceptance tests",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Gate 0 & acceptance tests”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "model_answer": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp. Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Ra Go, Not Yet hoặc No-Go kèm bằng chứng và điều kiện kiểm chứng tiếp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Quyết định không dùng AI vẫn hợp lý nếu baseline đơn giản đáp ứng nhu cầu.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day02.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day02.pdf",
+        "pages": [
+          18,
+          24
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY02-TheHiChewTeam-DiscoveryProblemFraming",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Gate 0 & acceptance tests",
+      "day02",
+      "explain"
+    ],
+    "learning_unit": "D02-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Gate 0 & acceptance tests bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “No-Go có nghĩa mọi dữ liệu khảo sát đều vô ích.” là một hiểu lầm.",
+    "id": "D02-Q035"
+  }
+]

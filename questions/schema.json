@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AITC question",
+  "type": "object",
+  "required": ["id", "day", "phase", "topic", "format", "category", "difficulty", "question", "options", "correct_answers", "hint", "explanation", "rubric", "model_answer", "references", "tags"],
+  "properties": {
+    "id": {"type":"string", "pattern":"^D(0[1-9]|1[0-9]|2[0-8])-Q[0-9]{3}$"},
+    "day": {"type":"integer", "minimum":1, "maximum":28},
+    "phase": {"enum":["GD1","GD2-T2"]},
+    "topic": {"type":"string", "minLength":1},
+    "format": {"enum":["mcq_single","mcq_multi","short_answer","essay_case"]},
+    "category": {"enum":["knowledge","lab_practical","scenario","comparison","calculation_metrics"]},
+    "difficulty": {"enum":["easy","medium","hard"]},
+    "question": {"type":"string", "minLength":20},
+    "options": {"type":["array","null"], "items":{"type":"object","required":["key","text"],"properties":{"key":{"enum":["A","B","C","D"]},"text":{"type":"string","minLength":1}}}},
+    "correct_answers": {"type":["array","null"], "items":{"type":"string"}},
+    "hint": {"type":"string", "minLength":1},
+    "explanation": {"type":"string", "minLength":10},
+    "rubric": {"type":["object","null"], "properties":{"key_points":{"type":"array","minItems":2,"items":{"type":"object","required":["text","weight"],"properties":{"text":{"type":"string","minLength":1},"weight":{"type":"number","minimum":0,"maximum":1}}}}}},
+    "model_answer": {"type":["string","null"]},
+    "references": {"type":"object","required":["kb_file","kb_anchor","slide","lab"],"properties":{"kb_file":{"type":"string"},"kb_anchor":{"type":"string"},"slide":{"type":"object","required":["file","pages"],"properties":{"file":{"type":"string"},"pages":{"type":"array","minItems":1,"items":{"type":"integer","minimum":1}}}},"lab":{"type":"object","required":["repo","file"],"properties":{"repo":{"type":"string"},"file":{"type":"string"}}}}},
+    "tags": {"type":"array", "minItems":1, "items":{"type":"string"}}
+  },
+  "allOf": [
+    {"if":{"properties":{"format":{"enum":["mcq_single","mcq_multi"]}}},"then":{"properties":{"options":{"type":"array","minItems":4,"maxItems":4},"correct_answers":{"type":"array","minItems":1}}}},
+    {"if":{"properties":{"format":{"enum":["short_answer","essay_case"]}}},"then":{"properties":{"options":{"type":"null"},"correct_answers":{"type":"null"},"rubric":{"type":"object","required":["key_points"]},"model_answer":{"type":"string","minLength":10}}}}
+  ]
+}

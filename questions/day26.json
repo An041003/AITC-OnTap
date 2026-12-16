@@ -1,0 +1,2198 @@
+[
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+    "model_answer": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate. Khi nối với OTel trace context: Truyền context và liên kết root/child span cùng version bundle. Trace identity và parent relation giúp lần đường đi end-to-end. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence.",
+          "weight": 0.35
+        },
+        {
+          "text": "Truyền context và liên kết root/child span cùng version bundle.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-05",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              12,
+              13
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Hotfix cần override gate do sự cố nhưng rủi ro chưa biến mất.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Approval & override audit, đồng thời xét OTel trace context. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q001"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Canary cohort",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nPhân canary 10% của 1.000 session độc lập, chọn đúng quota. Bao nhiêu session vào canary?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.100 session"
+      },
+      {
+        "key": "B",
+        "text": "900 session"
+      },
+      {
+        "key": "C",
+        "text": "10 session"
+      },
+      {
+        "key": "D",
+        "text": "100 session"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "1.000×0,1=100; giữ cùng variant trong session.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Canary cohort",
+      "hypothetical"
+    ],
+    "learning_unit": "D26-C02",
+    "task": "calculate",
+    "id": "D26-Q002"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Shadow, canary, full rollout",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Shadow, canary, full rollout”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+    "model_answer": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback.",
+          "weight": 0.45
+        },
+        {
+          "text": "Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Shadow, canary, full rollout",
+      "day26",
+      "explain"
+    ],
+    "learning_unit": "D26-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Shadow, canary, full rollout bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Mỗi request cùng session phải ngẫu nhiên đổi variant để cân bằng.” là một hiểu lầm.",
+    "id": "D26-Q003"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Drift & online eval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Drift & online eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+    "model_answer": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests.",
+          "weight": 0.45
+        },
+        {
+          "text": "Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Drift & online eval",
+      "day26",
+      "explain"
+    ],
+    "learning_unit": "D26-U06",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Drift & online eval bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Chỉ cần đổi version label để xóa quality drift.” là một hiểu lầm.",
+    "id": "D26-Q004"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Drift & online eval",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Drift & online eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+    "model_answer": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm. Khi nối với Rollback & reproducibility: Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests.",
+          "weight": 0.35
+        },
+        {
+          "text": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-07",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              8,
+              21
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Drift & online eval",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U06",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Metric hạ tầng ổn nhưng user feedback xấu đi ở một loại ticket.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Drift & online eval, đồng thời xét Rollback & reproducibility. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q005"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Budget guardrail in release",
+    "format": "mcq_multi",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nJob dùng 20 compute-minute giá 0,1 USD/phút và token phí 3 USD. Tổng chi phí hai trục là bao nhiêu?\n\nChọn tất cả nhận định đúng về kết quả và cách tính.",
+    "options": [
+      {
+        "key": "A",
+        "text": "3 USD"
+      },
+      {
+        "key": "B",
+        "text": "2 USD"
+      },
+      {
+        "key": "C",
+        "text": "20×0,1+3=5 USD; cần kiểm cả compute lẫn token."
+      },
+      {
+        "key": "D",
+        "text": "5 USD"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "20×0,1+3=5 USD; cần kiểm cả compute lẫn token.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          10
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Budget guardrail in release",
+      "hypothetical"
+    ],
+    "learning_unit": "D26-C03",
+    "task": "calculate",
+    "id": "D26-Q006"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "OTel trace context",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trace identity và parent relation giúp lần đường đi end-to-end."
+      },
+      {
+        "key": "B",
+        "text": "Truyền context và liên kết root/child span cùng version bundle."
+      },
+      {
+        "key": "C",
+        "text": "Log timestamp gần nhau tự bảo đảm mọi event cùng request."
+      },
+      {
+        "key": "D",
+        "text": "OTel có nghĩa phải ghi nguyên secret vào span attributes."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OTel trace context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền context và liên kết root/child span cùng version bundle. Trace identity và parent relation giúp lần đường đi end-to-end.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trace identity và parent relation giúp lần đường đi end-to-end.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trace identity và parent relation giúp lần đường đi end-to-end.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OTel trace context",
+      "day26",
+      "multi_lab"
+    ],
+    "learning_unit": "D26-U05",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một task đi qua queue và worker nhưng trace bị đứt thành nhiều cây.\n\nChọn tất cả nhận định đúng về OTel trace context trong tình huống này.",
+    "id": "D26-Q007"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "OTel trace context",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “OTel trace context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền context và liên kết root/child span cùng version bundle. Trace identity và parent relation giúp lần đường đi end-to-end.",
+    "model_answer": "Truyền context và liên kết root/child span cùng version bundle. Trace identity và parent relation giúp lần đường đi end-to-end. Khi nối với Drift & online eval: Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Truyền context và liên kết root/child span cùng version bundle.",
+          "weight": 0.35
+        },
+        {
+          "text": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              18,
+              20
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "OTel trace context",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một task đi qua queue và worker nhưng trace bị đứt thành nhiều cây.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo OTel trace context, đồng thời xét Drift & online eval. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q008"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gói prompt, model, tham số và tool schema thành release unit có digest."
+      },
+      {
+        "key": "B",
+        "text": "Nhãn production là hash bất biến của mọi lần deploy."
+      },
+      {
+        "key": "C",
+        "text": "Sửa bundle đã đăng ký rồi giữ nguyên digest để dễ rollback."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ prompt text đủ định danh mọi hành vi của release."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Nhãn production là hash bất biến của mọi lần deploy.”\n\nVề Immutable bundle & digest, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q009"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gói prompt, model, tham số và tool schema thành release unit có digest.",
+          "weight": 0.45
+        },
+        {
+          "text": "Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "explain"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Immutable bundle & digest bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Sửa bundle đã đăng ký rồi giữ nguyên digest để dễ rollback.” là một hiểu lầm.",
+    "id": "D26-Q010"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một chữ approved không gắn bundle cho phép mọi release sau."
+      },
+      {
+        "key": "B",
+        "text": "Override là quyết định có trách nhiệm và audit, không sửa kết quả gate."
+      },
+      {
+        "key": "C",
+        "text": "Xóa audit log sau rollback để tránh gây nhầm lẫn."
+      },
+      {
+        "key": "D",
+        "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "multi_compare"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "multi_compare",
+    "format": "mcq_multi",
+    "category": "comparison",
+    "difficulty": "medium",
+    "question": "Hotfix cần override gate do sự cố nhưng rủi ro chưa biến mất.\n\nChọn tất cả nhận định đúng về Approval & override audit trong tình huống này.",
+    "id": "D26-Q011"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "PASS, FAIL, INCONCLUSIVE",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt."
+      },
+      {
+        "key": "B",
+        "text": "INCONCLUSIVE chính là một cách viết khác của PASS."
+      },
+      {
+        "key": "C",
+        "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS."
+      },
+      {
+        "key": "D",
+        "text": "Vượt ngưỡng tuyệt đối thì được phép tụt mạnh so baseline."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PASS, FAIL, INCONCLUSIVE”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PASS, FAIL, INCONCLUSIVE",
+      "day26",
+      "multi_lab"
+    ],
+    "learning_unit": "D26-U02",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Candidate thiếu đủ sample để kết luận nhưng chưa thấy lỗi rõ.\n\nChọn tất cả nhận định đúng về PASS, FAIL, INCONCLUSIVE trong tình huống này.",
+    "id": "D26-Q012"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Drift & online eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Drift & online eval với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests."
+      },
+      {
+        "key": "C",
+        "text": "CPU không tăng nghĩa là không có model regression."
+      },
+      {
+        "key": "D",
+        "text": "Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Drift & online eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “CPU không tăng nghĩa là không có model regression.” sai. Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Drift & online eval",
+      "day26",
+      "critique"
+    ],
+    "learning_unit": "D26-U06",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Metric hạ tầng ổn nhưng user feedback xấu đi ở một loại ticket.\n\nTrong bản review về Drift & online eval, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D26-Q013"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Shadow, canary, full rollout",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mỗi request cùng session phải ngẫu nhiên đổi variant để cân bằng."
+      },
+      {
+        "key": "B",
+        "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback."
+      },
+      {
+        "key": "C",
+        "text": "Canary có ít traffic nên không cần quan sát hay thời gian tối thiểu."
+      },
+      {
+        "key": "D",
+        "text": "Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Shadow, canary, full rollout”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Shadow, canary, full rollout",
+      "day26",
+      "multi_lab"
+    ],
+    "learning_unit": "D26-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Muốn thử bản mới trước khi đưa toàn bộ user sang candidate.\n\nChọn tất cả nhận định đúng về Shadow, canary, full rollout trong tình huống này.",
+    "id": "D26-Q014"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nhãn production là hash bất biến của mọi lần deploy."
+      },
+      {
+        "key": "B",
+        "text": "Sửa bundle đã đăng ký rồi giữ nguyên digest để dễ rollback."
+      },
+      {
+        "key": "C",
+        "text": "Gói prompt, model, tham số và tool schema thành release unit có digest."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ prompt text đủ định danh mọi hành vi của release."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "case_scenario"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Prompt không đổi tên version nhưng model parameters đã bị sửa.\n\nKhi xử lý tình huống này theo Immutable bundle & digest, hướng nào phù hợp nhất?",
+    "id": "D26-Q015"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến. Khi nối với PASS, FAIL, INCONCLUSIVE: Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gói prompt, model, tham số và tool schema thành release unit có digest.",
+          "weight": 0.35
+        },
+        {
+          "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-02",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Prompt không đổi tên version nhưng model parameters đã bị sửa.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Immutable bundle & digest, đồng thời xét PASS, FAIL, INCONCLUSIVE. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q016"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến."
+      },
+      {
+        "key": "B",
+        "text": "Nhãn production là hash bất biến của mọi lần deploy."
+      },
+      {
+        "key": "C",
+        "text": "Gói prompt, model, tham số và tool schema thành release unit có digest."
+      },
+      {
+        "key": "D",
+        "text": "Sửa bundle đã đăng ký rồi giữ nguyên digest để dễ rollback."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "multi_lab"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Prompt không đổi tên version nhưng model parameters đã bị sửa.\n\nChọn tất cả nhận định đúng về Immutable bundle & digest trong tình huống này.",
+    "id": "D26-Q017"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Immutable bundle & digest",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Immutable bundle & digest”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến.",
+    "model_answer": "Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến. Đối chiếu `README.md` của lab Day26 và trang PDF 1, 2. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gói prompt, model, tham số và tool schema thành release unit có digest.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Immutable bundle & digest",
+      "day26",
+      "method"
+    ],
+    "learning_unit": "D26-U01",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Prompt không đổi tên version nhưng model parameters đã bị sửa.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Immutable bundle & digest: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D26-Q018"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Baseline regression",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nBaseline 0,90, candidate 0,86; policy chỉ cho giảm tối đa 0,02. Candidate còn vượt floor 0,80. Gate regression có qua không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không; giảm 0,04"
+      },
+      {
+        "key": "B",
+        "text": "Có; vì chỉ giảm 0,02"
+      },
+      {
+        "key": "C",
+        "text": "Không; vì candidate dưới 0,80"
+      },
+      {
+        "key": "D",
+        "text": "Có; vì vẫn trên 0,80"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Delta=0,86−0,90=−0,04 < −0,02; qua floor không bù được regression.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Baseline regression",
+      "hypothetical"
+    ],
+    "learning_unit": "D26-C01",
+    "task": "calculate",
+    "id": "D26-Q019"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Drift & online eval",
+    "options": [
+      {
+        "key": "A",
+        "text": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests."
+      },
+      {
+        "key": "B",
+        "text": "Dataset test không cần version nếu câu chữ ít thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "CPU không tăng nghĩa là không có model regression."
+      },
+      {
+        "key": "D",
+        "text": "Chỉ cần đổi version label để xóa quality drift."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Drift & online eval”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Theo dõi input/output drift và quality, chuyển case lỗi thành regression tests. Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Drift là tín hiệu cần điều tra; không phải mọi drift đều chứng minh quality giảm.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Drift & online eval",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dataset test không cần version nếu câu chữ ít thay đổi.”\n\nVề Drift & online eval, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q020"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Rollback & reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback."
+      },
+      {
+        "key": "B",
+        "text": "Bấm rollback nghĩa là mọi request tương lai lập tức đúng."
+      },
+      {
+        "key": "C",
+        "text": "Rollback cho phép sửa âm thầm bundle bất biến đã công bố."
+      },
+      {
+        "key": "D",
+        "text": "Không cần lưu dataset/judge version vì đã có tên model."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rollback & reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Rollback & reproducibility",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Không cần lưu dataset/judge version vì đã có tên model.”\n\nVề Rollback & reproducibility, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q021"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "PASS, FAIL, INCONCLUSIVE",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PASS, FAIL, INCONCLUSIVE”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.",
+    "model_answer": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt. Đối chiếu `README.md` của lab Day26 và trang PDF 5, 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PASS, FAIL, INCONCLUSIVE",
+      "day26",
+      "method"
+    ],
+    "learning_unit": "D26-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Candidate thiếu đủ sample để kết luận nhưng chưa thấy lỗi rõ.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề PASS, FAIL, INCONCLUSIVE: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D26-Q022"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Shadow, canary, full rollout",
+    "options": [
+      {
+        "key": "A",
+        "text": "Canary có ít traffic nên không cần quan sát hay thời gian tối thiểu."
+      },
+      {
+        "key": "B",
+        "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback."
+      },
+      {
+        "key": "C",
+        "text": "Shadow luôn gây side effect thật giống production."
+      },
+      {
+        "key": "D",
+        "text": "Mỗi request cùng session phải ngẫu nhiên đổi variant để cân bằng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Shadow, canary, full rollout”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Shadow, canary, full rollout",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Canary có ít traffic nên không cần quan sát hay thời gian tối thiểu.”\n\nVề Shadow, canary, full rollout, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q023"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi FAIL thành PASS trong report để biểu diễn đã override."
+      },
+      {
+        "key": "B",
+        "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence."
+      },
+      {
+        "key": "C",
+        "text": "Một chữ approved không gắn bundle cho phép mọi release sau."
+      },
+      {
+        "key": "D",
+        "text": "Xóa audit log sau rollback để tránh gây nhầm lẫn."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "case_scenario"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Hotfix cần override gate do sự cố nhưng rủi ro chưa biến mất.\n\nKhi xử lý tình huống này theo Approval & override audit, hướng nào phù hợp nhất?",
+    "id": "D26-Q024"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Một chữ approved không gắn bundle cho phép mọi release sau."
+      },
+      {
+        "key": "B",
+        "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence."
+      },
+      {
+        "key": "C",
+        "text": "Xóa audit log sau rollback để tránh gây nhầm lẫn."
+      },
+      {
+        "key": "D",
+        "text": "Đổi FAIL thành PASS trong report để biểu diễn đã override."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Xóa audit log sau rollback để tránh gây nhầm lẫn.”\n\nVề Approval & override audit, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q025"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Drift absolute delta",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nTỷ lệ ticket priority=high đổi từ 10% lên 16%. Mức tăng theo điểm phần trăm là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,6 điểm phần trăm"
+      },
+      {
+        "key": "B",
+        "text": "60 điểm phần trăm"
+      },
+      {
+        "key": "C",
+        "text": "1,6 điểm phần trăm"
+      },
+      {
+        "key": "D",
+        "text": "6 điểm phần trăm"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "16%−10%=6 điểm phần trăm; tăng tương đối là 60%, khác đơn vị.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "calculation-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          18
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Drift absolute delta",
+      "hypothetical"
+    ],
+    "learning_unit": "D26-C04",
+    "task": "calculate",
+    "id": "D26-Q026"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Shadow, canary, full rollout",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Shadow, canary, full rollout”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+    "model_answer": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau. Khi nối với Approval & override audit: Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              8
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Shadow, canary, full rollout",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Muốn thử bản mới trước khi đưa toàn bộ user sang candidate.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Shadow, canary, full rollout, đồng thời xét Approval & override audit. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q027"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+    "model_answer": "Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence.",
+          "weight": 0.45
+        },
+        {
+          "text": "Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "explain"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Approval & override audit bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một chữ approved không gắn bundle cho phép mọi release sau.” là một hiểu lầm.",
+    "id": "D26-Q028"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "PASS, FAIL, INCONCLUSIVE",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không có report đồng nghĩa mọi metric đạt."
+      },
+      {
+        "key": "B",
+        "text": "Vượt ngưỡng tuyệt đối thì được phép tụt mạnh so baseline."
+      },
+      {
+        "key": "C",
+        "text": "INCONCLUSIVE chính là một cách viết khác của PASS."
+      },
+      {
+        "key": "D",
+        "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PASS, FAIL, INCONCLUSIVE”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PASS, FAIL, INCONCLUSIVE",
+      "day26",
+      "case_lab"
+    ],
+    "learning_unit": "D26-U02",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Candidate thiếu đủ sample để kết luận nhưng chưa thấy lỗi rõ.\n\nKhi xử lý tình huống này theo PASS, FAIL, INCONCLUSIVE, hướng nào phù hợp nhất?",
+    "id": "D26-Q029"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Shadow, canary, full rollout",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Shadow, canary, full rollout”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau.",
+    "model_answer": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau. Đối chiếu `README.md` của lab Day26 và trang PDF 6, 7. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Shadow, canary, full rollout",
+      "day26",
+      "method"
+    ],
+    "learning_unit": "D26-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Muốn thử bản mới trước khi đưa toàn bộ user sang candidate.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Shadow, canary, full rollout: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D26-Q030"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "PASS, FAIL, INCONCLUSIVE",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “PASS, FAIL, INCONCLUSIVE”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.",
+    "model_answer": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt. Khi nối với Shadow, canary, full rollout: Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback. Đơn vị session có thể phù hợp hơn từng lượt chat phụ thuộc nhau. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS.",
+          "weight": 0.35
+        },
+        {
+          "text": "Đi theo stage, phân cohort ổn định và có điều kiện chuyển/rollback.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-03",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              6,
+              7
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "PASS, FAIL, INCONCLUSIVE",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U02",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Candidate thiếu đủ sample để kết luận nhưng chưa thấy lỗi rõ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo PASS, FAIL, INCONCLUSIVE, đồng thời xét Shadow, canary, full rollout. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q031"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Approval & override audit",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Approval & override audit với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Override là quyết định có trách nhiệm và audit, không sửa kết quả gate."
+      },
+      {
+        "key": "C",
+        "text": "Gắn approval với đúng digest, lý do, ticket, policy và evidence."
+      },
+      {
+        "key": "D",
+        "text": "Đổi FAIL thành PASS trong report để biểu diễn đã override."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Approval & override audit”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Đổi FAIL thành PASS trong report để biểu diễn đã override.” sai. Gắn approval với đúng digest, lý do, ticket, policy và evidence. Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Override là quyết định có trách nhiệm và audit, không sửa kết quả gate.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Approval & override audit",
+      "day26",
+      "critique"
+    ],
+    "learning_unit": "D26-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Hotfix cần override gate do sự cố nhưng rủi ro chưa biến mất.\n\nTrong bản review về Approval & override audit, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D26-Q032"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "OTel trace context",
+    "options": [
+      {
+        "key": "A",
+        "text": "Truyền context và liên kết root/child span cùng version bundle."
+      },
+      {
+        "key": "B",
+        "text": "Log timestamp gần nhau tự bảo đảm mọi event cùng request."
+      },
+      {
+        "key": "C",
+        "text": "Mỗi span tự sinh trace ID mới để không trùng."
+      },
+      {
+        "key": "D",
+        "text": "OTel có nghĩa phải ghi nguyên secret vào span attributes."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “OTel trace context”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Truyền context và liên kết root/child span cùng version bundle. Trace identity và parent relation giúp lần đường đi end-to-end.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Trace identity và parent relation giúp lần đường đi end-to-end.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Trace identity và parent relation giúp lần đường đi end-to-end.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Trace identity và parent relation giúp lần đường đi end-to-end.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "OTel trace context",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “OTel có nghĩa phải ghi nguyên secret vào span attributes.”\n\nVề OTel trace context, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q033"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Rollback & reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback."
+      },
+      {
+        "key": "B",
+        "text": "Bấm rollback nghĩa là mọi request tương lai lập tức đúng."
+      },
+      {
+        "key": "C",
+        "text": "Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Rollback & reproducibility với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rollback & reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Bấm rollback nghĩa là mọi request tương lai lập tức đúng.” sai. Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Rollback & reproducibility",
+      "day26",
+      "critique"
+    ],
+    "learning_unit": "D26-U07",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Production alias vừa rollback nhưng cache client còn trỏ bản cũ.\n\nTrong bản review về Rollback & reproducibility, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D26-Q034"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Rollback & reproducibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Rollback & reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.",
+    "model_answer": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản. Khi nối với Immutable bundle & digest: Gói prompt, model, tham số và tool schema thành release unit có digest. Alias production có thể di chuyển; nội dung version đã đăng ký phải bất biến. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback.",
+          "weight": 0.35
+        },
+        {
+          "text": "Gói prompt, model, tham số và tool schema thành release unit có digest.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day26.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day26.pdf",
+            "pages": [
+              1,
+              2
+            ]
+          },
+          "lab": {
+            "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Rollback & reproducibility",
+      "day26",
+      "design"
+    ],
+    "learning_unit": "D26-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Production alias vừa rollback nhưng cache client còn trỏ bản cũ.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Rollback & reproducibility, đồng thời xét Immutable bundle & digest. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D26-Q035"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "Rollback & reproducibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback."
+      },
+      {
+        "key": "B",
+        "text": "Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản."
+      },
+      {
+        "key": "C",
+        "text": "Rollback cho phép sửa âm thầm bundle bất biến đã công bố."
+      },
+      {
+        "key": "D",
+        "text": "Không cần lưu dataset/judge version vì đã có tên model."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Rollback & reproducibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Xác minh digest thực chạy, thời hạn cache và chất lượng sau rollback. Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Di chuyển alias không bảo đảm mọi client lập tức thấy cùng phiên bản.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          8,
+          21
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Rollback & reproducibility",
+      "day26",
+      "multi_lab"
+    ],
+    "learning_unit": "D26-U07",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Production alias vừa rollback nhưng cache client còn trỏ bản cũ.\n\nChọn tất cả nhận định đúng về Rollback & reproducibility trong tình huống này.",
+    "id": "D26-Q036"
+  },
+  {
+    "day": 26,
+    "phase": "GD2-T2",
+    "topic": "PASS, FAIL, INCONCLUSIVE",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vượt ngưỡng tuyệt đối thì được phép tụt mạnh so baseline."
+      },
+      {
+        "key": "B",
+        "text": "Không có report đồng nghĩa mọi metric đạt."
+      },
+      {
+        "key": "C",
+        "text": "INCONCLUSIVE chính là một cách viết khác của PASS."
+      },
+      {
+        "key": "D",
+        "text": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “PASS, FAIL, INCONCLUSIVE”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Giữ INCONCLUSIVE khi bằng chứng chưa đủ; không biến thiếu dữ liệu thành PASS. Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Gate so cả ngưỡng tuyệt đối và regression theo policy đã chốt.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day26.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day26.pdf",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-Track2-DAY26-NguyenBinhAn-2A202603606-LLMOps-AgentOps-Release-Observability",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "PASS, FAIL, INCONCLUSIVE",
+      "day26",
+      "define"
+    ],
+    "learning_unit": "D26-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “INCONCLUSIVE chính là một cách viết khác của PASS.”\n\nVề PASS, FAIL, INCONCLUSIVE, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D26-Q037"
+  }
+]

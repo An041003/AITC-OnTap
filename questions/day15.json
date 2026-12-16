@@ -1,0 +1,1719 @@
+[
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích."
+      },
+      {
+        "key": "B",
+        "text": "Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh."
+      },
+      {
+        "key": "C",
+        "text": "Ưu tiên sở thích được phép bỏ qua ràng buộc an toàn."
+      },
+      {
+        "key": "D",
+        "text": "Model được sửa lịch show để đáp ứng yêu cầu của user."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "multi_lab"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Lịch vui chơi do model đề xuất vi phạm giờ show và thời gian đi bộ.\n\nChọn tất cả nhận định đúng về Constraints trong planner trong tình huống này.",
+    "id": "D15-Q001"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "model_answer": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh. Đối chiếu `README.md` của lab Day15 và trang PDF 2, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "method"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Lịch vui chơi do model đề xuất vi phạm giờ show và thời gian đi bộ.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Constraints trong planner: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D15-Q002"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Chọn track có chủ đích",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chọn track có chủ đích”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "model_answer": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track.",
+          "weight": 0.45
+        },
+        {
+          "text": "Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Chọn track có chủ đích",
+      "day15",
+      "explain"
+    ],
+    "learning_unit": "D15-U03",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Chọn track có chủ đích bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Không cần thử công việc hạ tầng trước khi chọn chuyên sâu hạ tầng.” là một hiểu lầm.",
+    "id": "D15-Q003"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Budget group",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nGia đình có 2 người lớn vé 100.000đ và 1 trẻ vé 60.000đ; ngân sách 300.000đ, chưa phí khác. Còn bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "60.000đ"
+      },
+      {
+        "key": "B",
+        "text": "40.000đ"
+      },
+      {
+        "key": "C",
+        "text": "260.000đ"
+      },
+      {
+        "key": "D",
+        "text": "140.000đ"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "300.000−2×100.000−60.000=40.000đ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "calculation-02",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Budget group",
+      "hypothetical"
+    ],
+    "learning_unit": "D15-C02",
+    "task": "calculate",
+    "id": "D15-Q004"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Missing input & infeasibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Missing input & infeasibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi. Thiếu dữ liệu khác với không có phương án hợp lệ.",
+    "model_answer": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi. Thiếu dữ liệu khác với không có phương án hợp lệ. Khi nối với Benchmark & hand grading: Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case. Execution success không đồng nghĩa task success hay điểm chính thức. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi.",
+          "weight": 0.35
+        },
+        {
+          "text": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day15.md",
+          "kb_anchor": "unit-06",
+          "slide": {
+            "file": "Bài giảng/Day15.pdf",
+            "pages": [
+              2,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY15-SaoCungDuoc",
+            "file": "spec.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Missing input & infeasibility",
+      "day15",
+      "design"
+    ],
+    "learning_unit": "D15-U05",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "User chưa nhập chiều cao trẻ nhưng hệ thống sắp chọn trò chơi.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Missing input & infeasibility, đồng thời xét Benchmark & hand grading. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D15-Q005"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Chọn track có chủ đích",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chọn track có chủ đích”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "model_answer": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân. Đối chiếu `spec.md` của lab Day15 và trang PDF 8, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab spec.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Chọn track có chủ đích",
+      "day15",
+      "method"
+    ],
+    "learning_unit": "D15-U03",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Người học chọn track chỉ vì một chức danh đang phổ biến.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Chọn track có chủ đích: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D15-Q006"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Missing input & infeasibility",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Missing input & infeasibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi. Thiếu dữ liệu khác với không có phương án hợp lệ.",
+    "model_answer": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi. Thiếu dữ liệu khác với không có phương án hợp lệ. Đối chiếu `README.md` của lab Day15 và trang PDF 2, 9. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab README.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Missing input & infeasibility",
+      "day15",
+      "method"
+    ],
+    "learning_unit": "D15-U05",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "User chưa nhập chiều cao trẻ nhưng hệ thống sắp chọn trò chơi.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Missing input & infeasibility: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D15-Q007"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Retrospective có evidence",
+    "options": [
+      {
+        "key": "A",
+        "text": "Để AI tự tạo lịch sử thất bại và thành công của cá nhân."
+      },
+      {
+        "key": "B",
+        "text": "Liệt kê mọi thuật ngữ đã nghe là đủ thay phân tích trải nghiệm."
+      },
+      {
+        "key": "C",
+        "text": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Một báo cáo retro đẹp chứng minh mọi kỹ năng đều thành thạo."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Retrospective có evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp. Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Retrospective có evidence",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U01",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Để AI tự tạo lịch sử thất bại và thành công của cá nhân.”\n\nVề Retrospective có evidence, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q008"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Cost per feasible plan",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cost per feasible plan”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+    "model_answer": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa.",
+          "weight": 0.45
+        },
+        {
+          "text": "Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per feasible plan",
+      "day15",
+      "explain"
+    ],
+    "learning_unit": "D15-U07",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Cost per feasible plan bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Mô phỏng cost được gọi là hóa đơn API đã thanh toán.” là một hiểu lầm.",
+    "id": "D15-Q009"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Chọn track có chủ đích",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track."
+      },
+      {
+        "key": "B",
+        "text": "Có chứng chỉ tự bảo đảm năng lực vận hành production."
+      },
+      {
+        "key": "C",
+        "text": "Một xu hướng thị trường quyết định duy nhất mọi lựa chọn cá nhân."
+      },
+      {
+        "key": "D",
+        "text": "Không cần thử công việc hạ tầng trước khi chọn chuyên sâu hạ tầng."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chọn track có chủ đích”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Chọn track có chủ đích",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U03",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Có chứng chỉ tự bảo đảm năng lực vận hành production.”\n\nVề Chọn track có chủ đích, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q010"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Benchmark & hand grading",
+    "options": [
+      {
+        "key": "A",
+        "text": "Không exception nghĩa là mọi câu đều đúng."
+      },
+      {
+        "key": "B",
+        "text": "Hai lượt cùng một lỗi vẫn chứng minh đã sửa được lỗi đó."
+      },
+      {
+        "key": "C",
+        "text": "Đổi nhãn gold để khớp output giúp benchmark đáng tin hơn."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & hand grading”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case. Execution success không đồng nghĩa task success hay điểm chính thức.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Benchmark & hand grading",
+      "day15",
+      "case_scenario"
+    ],
+    "learning_unit": "D15-U06",
+    "task": "case_scenario",
+    "format": "mcq_single",
+    "category": "scenario",
+    "difficulty": "medium",
+    "question": "Có 26 case chạy không lỗi API nhưng chưa đánh giá chất lượng.\n\nKhi xử lý tình huống này theo Benchmark & hand grading, hướng nào phù hợp nhất?",
+    "id": "D15-Q011"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Retrospective có evidence",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Retrospective có evidence”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp. Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.",
+    "model_answer": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp. Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp.",
+          "weight": 0.45
+        },
+        {
+          "text": "Reflection cần thuộc trải nghiệm người học; không được bịa thành tích.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-01",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          1,
+          3
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Retrospective có evidence",
+      "day15",
+      "explain"
+    ],
+    "learning_unit": "D15-U01",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Retrospective có evidence bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Một báo cáo retro đẹp chứng minh mọi kỹ năng đều thành thạo.” là một hiểu lầm.",
+    "id": "D15-Q012"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Model được sửa lịch show để đáp ứng yêu cầu của user."
+      },
+      {
+        "key": "B",
+        "text": "Prompt luôn bảo đảm không xếp chồng giờ nếu nhắc đủ lần."
+      },
+      {
+        "key": "C",
+        "text": "Ưu tiên sở thích được phép bỏ qua ràng buộc an toàn."
+      },
+      {
+        "key": "D",
+        "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Ưu tiên sở thích được phép bỏ qua ràng buộc an toàn.”\n\nVề Constraints trong planner, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q013"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Benchmark & hand grading",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hai lượt cùng một lỗi vẫn chứng minh đã sửa được lỗi đó."
+      },
+      {
+        "key": "B",
+        "text": "Đổi nhãn gold để khớp output giúp benchmark đáng tin hơn."
+      },
+      {
+        "key": "C",
+        "text": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case."
+      },
+      {
+        "key": "D",
+        "text": "Execution success không đồng nghĩa task success hay điểm chính thức."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & hand grading”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case. Execution success không đồng nghĩa task success hay điểm chính thức.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Benchmark & hand grading",
+      "day15",
+      "multi_lab"
+    ],
+    "learning_unit": "D15-U06",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Có 26 case chạy không lỗi API nhưng chưa đánh giá chất lượng.\n\nChọn tất cả nhận định đúng về Benchmark & hand grading trong tình huống này.",
+    "id": "D15-Q014"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Benchmark & hand grading",
+    "options": [
+      {
+        "key": "A",
+        "text": "Đổi nhãn gold để khớp output giúp benchmark đáng tin hơn."
+      },
+      {
+        "key": "B",
+        "text": "Không exception nghĩa là mọi câu đều đúng."
+      },
+      {
+        "key": "C",
+        "text": "Hai lượt cùng một lỗi vẫn chứng minh đã sửa được lỗi đó."
+      },
+      {
+        "key": "D",
+        "text": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Benchmark & hand grading”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Phân biệt chạy đủ case với đạt metric và kết quả chấm từng case. Execution success không đồng nghĩa task success hay điểm chính thức.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Execution success không đồng nghĩa task success hay điểm chính thức.\n- D: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-06",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Benchmark & hand grading",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U06",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Đổi nhãn gold để khớp output giúp benchmark đáng tin hơn.”\n\nVề Benchmark & hand grading, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q015"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Planner time feasibility",
+    "format": "mcq_single",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\nHoạt động A kết thúc 10:00, đi bộ 10 phút, cần đến show B trước 10:15 ít nhất 5 phút. Đến sớm nhất có hợp lệ không?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có, đến 10:10 đúng hạn"
+      },
+      {
+        "key": "B",
+        "text": "Có, đến 10:15 vẫn đủ đệm"
+      },
+      {
+        "key": "C",
+        "text": "Không thể tính dù đã đủ dữ kiện"
+      },
+      {
+        "key": "D",
+        "text": "Không, phải đến 10:05"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "Đến sớm nhất 10:10; deadline vào show=10:15−5 phút=10:10.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "calculation-01",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "docs/connect-model.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Planner time feasibility",
+      "hypothetical"
+    ],
+    "learning_unit": "D15-C01",
+    "task": "calculate",
+    "id": "D15-Q016"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prompt luôn bảo đảm không xếp chồng giờ nếu nhắc đủ lần."
+      },
+      {
+        "key": "B",
+        "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích."
+      },
+      {
+        "key": "C",
+        "text": "Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh."
+      },
+      {
+        "key": "D",
+        "text": "Cần đối chiếu Constraints trong planner với tình huống thực tế và evidence trước khi ra quyết định."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Prompt luôn bảo đảm không xếp chồng giờ nếu nhắc đủ lần.” sai. Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "critique"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "Lịch vui chơi do model đề xuất vi phạm giờ show và thời gian đi bộ.\n\nTrong bản review về Constraints trong planner, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D15-Q017"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Cost per feasible plan",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Cost per feasible plan”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+    "model_answer": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics. Khi nối với Retrospective có evidence: Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp. Reflection cần thuộc trải nghiệm người học; không được bịa thành tích. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa.",
+          "weight": 0.35
+        },
+        {
+          "text": "Dựa vào việc đã làm, điều đã học và bằng chứng thay đổi để chọn hành động tiếp.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day15.md",
+          "kb_anchor": "unit-01",
+          "slide": {
+            "file": "Bài giảng/Day15.pdf",
+            "pages": [
+              1,
+              3
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY15-SaoCungDuoc",
+            "file": "spec.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Cost per feasible plan",
+      "day15",
+      "design"
+    ],
+    "learning_unit": "D15-U07",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Một số lượt chạy không tạo được lịch khả thi nhưng vẫn phát sinh token.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Cost per feasible plan, đồng thời xét Retrospective có evidence. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D15-Q018"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prompt luôn bảo đảm không xếp chồng giờ nếu nhắc đủ lần."
+      },
+      {
+        "key": "B",
+        "text": "Model được sửa lịch show để đáp ứng yêu cầu của user."
+      },
+      {
+        "key": "C",
+        "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích."
+      },
+      {
+        "key": "D",
+        "text": "Ưu tiên sở thích được phép bỏ qua ràng buộc an toàn."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "case_lab"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Lịch vui chơi do model đề xuất vi phạm giờ show và thời gian đi bộ.\n\nKhi xử lý tình huống này theo Constraints trong planner, hướng nào phù hợp nhất?",
+    "id": "D15-Q019"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Cost per feasible plan",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dữ liệu khu vui chơi mô phỏng được giới thiệu là giá và lịch thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Chia chi phí cho mọi lượt chạy và gọi đó là cost per success."
+      },
+      {
+        "key": "C",
+        "text": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa."
+      },
+      {
+        "key": "D",
+        "text": "Mô phỏng cost được gọi là hóa đơn API đã thanh toán."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cost per feasible plan”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per feasible plan",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U07",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Dữ liệu khu vui chơi mô phỏng được giới thiệu là giá và lịch thực tế.”\n\nVề Cost per feasible plan, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q020"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Chọn track có chủ đích",
+    "options": [
+      {
+        "key": "A",
+        "text": "Có chứng chỉ tự bảo đảm năng lực vận hành production."
+      },
+      {
+        "key": "B",
+        "text": "Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân."
+      },
+      {
+        "key": "C",
+        "text": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track."
+      },
+      {
+        "key": "D",
+        "text": "Không cần thử công việc hạ tầng trước khi chọn chuyên sâu hạ tầng."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Chọn track có chủ đích”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      }
+    },
+    "tags": [
+      "Chọn track có chủ đích",
+      "day15",
+      "multi_lab"
+    ],
+    "learning_unit": "D15-U03",
+    "task": "multi_lab",
+    "format": "mcq_multi",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Người học chọn track chỉ vì một chức danh đang phổ biến.\n\nChọn tất cả nhận định đúng về Chọn track có chủ đích trong tình huống này.",
+    "id": "D15-Q021"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Constraints trong planner",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Constraints trong planner”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "model_answer": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích.",
+          "weight": 0.45
+        },
+        {
+          "text": "Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-04",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Constraints trong planner",
+      "day15",
+      "explain"
+    ],
+    "learning_unit": "D15-U04",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Constraints trong planner bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Model được sửa lịch show để đáp ứng yêu cầu của user.” là một hiểu lầm.",
+    "id": "D15-Q022"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Giữ tay nghề khi dùng AI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cần đối chiếu Giữ tay nghề khi dùng AI với tình huống thực tế và evidence trước khi ra quyết định."
+      },
+      {
+        "key": "B",
+        "text": "Không cần hiểu code nếu công cụ báo chạy được."
+      },
+      {
+        "key": "C",
+        "text": "Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả."
+      },
+      {
+        "key": "D",
+        "text": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Giữ tay nghề khi dùng AI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Nhận định “Không cần hiểu code nếu công cụ báo chạy được.” sai. Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "cost/cost-estimate.md"
+      }
+    },
+    "tags": [
+      "Giữ tay nghề khi dùng AI",
+      "day15",
+      "critique"
+    ],
+    "learning_unit": "D15-U02",
+    "task": "critique",
+    "format": "mcq_single",
+    "category": "comparison",
+    "difficulty": "hard",
+    "question": "AI viết được code nhưng người dùng không giải thích được logic.\n\nTrong bản review về Giữ tay nghề khi dùng AI, nhận định nào dưới đây cần bác bỏ vì trái với nguyên tắc của bài học?",
+    "id": "D15-Q023"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Giữ tay nghề khi dùng AI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Giữ tay nghề khi dùng AI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+    "model_answer": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "cost/cost-estimate.md"
+      }
+    },
+    "tags": [
+      "Giữ tay nghề khi dùng AI",
+      "day15",
+      "explain"
+    ],
+    "learning_unit": "D15-U02",
+    "task": "explain",
+    "format": "short_answer",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Giải thích nguyên tắc Giữ tay nghề khi dùng AI bằng 1–3 câu. Nêu cơ chế hoặc lý do khiến “Mọi phần model sinh đều mặc nhiên là đúng và an toàn.” là một hiểu lầm.",
+    "id": "D15-Q024"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Giữ tay nghề khi dùng AI",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chỉ đo số dòng code để kết luận kỹ năng kỹ thuật."
+      },
+      {
+        "key": "B",
+        "text": "Mọi phần model sinh đều mặc nhiên là đúng và an toàn."
+      },
+      {
+        "key": "C",
+        "text": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng."
+      },
+      {
+        "key": "D",
+        "text": "Không cần hiểu code nếu công cụ báo chạy được."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Giữ tay nghề khi dùng AI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.\n- C: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "cost/cost-estimate.md"
+      }
+    },
+    "tags": [
+      "Giữ tay nghề khi dùng AI",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U02",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Chỉ đo số dòng code để kết luận kỹ năng kỹ thuật.”\n\nVề Giữ tay nghề khi dùng AI, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q025"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Execution vs success",
+    "format": "short_answer",
+    "category": "calculation_metrics",
+    "difficulty": "medium",
+    "question": "Bài tập giả định (các số dưới đây dùng để luyện tính, không phải kết quả đo của lab).\n\n26 case đều chạy xong; 25 đạt rubric. Task success rate xấp xỉ bao nhiêu?\n\nGhi kết quả và giải thích ngắn cách tính, kèm đơn vị.",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định mẫu số, đơn vị và giả định trước khi thay số. Đừng nhầm số đo, ngưỡng và kết quả tính.",
+    "explanation": "25/26≈96,15%; execution completion là 100% nhưng không phải task success.",
+    "model_answer": "96,15%. 25/26≈96,15%; execution completion là 100% nhưng không phải task success.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Kết quả: 96,15%",
+          "weight": 0.45
+        },
+        {
+          "text": "25/26≈96,15%; execution completion là 100% nhưng không phải task success.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "calculation-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "calculation",
+      "Execution vs success",
+      "hypothetical"
+    ],
+    "learning_unit": "D15-C03",
+    "task": "calculate",
+    "id": "D15-Q026"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Missing input & infeasibility",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi."
+      },
+      {
+        "key": "B",
+        "text": "Tự đoán tuổi và chiều cao rồi báo đó là user cung cấp."
+      },
+      {
+        "key": "C",
+        "text": "Không có lịch thì trả một lịch vi phạm nhẹ cho đỡ trống."
+      },
+      {
+        "key": "D",
+        "text": "Bỏ ngân sách ra khỏi kiểm tra để luôn có kết quả."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Missing input & infeasibility”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Hỏi dữ kiện bắt buộc; nếu vô nghiệm, chỉ đề xuất thay đổi đã kiểm khả thi. Thiếu dữ liệu khác với không có phương án hợp lệ.\n\n- A: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- B: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu dữ liệu khác với không có phương án hợp lệ.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu dữ liệu khác với không có phương án hợp lệ.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Thiếu dữ liệu khác với không có phương án hợp lệ.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-05",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Missing input & infeasibility",
+      "day15",
+      "define"
+    ],
+    "learning_unit": "D15-U05",
+    "task": "define",
+    "format": "mcq_single",
+    "category": "knowledge",
+    "difficulty": "easy",
+    "question": "Một đồng nghiệp nói: “Bỏ ngân sách ra khỏi kiểm tra để luôn có kết quả.”\n\nVề Missing input & infeasibility, nhận định nào sửa đúng cách hiểu này?",
+    "id": "D15-Q027"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Cost per feasible plan",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dữ liệu khu vui chơi mô phỏng được giới thiệu là giá và lịch thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa."
+      },
+      {
+        "key": "C",
+        "text": "Chia chi phí cho mọi lượt chạy và gọi đó là cost per success."
+      },
+      {
+        "key": "D",
+        "text": "Mô phỏng cost được gọi là hóa đơn API đã thanh toán."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "hint": "Xác định ranh giới quyết định trong “Cost per feasible plan”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tính toàn bộ chi phí liên quan trên số tác vụ thành công đã định nghĩa. Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n\n- A: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n- B: Đáp ứng yêu cầu của câu hỏi theo nguyên tắc đã giải thích.\n- C: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.\n- D: Không đáp ứng câu hỏi. Cần phân biệt: Không được bỏ chi phí của lượt thất bại khi báo unit economics.",
+    "model_answer": null,
+    "rubric": null,
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-07",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          2,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "README.md"
+      }
+    },
+    "tags": [
+      "Cost per feasible plan",
+      "day15",
+      "case_lab"
+    ],
+    "learning_unit": "D15-U07",
+    "task": "case_lab",
+    "format": "mcq_single",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "Một số lượt chạy không tạo được lịch khả thi nhưng vẫn phát sinh token.\n\nKhi xử lý tình huống này theo Cost per feasible plan, hướng nào phù hợp nhất?",
+    "id": "D15-Q028"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Giữ tay nghề khi dùng AI",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Giữ tay nghề khi dùng AI”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả.",
+    "model_answer": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng. Tốc độ sinh code không thay thế khả năng đánh giá và sửa kết quả. Đối chiếu `cost/cost-estimate.md` của lab Day15 và trang PDF 6. Nêu dữ kiện thực cần quan sát; không tự khẳng định đã chạy.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Tự kiểm, giải thích và thực hành lại các phần quyết định chất lượng.",
+          "weight": 0.45
+        },
+        {
+          "text": "Chỉ ra đầu vào, output/evidence và kiểm tra phù hợp; liên hệ file lab cost/cost-estimate.md.",
+          "weight": 0.35
+        },
+        {
+          "text": "Nêu giả định/giới hạn và cách kiểm chứng kết luận bằng nguồn hoặc phép đo phù hợp.",
+          "weight": 0.2
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-02",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          6
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "cost/cost-estimate.md"
+      }
+    },
+    "tags": [
+      "Giữ tay nghề khi dùng AI",
+      "day15",
+      "method"
+    ],
+    "learning_unit": "D15-U02",
+    "task": "method",
+    "format": "short_answer",
+    "category": "lab_practical",
+    "difficulty": "medium",
+    "question": "AI viết được code nhưng người dùng không giải thích được logic.\n\nHãy nêu cách kiểm tra trong lab cho vấn đề Giữ tay nghề khi dùng AI: cần quan sát gì, đối chiếu nguồn nào và dấu hiệu nào đủ để xác nhận?",
+    "id": "D15-Q029"
+  },
+  {
+    "day": 15,
+    "phase": "GD1",
+    "topic": "Chọn track có chủ đích",
+    "options": null,
+    "correct_answers": null,
+    "hint": "Xác định ranh giới quyết định trong “Chọn track có chủ đích”; phân biệt dữ kiện, kiểm soát và bằng chứng.",
+    "explanation": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân.",
+    "model_answer": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track. Các dự báo việc làm không phải cam kết kết quả nghề nghiệp cho cá nhân. Khi nối với Constraints trong planner: Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích. Ràng buộc cứng như giờ, chiều cao và ngân sách phải được kiểm định tường minh. Cần kiểm chứng bằng evidence của lab trước khi kết luận đạt; không bịa kết quả đo.",
+    "rubric": {
+      "key_points": [
+        {
+          "text": "Đối chiếu năng lực, sở thích công việc và evidence thực hành với yêu cầu track.",
+          "weight": 0.35
+        },
+        {
+          "text": "Để code liệt kê và kiểm lịch khả thi trước khi model chọn theo sở thích.",
+          "weight": 0.3
+        },
+        {
+          "text": "Nêu kiểm soát và evidence cụ thể để kiểm chứng thành công/thất bại.",
+          "weight": 0.2
+        },
+        {
+          "text": "Nêu trade-off, giả định còn thiếu và điều kiện dừng/điều chỉnh.",
+          "weight": 0.15
+        }
+      ]
+    },
+    "references": {
+      "kb_file": "knowledge/day15.md",
+      "kb_anchor": "unit-03",
+      "slide": {
+        "file": "Bài giảng/Day15.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "lab": {
+        "repo": "K5-L3A-DAY15-SaoCungDuoc",
+        "file": "spec.md"
+      },
+      "additional": [
+        {
+          "kb_file": "knowledge/day15.md",
+          "kb_anchor": "unit-04",
+          "slide": {
+            "file": "Bài giảng/Day15.pdf",
+            "pages": [
+              2,
+              9
+            ]
+          },
+          "lab": {
+            "repo": "K5-L3A-DAY15-SaoCungDuoc",
+            "file": "README.md"
+          }
+        }
+      ]
+    },
+    "tags": [
+      "Chọn track có chủ đích",
+      "day15",
+      "design"
+    ],
+    "learning_unit": "D15-U03",
+    "task": "design",
+    "format": "essay_case",
+    "category": "scenario",
+    "difficulty": "hard",
+    "question": "Người học chọn track chỉ vì một chức danh đang phổ biến.\n\nBạn chịu trách nhiệm khắc phục và ngăn tái diễn. Đề xuất phương án theo Chọn track có chủ đích, đồng thời xét Constraints trong planner. Trình bày ranh giới trách nhiệm, cách kiểm chứng, trade-off và điều kiện dừng/điều chỉnh. Phân biệt đề xuất với số đo đã có.",
+    "id": "D15-Q030"
+  }
+]
